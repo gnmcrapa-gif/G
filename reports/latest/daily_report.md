@@ -2,10 +2,10 @@
 
 - Protocollo: **V5.6**
 - Stato: **BLOCKED**
-- Avvio UTC: 2026-12-01T17:48:42.216399+00:00
-- Fine UTC: 2026-12-01T17:49:16.227012+00:00
-- Commit: `e3deaba1642ffede357568a735c2432409822646`
-- Workflow run: 46707400669
+- Avvio UTC: 2026-12-02T17:48:50.027370+00:00
+- Fine UTC: 2026-12-02T17:49:22.977507+00:00
+- Commit: `e6bfd5d20ad2e8d503a4002208eb2bcd610eb6ac`
+- Workflow run: 46934647249
 
 > I valori di mercato sono distinti tra osservazioni live, snapshot e candele chiuse. USD e USDT non sono convertiti né uniti.
 
@@ -91,7 +91,7 @@ Le metriche seguenti sono diagnostiche sul periodo storico già ispezionato; non
 
 ## 10. Revisione critica e conclusione
 
-- Gate pre-report: FAIL; cicli completati: 7; fallimenti bloccanti: ['primary_sources_acquired_and_qa', 'rolling_volume_outlier_method', 'venue_quote_separation', 'bitstamp_pagination_accounting', 'five_year_history_available', 'primary_data_freshness', 'target_execution_and_no_leakage', 'holdout_honest_label', 'benchmark_completeness', 'numeric_units_and_source_provenance', 'probability_claim_guard', 'runtime_efficiency_budget'].
+- Gate pre-report: FAIL; cicli completati: 7; fallimenti bloccanti: ['primary_sources_acquired_and_qa', 'rolling_volume_outlier_method', 'venue_quote_separation', 'binance_archive_month_day_completeness', 'bitstamp_pagination_accounting', 'five_year_history_available', 'primary_data_freshness', 'target_execution_and_no_leakage', 'holdout_honest_label', 'benchmark_completeness', 'numeric_units_and_source_provenance', 'probability_claim_guard', 'runtime_efficiency_budget'].
 - Limite principale: Assenza di evidenza prospettica maturata e di validazione economica eseguibile; il holdout storico è solo diagnostico.
 - Evidenza che cambierebbe la valutazione: Un campione prospettico indipendente, almeno 200 osservazioni maturate per orizzonte, lift stabile contro zero-return/drift dopo HAC-Holm, calibrazione verificata e valore netto positivo dopo costi documentati e stress 1x/2x/3x.
 - Prossimo esperimento: V5.6-OHLCV-001: challenger volume-surprise/candle-geometry, registrato prima del test e valutato esclusivamente sul ledger prospettico.
