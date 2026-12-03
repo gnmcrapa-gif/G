@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-02T17:48:50.027370+00:00",
+  "started_at_utc": "2026-12-03T17:55:45.943909+00:00",
   "status": "BLOCKED",
   "protocol": "V5.6",
   "steps": [],
@@ -51,8 +51,8 @@
   "error": "DataValidationError: daily cadence gap detected; missing_days=30",
   "error_traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/G/G/scripts/run_research.py\", line 176, in main\n    binance_qa = validate_ohlcv(binance)\n                 ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/G/G/src/btc_quant/validation.py\", line 56, in validate_ohlcv\n    raise DataValidationError(f\"daily cadence gap detected; missing_days={missing_count}\")\nbtc_quant.validation.DataValidationError: daily cadence gap detected; missing_days=30\n",
   "performance": {
-    "pre_report_review_seconds": 0.003,
-    "total_seconds_before_report": 32.95
+    "pre_report_review_seconds": 0.004,
+    "total_seconds_before_report": 32.551
   },
   "risk": {
     "overlay_version": "1.1",
@@ -259,8 +259,8 @@
   "longitudinal_comparison": {
     "status": "COMPARISON_AVAILABLE",
     "comparison_performed": true,
-    "previous_run_started_at_utc": "2026-12-01T17:48:42.216399+00:00",
-    "previous_run_finished_at_utc": "2026-12-01T17:49:16.227012+00:00",
+    "previous_run_started_at_utc": "2026-12-02T17:48:50.027370+00:00",
+    "previous_run_finished_at_utc": "2026-12-02T17:49:22.977507+00:00",
     "previous_run_status": "BLOCKED",
     "current_run_status": "BLOCKED",
     "same_venue_price_snapshots": [],
@@ -288,9 +288,9 @@
     "interpretation_policy": "Compare price snapshots only within identical venue/symbol/quote. Compare MAE only on identical holdout windows; all such historical results remain continuity diagnostics."
   },
   "code_provenance": {
-    "commit_sha": "e6bfd5d20ad2e8d503a4002208eb2bcd610eb6ac",
+    "commit_sha": "5a54331cae4bc0a28c2829e958a8c0f2018ab746",
     "ref": "refs/heads/main",
-    "workflow_run_id": "46934647249",
+    "workflow_run_id": "47167903964",
     "event_name": "schedule"
   },
   "anomaly_event_cross_venue_checks": {},
@@ -301,8 +301,8 @@
   "pre_report_review": {
     "version": "pre-report-review-1.0",
     "executed_before_report_serialization": true,
-    "reviewed_at_utc": "2026-12-02T17:49:22.974335+00:00",
-    "run_id": "46934647249",
+    "reviewed_at_utc": "2026-12-03T17:56:18.491069+00:00",
+    "run_id": "47167903964",
     "rotating_adversarial_lens": "outlier_volume",
     "checks": [
       {
@@ -338,7 +338,7 @@
         "category": "lineage",
         "status": "FAIL",
         "blocking": true,
-        "evidence": "monthly_archives=111; daily_current_month_objects=1; expected month/day archive keys derived from parsed first/last UTC timestamps."
+        "evidence": "monthly_archives=111; daily_current_month_objects=2; expected month/day archive keys derived from parsed first/last UTC timestamps."
       },
       {
         "check_id": "bitstamp_pagination_accounting",
@@ -352,7 +352,7 @@
         "category": "lineage",
         "status": "PASS",
         "blocking": true,
-        "evidence": "verified_objects=112; errors=[]"
+        "evidence": "verified_objects=113; errors=[]"
       },
       {
         "check_id": "raw_manifest_provenance",
@@ -591,5 +591,5 @@
   "post_persistence_verification": {
     "status": "SKIPPED_PRE_REPORT_REVIEW_FAILED"
   },
-  "finished_at_utc": "2026-12-02T17:49:22.977507+00:00"
+  "finished_at_utc": "2026-12-03T17:56:18.495198+00:00"
 }
