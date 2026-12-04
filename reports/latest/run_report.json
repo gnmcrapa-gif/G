@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-03T17:55:45.943909+00:00",
+  "started_at_utc": "2026-12-04T16:54:41.749655+00:00",
   "status": "BLOCKED",
   "protocol": "V5.6",
   "steps": [],
@@ -52,7 +52,7 @@
   "error_traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/G/G/scripts/run_research.py\", line 176, in main\n    binance_qa = validate_ohlcv(binance)\n                 ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/G/G/src/btc_quant/validation.py\", line 56, in validate_ohlcv\n    raise DataValidationError(f\"daily cadence gap detected; missing_days={missing_count}\")\nbtc_quant.validation.DataValidationError: daily cadence gap detected; missing_days=30\n",
   "performance": {
     "pre_report_review_seconds": 0.004,
-    "total_seconds_before_report": 32.551
+    "total_seconds_before_report": 49.306
   },
   "risk": {
     "overlay_version": "1.1",
@@ -259,8 +259,8 @@
   "longitudinal_comparison": {
     "status": "COMPARISON_AVAILABLE",
     "comparison_performed": true,
-    "previous_run_started_at_utc": "2026-12-02T17:48:50.027370+00:00",
-    "previous_run_finished_at_utc": "2026-12-02T17:49:22.977507+00:00",
+    "previous_run_started_at_utc": "2026-12-03T17:55:45.943909+00:00",
+    "previous_run_finished_at_utc": "2026-12-03T17:56:18.495198+00:00",
     "previous_run_status": "BLOCKED",
     "current_run_status": "BLOCKED",
     "same_venue_price_snapshots": [],
@@ -288,22 +288,18 @@
     "interpretation_policy": "Compare price snapshots only within identical venue/symbol/quote. Compare MAE only on identical holdout windows; all such historical results remain continuity diagnostics."
   },
   "code_provenance": {
-    "commit_sha": "5a54331cae4bc0a28c2829e958a8c0f2018ab746",
+    "commit_sha": "00a89940e1426cfcf60dfebd69b9ff2c00305b40",
     "ref": "refs/heads/main",
-    "workflow_run_id": "47167903964",
+    "workflow_run_id": "47381147272",
     "event_name": "schedule"
   },
   "anomaly_event_cross_venue_checks": {},
-  "rotating_event_review": {
-    "status": "NOT_AVAILABLE",
-    "timestamp_utc": null
-  },
   "pre_report_review": {
     "version": "pre-report-review-1.0",
     "executed_before_report_serialization": true,
-    "reviewed_at_utc": "2026-12-03T17:56:18.491069+00:00",
-    "run_id": "47167903964",
-    "rotating_adversarial_lens": "outlier_volume",
+    "reviewed_at_utc": "2026-12-04T16:55:31.052016+00:00",
+    "run_id": "47381147272",
+    "rotating_adversarial_lens": "ledger_replay",
     "checks": [
       {
         "check_id": "primary_sources_acquired_and_qa",
@@ -338,7 +334,7 @@
         "category": "lineage",
         "status": "FAIL",
         "blocking": true,
-        "evidence": "monthly_archives=111; daily_current_month_objects=2; expected month/day archive keys derived from parsed first/last UTC timestamps."
+        "evidence": "monthly_archives=111; daily_current_month_objects=3; expected month/day archive keys derived from parsed first/last UTC timestamps."
       },
       {
         "check_id": "bitstamp_pagination_accounting",
@@ -352,7 +348,7 @@
         "category": "lineage",
         "status": "PASS",
         "blocking": true,
-        "evidence": "verified_objects=113; errors=[]"
+        "evidence": "verified_objects=114; errors=[]"
       },
       {
         "check_id": "raw_manifest_provenance",
@@ -481,16 +477,50 @@
         "evidence": "acquisition_and_qa_seconds=None; walk_forward_seconds=None; measured stages must be non-negative and remain within the 120-minute workflow budget."
       },
       {
-        "check_id": "rotating_red_team_outlier_volume",
+        "check_id": "rotating_red_team_ledger_replay",
         "category": "red_team",
-        "status": "WARN",
-        "blocking": false,
-        "evidence": "event=None; screening_thresholds=2% absolute log-return difference and 2% raw quote-price ratio gap; thresholds are WARN-only, not calibrated FX or data rejection rules; context={'status': 'NOT_AVAILABLE', 'timestamp_utc': None}"
+        "status": "PASS",
+        "blocking": true,
+        "evidence": "Adversarial replay lens: duplicate ids, orphan scores and backdated entries."
       }
     ],
     "review_cycles": [
       {
         "cycle": 1,
+        "review_lens": "ledger",
+        "status": "PASS",
+        "checks_reviewed": 1,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 2,
+        "review_lens": "risk",
+        "status": "PASS",
+        "checks_reviewed": 1,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 3,
+        "review_lens": "operations",
+        "status": "FAIL",
+        "checks_reviewed": 1,
+        "failures": [
+          "runtime_efficiency_budget"
+        ],
+        "warnings": []
+      },
+      {
+        "cycle": 4,
+        "review_lens": "red_team",
+        "status": "PASS",
+        "checks_reviewed": 1,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 5,
         "review_lens": "protocol",
         "status": "FAIL",
         "checks_reviewed": 5,
@@ -501,7 +531,7 @@
         "warnings": []
       },
       {
-        "cycle": 2,
+        "cycle": 6,
         "review_lens": "data",
         "status": "FAIL",
         "checks_reviewed": 7,
@@ -516,7 +546,7 @@
         ]
       },
       {
-        "cycle": 3,
+        "cycle": 7,
         "review_lens": "quant",
         "status": "FAIL",
         "checks_reviewed": 5,
@@ -527,42 +557,6 @@
           "probability_claim_guard"
         ],
         "warnings": []
-      },
-      {
-        "cycle": 4,
-        "review_lens": "ledger",
-        "status": "PASS",
-        "checks_reviewed": 1,
-        "failures": [],
-        "warnings": []
-      },
-      {
-        "cycle": 5,
-        "review_lens": "risk",
-        "status": "PASS",
-        "checks_reviewed": 1,
-        "failures": [],
-        "warnings": []
-      },
-      {
-        "cycle": 6,
-        "review_lens": "operations",
-        "status": "FAIL",
-        "checks_reviewed": 1,
-        "failures": [
-          "runtime_efficiency_budget"
-        ],
-        "warnings": []
-      },
-      {
-        "cycle": 7,
-        "review_lens": "red_team",
-        "status": "WARN",
-        "checks_reviewed": 1,
-        "failures": [],
-        "warnings": [
-          "rotating_red_team_outlier_volume"
-        ]
       }
     ],
     "blocking_failures": [
@@ -581,8 +575,7 @@
       "runtime_efficiency_budget"
     ],
     "warnings": [
-      "independent_venue_crosscheck",
-      "rotating_red_team_outlier_volume"
+      "independent_venue_crosscheck"
     ],
     "status": "FAIL",
     "publication_gate": "BLOCKED",
@@ -591,5 +584,5 @@
   "post_persistence_verification": {
     "status": "SKIPPED_PRE_REPORT_REVIEW_FAILED"
   },
-  "finished_at_utc": "2026-12-03T17:56:18.495198+00:00"
+  "finished_at_utc": "2026-12-04T16:55:31.056140+00:00"
 }
