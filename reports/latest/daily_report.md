@@ -2,10 +2,10 @@
 
 - Protocollo: **V5.6**
 - Stato: **BLOCKED**
-- Avvio UTC: 2026-12-04T16:54:41.749655+00:00
-- Fine UTC: 2026-12-04T16:55:31.056140+00:00
-- Commit: `00a89940e1426cfcf60dfebd69b9ff2c00305b40`
-- Workflow run: 47381147272
+- Avvio UTC: 2026-12-05T16:44:09.127644+00:00
+- Fine UTC: 2026-12-05T16:44:51.814659+00:00
+- Commit: `db221e5ffaad52c3dc94a460071fdb4ad5364c84`
+- Workflow run: 47543689831
 
 > I valori di mercato sono distinti tra osservazioni live, snapshot e candele chiuse. USD e USDT non sono convertiti né uniti.
 
