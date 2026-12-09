@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-08T17:02:09.694010+00:00",
+  "started_at_utc": "2026-12-09T17:22:45.438868+00:00",
   "status": "COMPLETE_NOT_PROMOTED",
   "protocol": "V5.6",
   "steps": [
@@ -7,23 +7,23 @@
       "step": "binance_acquisition_and_qa",
       "status": "PASS",
       "qa": {
-        "rows": 3400,
+        "rows": 3401,
         "duplicates": 0,
         "missing_volume": 0,
         "first_timestamp_utc": "2017-08-17T00:00:00+00:00",
-        "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 17.048,
+        "latest_candle_age_hours": 17.392,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
-        "volume_median_btc": 36205.008965,
+        "volume_median_btc": 36204.87708,
         "volume_median_scope": "full available history; descriptive only",
         "volume_robust_z_window_sessions": 90,
         "volume_robust_z_min_history_sessions": 60,
         "volume_robust_z_scope": "current volume versus median and MAD of the prior 90 completed daily sessions; current session excluded",
-        "volume_p99_btc": 385897.82514079974,
+        "volume_p99_btc": 385886.91829,
         "volume_max_btc": 760705.362783,
         "volume_robust_z_max": 16.306271304475462,
         "volume_robust_z_max_timestamp_utc": "2017-12-22T00:00:00+00:00",
@@ -32,9 +32,9 @@
         "volume_max_timestamp_utc": "2022-11-08T00:00:00+00:00",
         "absolute_close_return_max_timestamp_utc": "2020-03-12T00:00:00+00:00",
         "intraday_range_pct_max_timestamp_utc": "2020-03-13T00:00:00+00:00",
-        "absolute_close_return_p99": 0.11705097605693439,
+        "absolute_close_return_p99": 0.11703428665492312,
         "absolute_close_return_max": 0.5026069427414583,
-        "intraday_range_pct_p99": 0.19306274579551594,
+        "intraday_range_pct_p99": 0.1930532888562085,
         "intraday_range_pct_max": 0.45268030691602723,
         "diagnostic_note": "Zero-volume and tail metrics are descriptive QA diagnostics, not automatic rejection thresholds."
       }
@@ -46,12 +46,12 @@
         "rows": 3650,
         "duplicates": 0,
         "missing_volume": 0,
-        "first_timestamp_utc": "2016-12-10T00:00:00+00:00",
-        "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "first_timestamp_utc": "2016-12-11T00:00:00+00:00",
+        "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 17.049,
+        "latest_candle_age_hours": 17.393,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 3117.75096722,
@@ -86,7 +86,7 @@
       "schema_version": "1.0",
       "source_grade": "B",
       "license_terms_note": "Public endpoint; provider terms apply; legal review not performed.",
-      "retrieved_at_utc": "2026-12-08T17:02:55.581500+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:34.697748+00:00",
       "parser": "Coinbase candle array parser",
       "parser_version": "0.2",
       "schema": [
@@ -100,11 +100,11 @@
       "objects": [
         {
           "source": "Coinbase Exchange candles API",
-          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-02-11T00%3A00%3A00%2B00%3A00&end=2026-12-08T00%3A00%3A00%2B00%3A00",
-          "retrieved_at_utc": "2026-12-08T17:02:55.581455+00:00",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-02-12T00%3A00%3A00%2B00%3A00&end=2026-12-09T00%3A00%3A00%2B00%3A00",
+          "retrieved_at_utc": "2026-12-09T17:23:34.697712+00:00",
           "file": "data/raw/coinbase/coinbase_btcusd_1d_recent.json",
-          "size_bytes": 18520,
-          "sha256": "ab20c8fea76372260c1820100abee2afa654a24ddcd3a64c3ac9c9a811e3fd04",
+          "size_bytes": 18521,
+          "sha256": "575e2fc14aad2397c7cf6a9543ec5c5325203f315390149acc853504244e0e75",
           "venue": "Coinbase",
           "symbol": "BTC-USD",
           "quote_currency": "USD",
@@ -114,19 +114,19 @@
         }
       ],
       "rows": 300,
-      "first_timestamp": "2026-02-11T00:00:00+00:00",
-      "last_timestamp": "2026-12-07T00:00:00+00:00",
+      "first_timestamp": "2026-02-12T00:00:00+00:00",
+      "last_timestamp": "2026-12-08T00:00:00+00:00",
       "qa": {
         "status": "PASS",
         "rows": 300,
         "duplicates": 0,
         "missing_volume": 0,
-        "first_timestamp_utc": "2026-02-11T00:00:00+00:00",
-        "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "first_timestamp_utc": "2026-02-12T00:00:00+00:00",
+        "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 17.049,
+        "latest_candle_age_hours": 17.393,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 7297.54846374,
@@ -162,7 +162,7 @@
       "schema_version": "1.0",
       "source_grade": "B",
       "license_terms_note": "Public endpoint; provider terms apply; legal review not performed.",
-      "retrieved_at_utc": "2026-12-08T17:02:55.956887+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:34.918906+00:00",
       "parser": "Kraken OHLC parser",
       "parser_version": "0.2",
       "schema": [
@@ -177,10 +177,10 @@
         {
           "source": "Kraken public OHLC API",
           "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
-          "retrieved_at_utc": "2026-12-08T17:02:55.956457+00:00",
+          "retrieved_at_utc": "2026-12-09T17:23:34.918688+00:00",
           "file": "data/raw/kraken/kraken_btcusd_1d_recent.json",
-          "size_bytes": 62318,
-          "sha256": "2efcd0cfa080230dd19bcc9452a496c68c89d357e57aa5ee2829dade67ce5f9e",
+          "size_bytes": 62315,
+          "sha256": "8540bff556a55d39e5596330aba696cee4905b9e76adf8004e197227550ebdd3",
           "venue": "Kraken",
           "symbol": "XBT/USD",
           "quote_currency": "USD",
@@ -190,19 +190,19 @@
         }
       ],
       "rows": 720,
-      "first_timestamp": "2024-12-18T00:00:00+00:00",
-      "last_timestamp": "2026-12-07T00:00:00+00:00",
+      "first_timestamp": "2024-12-19T00:00:00+00:00",
+      "last_timestamp": "2026-12-08T00:00:00+00:00",
       "qa": {
         "status": "PASS",
         "rows": 720,
         "duplicates": 0,
         "missing_volume": 0,
-        "first_timestamp_utc": "2024-12-18T00:00:00+00:00",
-        "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "first_timestamp_utc": "2024-12-19T00:00:00+00:00",
+        "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 17.049,
+        "latest_candle_age_hours": 17.393,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 1699.2682048299998,
@@ -229,7 +229,7 @@
     },
     {
       "step": "supplemental_market_context",
-      "status": "PARTIAL",
+      "status": "PASS",
       "coverage": {
         "spot_ohlcv": {
           "status": "PASS",
@@ -250,7 +250,7 @@
           "status": "PARTIAL"
         },
         "us_spot_etf_flows": {
-          "status": "STALE"
+          "status": "PASS"
         },
         "global_etp_flows": {
           "status": "UNAVAILABLE",
@@ -272,7 +272,7 @@
           "reason": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
         },
         "geopolitical_regulatory_news": {
-          "status": "PARTIAL",
+          "status": "PASS",
           "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
         }
       }
@@ -287,185 +287,185 @@
           "1": {
             "zero": {
               "n": 362,
-              "mae": 0.016505417002260714,
-              "rmse": 0.025254531211100644,
+              "mae": 0.01654440334145252,
+              "rmse": 0.025276505460909062,
               "p90_absolute_error": 0.03806537282532794,
               "p99_absolute_error": 0.08816713481054703,
               "worst_decile_mean_absolute_error": 0.06012058857020255,
               "max_absolute_error": 0.15102557824214516,
               "directional_accuracy": null,
-              "mean_error": 0.0019094662860797598
+              "mean_error": 0.0018307886617359803
             },
             "drift": {
               "n": 362,
-              "mae": 0.016572440257795886,
-              "rmse": 0.025342619057484334,
-              "p90_absolute_error": 0.03759537411360908,
-              "p99_absolute_error": 0.08796096833272474,
-              "worst_decile_mean_absolute_error": 0.06010471023534719,
-              "max_absolute_error": 0.15196269859588274,
-              "directional_accuracy": 0.47790055248618785,
-              "mean_error": 0.002846586639817351
+              "mae": 0.016606693871686555,
+              "rmse": 0.02536204957345838,
+              "p90_absolute_error": 0.03759859399657836,
+              "p99_absolute_error": 0.08796008286490818,
+              "worst_decile_mean_absolute_error": 0.06010481901517724,
+              "max_absolute_error": 0.15196672344959433,
+              "directional_accuracy": 0.48066298342541436,
+              "mean_error": 0.0027719338691851647
             },
             "momentum": {
               "n": 362,
-              "mae": 0.027542534349462536,
-              "rmse": 0.03327621015030937,
-              "p90_absolute_error": 0.04722252131854707,
-              "p99_absolute_error": 0.0904423151861115,
-              "worst_decile_mean_absolute_error": 0.06590892076913302,
-              "max_absolute_error": 0.13871819758869589,
-              "directional_accuracy": 0.5248618784530387,
-              "mean_error": -0.0009676429949170148
+              "mae": 0.02761844860363162,
+              "rmse": 0.03334640941973253,
+              "p90_absolute_error": 0.047218896898245474,
+              "p99_absolute_error": 0.09044311255857786,
+              "worst_decile_mean_absolute_error": 0.06590588409266411,
+              "max_absolute_error": 0.13871457316839428,
+              "directional_accuracy": 0.5220994475138122,
+              "mean_error": -0.0010458800819865685
             },
             "ridge": {
               "n": 362,
-              "mae": 0.01654863585889348,
-              "rmse": 0.025266094716077058,
-              "p90_absolute_error": 0.037888459045518554,
-              "p99_absolute_error": 0.09202965451356741,
-              "worst_decile_mean_absolute_error": 0.05979518058233364,
-              "max_absolute_error": 0.15019225296719765,
-              "directional_accuracy": 0.4972375690607735,
-              "mean_error": 0.002249299019229086
+              "mae": 0.01660048482577429,
+              "rmse": 0.02530032324019317,
+              "p90_absolute_error": 0.0378904202537816,
+              "p99_absolute_error": 0.09200405620940093,
+              "worst_decile_mean_absolute_error": 0.05979409863410626,
+              "max_absolute_error": 0.15020536650973684,
+              "directional_accuracy": 0.49171270718232046,
+              "mean_error": 0.0021661357742122087
             }
           },
           "3": {
             "zero": {
               "n": 360,
-              "mae": 0.030118976922487325,
-              "rmse": 0.04602984956325455,
+              "mae": 0.03016104870796882,
+              "rmse": 0.04606084694145513,
               "p90_absolute_error": 0.06205898330813847,
               "p99_absolute_error": 0.16265773430858152,
               "worst_decile_mean_absolute_error": 0.10786874030829272,
               "max_absolute_error": 0.3134214561460969,
               "directional_accuracy": null,
-              "mean_error": 0.005999479689738903
+              "mean_error": 0.005811007500305106
             },
             "drift": {
               "n": 360,
-              "mae": 0.03047633449099978,
-              "rmse": 0.0464748745858078,
-              "p90_absolute_error": 0.06138549489254789,
-              "p99_absolute_error": 0.16315896863538248,
-              "worst_decile_mean_absolute_error": 0.10881559494696112,
-              "max_absolute_error": 0.3162060912949919,
-              "directional_accuracy": 0.46111111111111114,
-              "mean_error": 0.008784114838633913
+              "mae": 0.03050178449833986,
+              "rmse": 0.04649296782665616,
+              "p90_absolute_error": 0.061391213097142655,
+              "p99_absolute_error": 0.16315768203934866,
+              "worst_decile_mean_absolute_error": 0.10881241816663072,
+              "max_absolute_error": 0.31619894353924843,
+              "directional_accuracy": 0.4638888888888889,
+              "mean_error": 0.008588494893456651
             },
             "momentum": {
               "n": 360,
-              "mae": 0.04925432603047681,
-              "rmse": 0.05934036160542584,
-              "p90_absolute_error": 0.08475227722251392,
-              "p99_absolute_error": 0.15955695861558436,
-              "worst_decile_mean_absolute_error": 0.11625602846790548,
-              "max_absolute_error": 0.27035325933920473,
-              "directional_accuracy": 0.5027777777777778,
-              "mean_error": 0.0009748567289348203
+              "mae": 0.04943667215995196,
+              "rmse": 0.05949569121315063,
+              "p90_absolute_error": 0.08474398631429922,
+              "p99_absolute_error": 0.15954866770736967,
+              "worst_decile_mean_absolute_error": 0.11625096180177429,
+              "max_absolute_error": 0.2703615502474195,
+              "directional_accuracy": 0.5,
+              "mean_error": 0.0007873518121260716
             },
             "ridge": {
               "n": 360,
-              "mae": 0.030278533900250492,
-              "rmse": 0.04599961139866032,
-              "p90_absolute_error": 0.06239905438199296,
-              "p99_absolute_error": 0.1618403791337899,
-              "worst_decile_mean_absolute_error": 0.10796892565158847,
-              "max_absolute_error": 0.31058615650606874,
+              "mae": 0.030338817337337003,
+              "rmse": 0.04604801691457729,
+              "p90_absolute_error": 0.06241412623818431,
+              "p99_absolute_error": 0.1618364239146057,
+              "worst_decile_mean_absolute_error": 0.10796115714414563,
+              "max_absolute_error": 0.310568901357907,
               "directional_accuracy": 0.45555555555555555,
-              "mean_error": 0.007273354286028804
+              "mean_error": 0.007050853864767839
             }
           },
           "7": {
             "zero": {
               "n": 356,
-              "mae": 0.04682804876145728,
-              "rmse": 0.06806549067925964,
-              "p90_absolute_error": 0.10348152490798992,
-              "p99_absolute_error": 0.23495580938670052,
-              "worst_decile_mean_absolute_error": 0.16842698125037975,
+              "mae": 0.04732047401142274,
+              "rmse": 0.0690780913133613,
+              "p90_absolute_error": 0.10985168585455757,
+              "p99_absolute_error": 0.24125457787079418,
+              "worst_decile_mean_absolute_error": 0.17187408797939194,
               "max_absolute_error": 0.32083450307477207,
               "directional_accuracy": null,
-              "mean_error": 0.010906273830649111
+              "mean_error": 0.011398699080614572
             },
             "drift": {
               "n": 356,
-              "mae": 0.0479887524772648,
-              "rmse": 0.06939956598090373,
-              "p90_absolute_error": 0.1067142107581828,
-              "p99_absolute_error": 0.23430765689353444,
-              "worst_decile_mean_absolute_error": 0.1720278284346349,
-              "max_absolute_error": 0.3273160280064312,
+              "mae": 0.04848071625518731,
+              "rmse": 0.07043778345336868,
+              "p90_absolute_error": 0.11633115723562557,
+              "p99_absolute_error": 0.24773404925186218,
+              "worst_decile_mean_absolute_error": 0.1754737943022075,
+              "max_absolute_error": 0.3273139744558401,
               "directional_accuracy": 0.4297752808988764,
-              "mean_error": 0.017387798762308268
+              "mean_error": 0.01787817046168257
             },
             "momentum": {
               "n": 356,
-              "mae": 0.07680531571392475,
-              "rmse": 0.09001613362967292,
-              "p90_absolute_error": 0.13000750492418922,
-              "p99_absolute_error": 0.2598092545003429,
-              "worst_decile_mean_absolute_error": 0.17117646962630173,
-              "max_absolute_error": 0.2849607156044919,
+              "mae": 0.07719950471330185,
+              "rmse": 0.09040116086358635,
+              "p90_absolute_error": 0.13091617381332366,
+              "p99_absolute_error": 0.25981152566543525,
+              "worst_decile_mean_absolute_error": 0.1720111386721059,
+              "max_absolute_error": 0.28493800395356905,
               "directional_accuracy": 0.5224719101123596,
-              "mean_error": 0.0036741639441776872
+              "mean_error": 0.004169013471488839
             },
             "ridge": {
               "n": 356,
-              "mae": 0.04737578160567806,
-              "rmse": 0.06846580524899015,
-              "p90_absolute_error": 0.10210778210656361,
-              "p99_absolute_error": 0.23228861037870785,
-              "worst_decile_mean_absolute_error": 0.16927211068846404,
-              "max_absolute_error": 0.31536870239203385,
-              "directional_accuracy": 0.4410112359550562,
-              "mean_error": 0.01428366649224661
+              "mae": 0.04785747673490392,
+              "rmse": 0.06944168332981926,
+              "p90_absolute_error": 0.11062067870652473,
+              "p99_absolute_error": 0.23795701458216162,
+              "worst_decile_mean_absolute_error": 0.17257155634736202,
+              "max_absolute_error": 0.31537279467690327,
+              "directional_accuracy": 0.4438202247191011,
+              "mean_error": 0.014766536668227625
             }
           },
           "30": {
             "zero": {
               "n": 333,
-              "mae": 0.1202463586779226,
-              "rmse": 0.1599355554729384,
-              "p90_absolute_error": 0.27387798632247984,
-              "p99_absolute_error": 0.39354944929196056,
-              "worst_decile_mean_absolute_error": 0.3289239956221447,
+              "mae": 0.12160550929473221,
+              "rmse": 0.16199146770611111,
+              "p90_absolute_error": 0.2753874189561706,
+              "p99_absolute_error": 0.4471000854263661,
+              "worst_decile_mean_absolute_error": 0.33468423982959855,
               "max_absolute_error": 0.5705946708915498,
               "directional_accuracy": null,
-              "mean_error": 0.03322564000584465
+              "mean_error": 0.03458479062265424
             },
             "drift": {
               "n": 333,
-              "mae": 0.12215541352688118,
-              "rmse": 0.16774158846682619,
-              "p90_absolute_error": 0.30116516934394655,
-              "p99_absolute_error": 0.4208366323134273,
-              "worst_decile_mean_absolute_error": 0.35621117864361135,
-              "max_absolute_error": 0.5978818539130165,
+              "mae": 0.12350387845673187,
+              "rmse": 0.16990143553824552,
+              "p90_absolute_error": 0.302619858381371,
+              "p99_absolute_error": 0.4743325248515665,
+              "worst_decile_mean_absolute_error": 0.361916679254799,
+              "max_absolute_error": 0.5978271103167503,
               "directional_accuracy": 0.5255255255255256,
-              "mean_error": 0.06051282302731138
+              "mean_error": 0.06181723004785467
             },
             "momentum": {
               "n": 333,
-              "mae": 0.18615738241199542,
-              "rmse": 0.22015195290487238,
-              "p90_absolute_error": 0.37042236808975976,
-              "p99_absolute_error": 0.4877257222142507,
-              "worst_decile_mean_absolute_error": 0.43279912056574904,
-              "max_absolute_error": 0.5559126273784706,
+              "mae": 0.1866718075607901,
+              "rmse": 0.2206798218128432,
+              "p90_absolute_error": 0.37041449093636486,
+              "p99_absolute_error": 0.4877178450608558,
+              "worst_decile_mean_absolute_error": 0.4327921701362829,
+              "max_absolute_error": 0.5559047502250757,
               "directional_accuracy": 0.46546546546546547,
-              "mean_error": 0.026153311932358293
+              "mean_error": 0.027512817375897378
             },
             "ridge": {
               "n": 333,
-              "mae": 0.12345543121833301,
-              "rmse": 0.16830851882589995,
-              "p90_absolute_error": 0.2964948496670889,
-              "p99_absolute_error": 0.41325879437989294,
-              "worst_decile_mean_absolute_error": 0.35322586924513266,
-              "max_absolute_error": 0.5878802399483591,
+              "mae": 0.12484034873587235,
+              "rmse": 0.17032199981017784,
+              "p90_absolute_error": 0.2970617945216398,
+              "p99_absolute_error": 0.46184631289701145,
+              "worst_decile_mean_absolute_error": 0.35852717263036177,
+              "max_absolute_error": 0.5877440099287369,
               "directional_accuracy": 0.4804804804804805,
-              "mean_error": 0.05294073527504673
+              "mean_error": 0.054255837908599155
             }
           }
         },
@@ -473,14 +473,14 @@
           "1": {
             "ridge_vs_zero": {
               "n": 362,
-              "mean_absolute_loss_difference": 4.321885663276293e-05,
-              "hac_standard_error": 7.441480715294853e-05,
+              "mean_absolute_loss_difference": 5.608148432176952e-05,
+              "hac_standard_error": 7.5437066775164e-05,
               "normal_approx_95pct_ci": [
-                -0.0001026341653870162,
-                0.00018907187865254207
+                -9.177516655755192e-05,
+                0.00020393813520109096
               ],
-              "z_score": 0.580783022711233,
-              "two_sided_p_value_normal_approx": 0.561386698630667,
+              "z_score": 0.7434207972178621,
+              "two_sided_p_value_normal_approx": 0.45722695687966264,
               "hac_lags": 0,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -489,14 +489,14 @@
             },
             "ridge_vs_drift": {
               "n": 362,
-              "mean_absolute_loss_difference": -2.380439890240813e-05,
-              "hac_standard_error": 7.865776578098068e-05,
+              "mean_absolute_loss_difference": -6.2090459122650585e-06,
+              "hac_standard_error": 7.989994849013356e-05,
               "normal_approx_95pct_ci": [
-                -0.00017797361983313027,
-                0.000130364822028314
+                -0.00016281294495292683,
+                0.00015039485312839671
               ],
-              "z_score": -0.3026325330507162,
-              "two_sided_p_value_normal_approx": 0.762169918604306,
+              "z_score": -0.07771026176608589,
+              "two_sided_p_value_normal_approx": 0.9380585310846805,
               "hac_lags": 0,
               "interpretation": "challenger_better",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -507,14 +507,14 @@
           "3": {
             "ridge_vs_zero": {
               "n": 360,
-              "mean_absolute_loss_difference": 0.00015955697776316502,
-              "hac_standard_error": 0.00018883376481045877,
+              "mean_absolute_loss_difference": 0.00017776862936818213,
+              "hac_standard_error": 0.0001884678931100833,
               "normal_approx_95pct_ci": [
-                -0.00021055720126533415,
-                0.0005296711567916642
+                -0.00019162844112758116,
+                0.0005471656998639454
               ],
-              "z_score": 0.84495999919993,
-              "two_sided_p_value_normal_approx": 0.39813317309514695,
+              "z_score": 0.9432303106627727,
+              "two_sided_p_value_normal_approx": 0.3455631127727503,
               "hac_lags": 2,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -523,14 +523,14 @@
             },
             "ridge_vs_drift": {
               "n": 360,
-              "mean_absolute_loss_difference": -0.00019780059074929197,
-              "hac_standard_error": 0.0001855147572540821,
+              "mean_absolute_loss_difference": -0.00016296716100285542,
+              "hac_standard_error": 0.00018516432813228553,
               "normal_approx_95pct_ci": [
-                -0.0005614095149672929,
-                0.00016580833346870895
+                -0.0005258892441421351,
+                0.00019995492213642423
               ],
-              "z_score": -1.066225639820034,
-              "two_sided_p_value_normal_approx": 0.2863216543931806,
+              "z_score": -0.8801217958484316,
+              "two_sided_p_value_normal_approx": 0.3787933328748427,
               "hac_lags": 2,
               "interpretation": "challenger_better",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -541,14 +541,14 @@
           "7": {
             "ridge_vs_zero": {
               "n": 356,
-              "mean_absolute_loss_difference": 0.0005477328442207736,
-              "hac_standard_error": 0.0004677307065895364,
+              "mean_absolute_loss_difference": 0.0005370027234811762,
+              "hac_standard_error": 0.0004688599317918704,
               "normal_approx_95pct_ci": [
-                -0.0003690193406947178,
-                0.001464485029136265
+                -0.0003819627428308898,
+                0.001455968189793242
               ],
-              "z_score": 1.171043159031772,
-              "two_sided_p_value_normal_approx": 0.2415814295444212,
+              "z_score": 1.1453372042880277,
+              "two_sided_p_value_normal_approx": 0.25206950001107775,
               "hac_lags": 6,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -557,14 +557,14 @@
             },
             "ridge_vs_drift": {
               "n": 356,
-              "mean_absolute_loss_difference": -0.000612970871586747,
-              "hac_standard_error": 0.0004928071850719054,
+              "mean_absolute_loss_difference": -0.0006232395202833878,
+              "hac_standard_error": 0.0004965443325314911,
               "normal_approx_95pct_ci": [
-                -0.0015788729543276818,
-                0.0003529312111541877
+                -0.0015964664120451102,
+                0.0003499873714783347
               ],
-              "z_score": -1.243835094444308,
-              "two_sided_p_value_normal_approx": 0.21356026125598324,
+              "z_score": -1.2551538290770072,
+              "two_sided_p_value_normal_approx": 0.20942292268768617,
               "hac_lags": 6,
               "interpretation": "challenger_better",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -575,14 +575,14 @@
           "30": {
             "ridge_vs_zero": {
               "n": 333,
-              "mean_absolute_loss_difference": 0.0032090725404103934,
-              "hac_standard_error": 0.005876999969104811,
+              "mean_absolute_loss_difference": 0.003234839441140145,
+              "hac_standard_error": 0.005866600077866588,
               "normal_approx_95pct_ci": [
-                -0.008309847399035036,
-                0.014727992479855824
+                -0.008263696711478367,
+                0.014733375593758657
               ],
-              "z_score": 0.5460392304373624,
-              "two_sided_p_value_normal_approx": 0.5850389707765759,
+              "z_score": 0.5513993451410629,
+              "two_sided_p_value_normal_approx": 0.5813599495083607,
               "hac_lags": 29,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -591,14 +591,14 @@
             },
             "ridge_vs_drift": {
               "n": 333,
-              "mean_absolute_loss_difference": 0.0013000176914518351,
-              "hac_standard_error": 0.0019953091046148405,
+              "mean_absolute_loss_difference": 0.0013364702791404705,
+              "hac_standard_error": 0.0020037447463935724,
               "normal_approx_95pct_ci": [
-                -0.0026107881535932524,
-                0.005210823536496923
+                -0.002590869423790931,
+                0.005263809982071872
               ],
-              "z_score": 0.651536991659636,
-              "two_sided_p_value_normal_approx": 0.5146999061225602,
+              "z_score": 0.666986292313883,
+              "two_sided_p_value_normal_approx": 0.5047808893013999,
               "hac_lags": 29,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -616,47 +616,47 @@
               "metrics": {
                 "zero": {
                   "n": 274,
-                  "mae": 0.017121769607065154,
-                  "rmse": 0.026332967421104185,
+                  "mae": 0.017173277106289363,
+                  "rmse": 0.02636080753200156,
                   "p90_absolute_error": 0.037760449076650694,
                   "p99_absolute_error": 0.11057057838034764,
                   "worst_decile_mean_absolute_error": 0.06207006265705608,
                   "max_absolute_error": 0.15102557824214516,
                   "directional_accuracy": null,
-                  "mean_error": 0.0020911718407823337
+                  "mean_error": 0.0019872254903719375
                 },
                 "drift": {
                   "n": 274,
-                  "mae": 0.01718785101981068,
-                  "rmse": 0.02642390446449282,
-                  "p90_absolute_error": 0.03752544972079126,
-                  "p99_absolute_error": 0.11100165374306697,
-                  "worst_decile_mean_absolute_error": 0.06208254915577354,
-                  "max_absolute_error": 0.15196269859588274,
-                  "directional_accuracy": 0.4744525547445255,
-                  "mean_error": 0.0030282921945199246
+                  "mae": 0.01723295890189574,
+                  "rmse": 0.02644841136124254,
+                  "p90_absolute_error": 0.0375270596622759,
+                  "p99_absolute_error": 0.1110035051757743,
+                  "worst_decile_mean_absolute_error": 0.062082836645324366,
+                  "max_absolute_error": 0.15196672344959433,
+                  "directional_accuracy": 0.4781021897810219,
+                  "mean_error": 0.0029283706978211225
                 },
                 "momentum": {
                   "n": 274,
-                  "mae": 0.027777135936498568,
-                  "rmse": 0.03426533809604471,
-                  "p90_absolute_error": 0.048780369795712285,
-                  "p99_absolute_error": 0.10601460051374235,
-                  "worst_decile_mean_absolute_error": 0.06969969605622892,
-                  "max_absolute_error": 0.13871819758869589,
-                  "directional_accuracy": 0.5364963503649635,
-                  "mean_error": -0.0020555311176284124
+                  "mae": 0.027878330902154465,
+                  "rmse": 0.03435609464115009,
+                  "p90_absolute_error": 0.04877674537541069,
+                  "p99_absolute_error": 0.10601293328040362,
+                  "worst_decile_mean_absolute_error": 0.06969684829742051,
+                  "max_absolute_error": 0.13871457316839428,
+                  "directional_accuracy": 0.5328467153284672,
+                  "mean_error": -0.0021588425330954634
                 },
                 "ridge": {
                   "n": 274,
-                  "mae": 0.017134914635559828,
-                  "rmse": 0.02636273295758855,
-                  "p90_absolute_error": 0.03781621234959018,
-                  "p99_absolute_error": 0.10976006922003156,
-                  "worst_decile_mean_absolute_error": 0.06190488762059167,
-                  "max_absolute_error": 0.15019225296719765,
-                  "directional_accuracy": 0.5145985401459854,
-                  "mean_error": 0.0021990133248318542
+                  "mae": 0.017203331725048576,
+                  "rmse": 0.02640587487323274,
+                  "p90_absolute_error": 0.037814182506539444,
+                  "p99_absolute_error": 0.10976475223512953,
+                  "worst_decile_mean_absolute_error": 0.061903290345085474,
+                  "max_absolute_error": 0.15020536650973684,
+                  "directional_accuracy": 0.5072992700729927,
+                  "mean_error": 0.0020876782249842677
                 }
               }
             },
@@ -677,36 +677,36 @@
                 },
                 "drift": {
                   "n": 70,
-                  "mae": 0.01319160878819603,
-                  "rmse": 0.01958308890320637,
-                  "p90_absolute_error": 0.034228737420620416,
-                  "p99_absolute_error": 0.05939815350160403,
-                  "worst_decile_mean_absolute_error": 0.048557913064631544,
-                  "max_absolute_error": 0.0639493331961751,
+                  "mae": 0.013192183767297685,
+                  "rmse": 0.01958373307788197,
+                  "p90_absolute_error": 0.034232762274332015,
+                  "p99_absolute_error": 0.05939968294601444,
+                  "worst_decile_mean_absolute_error": 0.04855848804373321,
+                  "max_absolute_error": 0.06394530834246351,
                   "directional_accuracy": 0.4857142857142857,
-                  "mean_error": 0.0031322971222386394
+                  "mean_error": 0.003136321975950233
                 },
                 "momentum": {
                   "n": 70,
-                  "mae": 0.026408044112472724,
-                  "rmse": 0.02957350170990241,
-                  "p90_absolute_error": 0.041360195495023566,
-                  "p99_absolute_error": 0.06793260551607025,
-                  "worst_decile_mean_absolute_error": 0.053343474682055976,
-                  "max_absolute_error": 0.0804797459490294,
+                  "mae": 0.026405144576231446,
+                  "rmse": 0.029570767048766256,
+                  "p90_absolute_error": 0.04136309503126484,
+                  "p99_absolute_error": 0.06792898109576866,
+                  "worst_decile_mean_absolute_error": 0.05333985026175438,
+                  "max_absolute_error": 0.08047612152872781,
                   "directional_accuracy": 0.4714285714285714,
-                  "mean_error": -0.0005100532567478662
+                  "mean_error": -0.000509639037284827
                 },
                 "ridge": {
                   "n": 70,
-                  "mae": 0.013387303052259316,
-                  "rmse": 0.01961174696474016,
-                  "p90_absolute_error": 0.033995493870115516,
-                  "p99_absolute_error": 0.05907519127763906,
-                  "worst_decile_mean_absolute_error": 0.048357359141689475,
-                  "max_absolute_error": 0.06298371905568885,
+                  "mae": 0.013387712035193922,
+                  "rmse": 0.019612805654010662,
+                  "p90_absolute_error": 0.03399414791391759,
+                  "p99_absolute_error": 0.05908136034756781,
+                  "worst_decile_mean_absolute_error": 0.04836054577282713,
+                  "max_absolute_error": 0.06298419019048146,
                   "directional_accuracy": 0.4142857142857143,
-                  "mean_error": 0.0031268307732195853
+                  "mean_error": 0.0031296720371331343
                 }
               }
             },
@@ -728,35 +728,35 @@
                 "drift": {
                   "n": 18,
                   "mae": 0.020352198817792315,
-                  "rmse": 0.02822140255855054,
-                  "p90_absolute_error": 0.05319139617371128,
-                  "p99_absolute_error": 0.06834195380830539,
+                  "rmse": 0.028221255882277713,
+                  "p90_absolute_error": 0.05318978623222664,
+                  "p99_absolute_error": 0.06833929740485574,
                   "worst_decile_mean_absolute_error": 0.06654714726042939,
-                  "max_absolute_error": 0.06926655112084759,
+                  "max_absolute_error": 0.069262526267136,
                   "directional_accuracy": 0.5,
-                  "mean_error": -0.001030472013404619
+                  "mean_error": -0.0010264471596930257
                 },
                 "momentum": {
                   "n": 18,
-                  "mae": 0.028383283335096623,
-                  "rmse": 0.031549185770553885,
-                  "p90_absolute_error": 0.0445323841155718,
-                  "p99_absolute_error": 0.052798190593326924,
+                  "mae": 0.028380867054895564,
+                  "rmse": 0.03154735040540629,
+                  "p90_absolute_error": 0.044530934347451166,
+                  "p99_absolute_error": 0.05279579847592787,
                   "worst_decile_mean_absolute_error": 0.050307174922132936,
-                  "max_absolute_error": 0.054081441090608695,
+                  "max_absolute_error": 0.0540778166703071,
                   "directional_accuracy": 0.5555555555555556,
-                  "mean_error": 0.013812916113476466
+                  "mean_error": 0.013810499833275404
                 },
                 "ridge": {
                   "n": 18,
-                  "mae": 0.019918242062105216,
-                  "rmse": 0.02762872112926574,
-                  "p90_absolute_error": 0.05202778982667616,
-                  "p99_absolute_error": 0.065185779744917,
-                  "worst_decile_mean_absolute_error": 0.06361944996101224,
-                  "max_absolute_error": 0.0659926769063225,
+                  "mae": 0.01991793176685604,
+                  "rmse": 0.027628596574970354,
+                  "p90_absolute_error": 0.05202374015191552,
+                  "p99_absolute_error": 0.06518277334334194,
+                  "worst_decile_mean_absolute_error": 0.06362147100003594,
+                  "max_absolute_error": 0.06598708061110564,
                   "directional_accuracy": 0.5555555555555556,
-                  "mean_error": -0.00039786445379831636
+                  "mean_error": -0.000386651443343831
                 }
               }
             }
@@ -768,47 +768,47 @@
               "metrics": {
                 "zero": {
                   "n": 272,
-                  "mae": 0.03197066843717735,
-                  "rmse": 0.049346067366830886,
+                  "mae": 0.03202635168266756,
+                  "rmse": 0.049384334278402976,
                   "p90_absolute_error": 0.06512780876661611,
                   "p99_absolute_error": 0.20060903530112636,
                   "worst_decile_mean_absolute_error": 0.11601533407440141,
                   "max_absolute_error": 0.3134214561460969,
                   "directional_accuracy": null,
-                  "mean_error": 0.00607922623320918
+                  "mean_error": 0.005829777747193858
                 },
                 "drift": {
                   "n": 272,
-                  "mae": 0.03222436496052796,
-                  "rmse": 0.049765906116320556,
-                  "p90_absolute_error": 0.0633113309450144,
-                  "p99_absolute_error": 0.1994394885385906,
-                  "worst_decile_mean_absolute_error": 0.11723868627902889,
-                  "max_absolute_error": 0.3162060912949919,
-                  "directional_accuracy": 0.47794117647058826,
-                  "mean_error": 0.00886386138210419
+                  "mae": 0.03225867947810248,
+                  "rmse": 0.049788665143138504,
+                  "p90_absolute_error": 0.06330561274041963,
+                  "p99_absolute_error": 0.19944249059600286,
+                  "worst_decile_mean_absolute_error": 0.11723511240115715,
+                  "max_absolute_error": 0.31619894353924843,
+                  "directional_accuracy": 0.48161764705882354,
+                  "mean_error": 0.008607265140345403
                 },
                 "momentum": {
                   "n": 272,
-                  "mae": 0.05116081804099587,
-                  "rmse": 0.06201373349257847,
-                  "p90_absolute_error": 0.08536465073545862,
-                  "p99_absolute_error": 0.1709767417230415,
-                  "worst_decile_mean_absolute_error": 0.12114478547816432,
-                  "max_absolute_error": 0.27035325933920473,
-                  "directional_accuracy": 0.48161764705882354,
-                  "mean_error": -0.0012043658738387579
+                  "mae": 0.05140423123353137,
+                  "rmse": 0.06221201762728348,
+                  "p90_absolute_error": 0.0853563598272439,
+                  "p99_absolute_error": 0.17097325954159134,
+                  "worst_decile_mean_absolute_error": 0.12114004781632735,
+                  "max_absolute_error": 0.2703615502474195,
+                  "directional_accuracy": 0.47794117647058826,
+                  "mean_error": -0.0014524122209648262
                 },
                 "ridge": {
                   "n": 272,
-                  "mae": 0.03211908496653855,
-                  "rmse": 0.049300480470663766,
-                  "p90_absolute_error": 0.0659972029474843,
-                  "p99_absolute_error": 0.19761716534361243,
-                  "worst_decile_mean_absolute_error": 0.11605997300206539,
-                  "max_absolute_error": 0.31058615650606874,
+                  "mae": 0.03219954796636834,
+                  "rmse": 0.04936076804015476,
+                  "p90_absolute_error": 0.0660078071161857,
+                  "p99_absolute_error": 0.1976307883811963,
+                  "worst_decile_mean_absolute_error": 0.11605171066225581,
+                  "max_absolute_error": 0.310568901357907,
                   "directional_accuracy": 0.45955882352941174,
-                  "mean_error": 0.006770191376297266
+                  "mean_error": 0.00647776049436129
                 }
               }
             },
@@ -829,36 +829,36 @@
                 },
                 "drift": {
                   "n": 70,
-                  "mae": 0.02585919365950733,
-                  "rmse": 0.0360059464367822,
-                  "p90_absolute_error": 0.05801958877134313,
-                  "p99_absolute_error": 0.10879036489954864,
-                  "worst_decile_mean_absolute_error": 0.08161144400413504,
-                  "max_absolute_error": 0.14583086571938952,
+                  "mae": 0.02585653877880261,
+                  "rmse": 0.03600375262484118,
+                  "p90_absolute_error": 0.05802673652708659,
+                  "p99_absolute_error": 0.10878321714380518,
+                  "worst_decile_mean_absolute_error": 0.08161042289617171,
+                  "max_absolute_error": 0.14582371796364604,
                   "directional_accuracy": 0.37142857142857144,
-                  "mean_error": 0.011054296883796083
+                  "mean_error": 0.011047149128052618
                 },
                 "momentum": {
                   "n": 70,
-                  "mae": 0.045813635016176364,
-                  "rmse": 0.05263546499677645,
-                  "p90_absolute_error": 0.0780404626764506,
-                  "p99_absolute_error": 0.1105175098854141,
-                  "worst_decile_mean_absolute_error": 0.10058520686974795,
-                  "max_absolute_error": 0.11158474944200389,
+                  "mae": 0.04580723917269645,
+                  "rmse": 0.052629279341223564,
+                  "p90_absolute_error": 0.07803217176823588,
+                  "p99_absolute_error": 0.11050921897719938,
+                  "worst_decile_mean_absolute_error": 0.10057928479245173,
+                  "max_absolute_error": 0.11157645853378917,
                   "directional_accuracy": 0.5571428571428572,
-                  "mean_error": 0.0033475820998276873
+                  "mean_error": 0.003348529632195082
                 },
                 "ridge": {
                   "n": 70,
-                  "mae": 0.02571260885105235,
-                  "rmse": 0.03572603938525831,
-                  "p90_absolute_error": 0.057537092708374864,
-                  "p99_absolute_error": 0.10741011945987074,
-                  "worst_decile_mean_absolute_error": 0.08089547805114482,
-                  "max_absolute_error": 0.1438133773655351,
+                  "mae": 0.02570985081889826,
+                  "rmse": 0.035722939894653014,
+                  "p90_absolute_error": 0.05752730626031007,
+                  "p99_absolute_error": 0.1074008262845379,
+                  "worst_decile_mean_absolute_error": 0.08088982571737192,
+                  "max_absolute_error": 0.14379557894030412,
                   "directional_accuracy": 0.4,
-                  "mean_error": 0.01102964646834855
+                  "mean_error": 0.011024409224000302
                 }
               }
             },
@@ -879,36 +879,36 @@
                 },
                 "drift": {
                   "n": 18,
-                  "mae": 0.022017199518377984,
-                  "rmse": 0.02705088202509382,
-                  "p90_absolute_error": 0.04313362432067219,
-                  "p99_absolute_error": 0.05876690589492308,
+                  "mae": 0.022017993713460596,
+                  "rmse": 0.027051213108908977,
+                  "p90_absolute_error": 0.04312647656492873,
+                  "p99_absolute_error": 0.05877162341371376,
                   "worst_decile_mean_absolute_error": 0.05699715198902733,
-                  "max_absolute_error": 0.0596785973009906,
+                  "max_absolute_error": 0.05968574505673406,
                   "directional_accuracy": 0.5555555555555556,
-                  "mean_error": -0.001249429771658682
+                  "mean_error": -0.001256577527402145
                 },
                 "momentum": {
                   "n": 18,
-                  "mae": 0.033825578482690494,
-                  "rmse": 0.03922482118605525,
-                  "p90_absolute_error": 0.054817814845864954,
-                  "p99_absolute_error": 0.07215818969103562,
-                  "worst_decile_mean_absolute_error": 0.06550366248249362,
-                  "max_absolute_error": 0.07558627946513305,
+                  "mae": 0.03381912999852351,
+                  "rmse": 0.039218326103597566,
+                  "p90_absolute_error": 0.05480952393765025,
+                  "p99_absolute_error": 0.0721498987828209,
+                  "worst_decile_mean_absolute_error": 0.06549537157427891,
+                  "max_absolute_error": 0.07557798855691834,
                   "directional_accuracy": 0.6111111111111112,
-                  "mean_error": 0.024678066284041077
+                  "mean_error": 0.024672539011897934
                 },
                 "ridge": {
                   "n": 18,
-                  "mae": 0.020222137423223586,
-                  "rmse": 0.025051581637121456,
-                  "p90_absolute_error": 0.041403992601422225,
-                  "p99_absolute_error": 0.05341089953878794,
-                  "worst_decile_mean_absolute_error": 0.05178388162513471,
-                  "max_absolute_error": 0.054249060282185076,
+                  "mae": 0.02022264651479184,
+                  "rmse": 0.025053415328812008,
+                  "p90_absolute_error": 0.04139453799448469,
+                  "p99_absolute_error": 0.05342756744471785,
+                  "worst_decile_mean_absolute_error": 0.05178911283084223,
+                  "max_absolute_error": 0.05427161982156287,
                   "directional_accuracy": 0.6111111111111112,
-                  "mean_error": 0.0002689019907286184
+                  "mean_error": 0.00025821617611833923
                 }
               }
             }
@@ -920,47 +920,47 @@
               "metrics": {
                 "zero": {
                   "n": 268,
-                  "mae": 0.04854398711137074,
-                  "rmse": 0.07101689823682032,
-                  "p90_absolute_error": 0.10363688245090456,
+                  "mae": 0.049198104234459195,
+                  "rmse": 0.07230401903600799,
+                  "p90_absolute_error": 0.11529838239567146,
                   "p99_absolute_error": 0.26281989470356854,
-                  "worst_decile_mean_absolute_error": 0.17768081356338286,
+                  "worst_decile_mean_absolute_error": 0.1818852553742767,
                   "max_absolute_error": 0.32083450307477207,
                   "directional_accuracy": null,
-                  "mean_error": 0.008721097411470258
+                  "mean_error": 0.009375214534558708
                 },
                 "drift": {
                   "n": 268,
-                  "mae": 0.049229528500298506,
-                  "rmse": 0.0721003607565618,
-                  "p90_absolute_error": 0.10815456742212204,
-                  "p99_absolute_error": 0.2693014196352277,
-                  "worst_decile_mean_absolute_error": 0.18080154778973728,
-                  "max_absolute_error": 0.3273160280064312,
+                  "mae": 0.04988335444830313,
+                  "rmse": 0.07342579646604847,
+                  "p90_absolute_error": 0.12177785377673946,
+                  "p99_absolute_error": 0.26929936608463656,
+                  "worst_decile_mean_absolute_error": 0.18500500085405017,
+                  "max_absolute_error": 0.3273139744558401,
                   "directional_accuracy": 0.4664179104477612,
-                  "mean_error": 0.015202622343129413
+                  "mean_error": 0.015854685915626703
                 },
                 "momentum": {
                   "n": 268,
-                  "mae": 0.0794646118602315,
-                  "rmse": 0.0935215436816961,
-                  "p90_absolute_error": 0.13246110738448225,
-                  "p99_absolute_error": 0.26866426919074077,
-                  "worst_decile_mean_absolute_error": 0.17771472461437018,
-                  "max_absolute_error": 0.2849607156044919,
+                  "mae": 0.07999399871113076,
+                  "rmse": 0.09401788805383066,
+                  "p90_absolute_error": 0.13267503687311588,
+                  "p99_absolute_error": 0.268641557539818,
+                  "worst_decile_mean_absolute_error": 0.17875110962972104,
+                  "max_absolute_error": 0.28493800395356905,
                   "directional_accuracy": 0.5,
-                  "mean_error": -0.0018969806543703473
+                  "mean_error": -0.0012393042427044495
                 },
                 "ridge": {
                   "n": 268,
-                  "mae": 0.04869765537531271,
-                  "rmse": 0.07127158817290374,
-                  "p90_absolute_error": 0.1026508074528293,
-                  "p99_absolute_error": 0.2589099240623683,
-                  "worst_decile_mean_absolute_error": 0.17826378461882475,
-                  "max_absolute_error": 0.31536870239203385,
-                  "directional_accuracy": 0.4701492537313433,
-                  "mean_error": 0.010751768784246411
+                  "mae": 0.049337267320120226,
+                  "rmse": 0.07251471769995242,
+                  "p90_absolute_error": 0.11603188341037239,
+                  "p99_absolute_error": 0.25891338912245415,
+                  "worst_decile_mean_absolute_error": 0.18237012788564494,
+                  "max_absolute_error": 0.31537279467690327,
+                  "directional_accuracy": 0.47388059701492535,
+                  "mean_error": 0.011392845447872446
                 }
               }
             },
@@ -981,36 +981,36 @@
                 },
                 "drift": {
                   "n": 70,
-                  "mae": 0.04681279246216061,
-                  "rmse": 0.06242747310415202,
-                  "p90_absolute_error": 0.1123650884791239,
-                  "p99_absolute_error": 0.1689257490541989,
-                  "worst_decile_mean_absolute_error": 0.1494905179817001,
-                  "max_absolute_error": 0.17424673016130596,
+                  "mae": 0.04681156033180592,
+                  "rmse": 0.062426604937704765,
+                  "p90_absolute_error": 0.11236344563865097,
+                  "p99_absolute_error": 0.16892369550360775,
+                  "worst_decile_mean_absolute_error": 0.14948905115984928,
+                  "max_absolute_error": 0.1742446766107148,
                   "directional_accuracy": 0.2714285714285714,
-                  "mean_error": 0.026392906727942048
+                  "mean_error": 0.026390853177350886
                 },
                 "momentum": {
                   "n": 70,
-                  "mae": 0.07161330795304235,
-                  "rmse": 0.08160369110582777,
-                  "p90_absolute_error": 0.11246665705727821,
-                  "p99_absolute_error": 0.17893376979883,
-                  "worst_decile_mean_absolute_error": 0.15098570163954647,
-                  "max_absolute_error": 0.1984785732386846,
+                  "mae": 0.07159578753661616,
+                  "rmse": 0.0815879750909338,
+                  "p90_absolute_error": 0.11244394540635538,
+                  "p99_absolute_error": 0.1789110581479072,
+                  "worst_decile_mean_absolute_error": 0.1509629899886237,
+                  "max_absolute_error": 0.1984558615877618,
                   "directional_accuracy": 0.5714285714285714,
-                  "mean_error": 0.012168130308812733
+                  "mean_error": 0.012170725926061053
                 },
                 "ridge": {
                   "n": 70,
-                  "mae": 0.04622277497026974,
-                  "rmse": 0.0612692547381847,
-                  "p90_absolute_error": 0.10821858146269743,
-                  "p99_absolute_error": 0.1657171025587223,
-                  "worst_decile_mean_absolute_error": 0.1466840577433606,
-                  "max_absolute_error": 0.1720974702230994,
+                  "mae": 0.04622353995032721,
+                  "rmse": 0.0612699510323539,
+                  "p90_absolute_error": 0.10822007463141771,
+                  "p99_absolute_error": 0.16571910200099801,
+                  "worst_decile_mean_absolute_error": 0.14668550026827587,
+                  "max_absolute_error": 0.17209981786166825,
                   "directional_accuracy": 0.2714285714285714,
-                  "mean_error": 0.026610357921046223
+                  "mean_error": 0.026611413622767272
                 }
               }
             },
@@ -1032,137 +1032,137 @@
                 "drift": {
                   "n": 18,
                   "mae": 0.03408815397083486,
-                  "rmse": 0.05196774341824563,
-                  "p90_absolute_error": 0.07601202637380634,
-                  "p99_absolute_error": 0.14265256239765842,
+                  "rmse": 0.05196715455903399,
+                  "p90_absolute_error": 0.07601120495356987,
+                  "p99_absolute_error": 0.14265120705426826,
                   "worst_decile_mean_absolute_error": 0.12085588586061669,
-                  "max_absolute_error": 0.15388115334098312,
+                  "max_absolute_error": 0.15387909979039197,
                   "directional_accuracy": 0.5,
-                  "mean_error": 0.014902783359284263
+                  "mean_error": 0.014900729808693105
                 },
                 "momentum": {
                   "n": 18,
-                  "mae": 0.057402492161233526,
-                  "rmse": 0.0643297753630338,
-                  "p90_absolute_error": 0.08408897712535639,
-                  "p99_absolute_error": 0.12087670947476797,
-                  "worst_decile_mean_absolute_error": 0.10831832718643618,
-                  "max_absolute_error": 0.12734617913845414,
+                  "mae": 0.057384827543849104,
+                  "rmse": 0.06431367757245472,
+                  "p90_absolute_error": 0.08406626547443358,
+                  "p99_absolute_error": 0.12085399782384516,
+                  "worst_decile_mean_absolute_error": 0.10829561553551337,
+                  "max_absolute_error": 0.12732346748753134,
                   "directional_accuracy": 0.6666666666666666,
-                  "mean_error": 0.0535902254378677
+                  "mean_error": 0.05357508433725248
                 },
                 "ridge": {
                   "n": 18,
-                  "mae": 0.03217846461770548,
-                  "rmse": 0.04980842873300819,
-                  "p90_absolute_error": 0.074102588569767,
-                  "p99_absolute_error": 0.13653999966719954,
-                  "worst_decile_mean_absolute_error": 0.11581997991911536,
-                  "max_absolute_error": 0.1472139492343946,
+                  "mae": 0.03217923773948166,
+                  "rmse": 0.049809078686285355,
+                  "p90_absolute_error": 0.07410159531914787,
+                  "p99_absolute_error": 0.13654132846558503,
+                  "worst_decile_mean_absolute_error": 0.11582013650303104,
+                  "max_absolute_error": 0.14721588190084028,
                   "directional_accuracy": 0.6666666666666666,
-                  "mean_error": 0.0189325656993622
+                  "mean_error": 0.01893364001475054
                 }
               }
             }
           },
           "30": {
             "bear": {
-              "n": 254,
+              "n": 253,
               "sample_reliability": "DESCRIPTIVE_ONLY",
               "metrics": {
                 "zero": {
-                  "n": 254,
-                  "mae": 0.11330134066929322,
-                  "rmse": 0.14969243788568104,
-                  "p90_absolute_error": 0.25456766961448435,
-                  "p99_absolute_error": 0.33681062646946924,
+                  "n": 253,
+                  "mae": 0.11368125879313755,
+                  "rmse": 0.149984090998963,
+                  "p90_absolute_error": 0.2546907974607605,
+                  "p99_absolute_error": 0.336912800619178,
                   "worst_decile_mean_absolute_error": 0.3005779256131112,
                   "max_absolute_error": 0.39890694414707334,
                   "directional_accuracy": null,
-                  "mean_error": 0.01566009298015647
+                  "mean_error": 0.015654077318668247
                 },
                 "drift": {
-                  "n": 254,
-                  "mae": 0.1139110486051511,
-                  "rmse": 0.1549421052005262,
-                  "p90_absolute_error": 0.28185485263595106,
-                  "p99_absolute_error": 0.36409780949093595,
-                  "worst_decile_mean_absolute_error": 0.32786510863457785,
-                  "max_absolute_error": 0.42619412716854005,
-                  "directional_accuracy": 0.562992125984252,
-                  "mean_error": 0.04294727600162321
+                  "n": 253,
+                  "mae": 0.1141762179158529,
+                  "rmse": 0.15520770191749023,
+                  "p90_absolute_error": 0.28192323688596094,
+                  "p99_absolute_error": 0.3641452400443784,
+                  "worst_decile_mean_absolute_error": 0.3278103650383116,
+                  "max_absolute_error": 0.42613938357227377,
+                  "directional_accuracy": 0.5652173913043478,
+                  "mean_error": 0.042886516743868675
                 },
                 "momentum": {
-                  "n": 254,
-                  "mae": 0.19555014559240194,
-                  "rmse": 0.231963248286222,
-                  "p90_absolute_error": 0.3928261486485105,
-                  "p99_absolute_error": 0.4938163097008665,
-                  "worst_decile_mean_absolute_error": 0.44631209655599496,
-                  "max_absolute_error": 0.5559126273784706,
-                  "directional_accuracy": 0.4094488188976378,
-                  "mean_error": -0.001647620131966062
+                  "n": 253,
+                  "mae": 0.1957648353443387,
+                  "rmse": 0.2322488633419731,
+                  "p90_absolute_error": 0.39289397812703236,
+                  "p99_absolute_error": 0.49391060669718034,
+                  "worst_decile_mean_absolute_error": 0.4463042194026,
+                  "max_absolute_error": 0.5559047502250757,
+                  "directional_accuracy": 0.40711462450592883,
+                  "mean_error": -0.001100629258826076
                 },
                 "ridge": {
-                  "n": 254,
-                  "mae": 0.11667406554200564,
-                  "rmse": 0.156466144500764,
-                  "p90_absolute_error": 0.27827296150366376,
-                  "p99_absolute_error": 0.36394839516679495,
-                  "worst_decile_mean_absolute_error": 0.32675548107281005,
-                  "max_absolute_error": 0.4225338218473886,
-                  "directional_accuracy": 0.5039370078740157,
-                  "mean_error": 0.030127383798925763
+                  "n": 253,
+                  "mae": 0.11707352882960453,
+                  "rmse": 0.1567545576875236,
+                  "p90_absolute_error": 0.27838372445235154,
+                  "p99_absolute_error": 0.36407667242689945,
+                  "worst_decile_mean_absolute_error": 0.3266736722410982,
+                  "max_absolute_error": 0.42247258263907433,
+                  "directional_accuracy": 0.5059288537549407,
+                  "mean_error": 0.030099520548582306
                 }
               }
             },
             "bull": {
-              "n": 64,
+              "n": 65,
               "sample_reliability": "DESCRIPTIVE_ONLY",
               "metrics": {
                 "zero": {
-                  "n": 64,
-                  "mae": 0.15849813481035585,
-                  "rmse": 0.20672175005076251,
-                  "p90_absolute_error": 0.2988700142331909,
-                  "p99_absolute_error": 0.5695143624656712,
-                  "worst_decile_mean_absolute_error": 0.42498220140646453,
+                  "n": 65,
+                  "mae": 0.1632870744399545,
+                  "rmse": 0.2132409598140566,
+                  "p90_absolute_error": 0.30402677698278213,
+                  "p99_absolute_error": 0.5694972147128795,
+                  "worst_decile_mean_absolute_error": 0.4490023064954599,
                   "max_absolute_error": 0.5705946708915498,
                   "directional_accuracy": null,
-                  "mean_error": 0.1282201685448673
+                  "mean_error": 0.13347492304008887
                 },
                 "drift": {
-                  "n": 64,
-                  "mae": 0.1724068409715636,
-                  "rmse": 0.22466865983832984,
-                  "p90_absolute_error": 0.3261571972546576,
-                  "p99_absolute_error": 0.5968015454871379,
-                  "worst_decile_mean_absolute_error": 0.45226938442793124,
-                  "max_absolute_error": 0.5978818539130165,
-                  "directional_accuracy": 0.265625,
-                  "mean_error": 0.15550735156633405
+                  "n": 65,
+                  "mae": 0.1773704415826762,
+                  "rmse": 0.23126393625555267,
+                  "p90_absolute_error": 0.33125921640798256,
+                  "p99_absolute_error": 0.59672965413808,
+                  "worst_decile_mean_absolute_error": 0.47623474592066045,
+                  "max_absolute_error": 0.5978271103167503,
+                  "directional_accuracy": 0.26153846153846155,
+                  "mean_error": 0.16070736246528927
                 },
                 "momentum": {
-                  "n": 64,
-                  "mae": 0.17320628743966268,
-                  "rmse": 0.19214819433827443,
-                  "p90_absolute_error": 0.2557604424618667,
-                  "p99_absolute_error": 0.4125086792342739,
-                  "worst_decile_mean_absolute_error": 0.3201436976596127,
-                  "max_absolute_error": 0.41358898766015256,
-                  "directional_accuracy": 0.5625,
-                  "mean_error": 0.12331374094388615
+                  "n": 65,
+                  "mae": 0.1753516579436978,
+                  "rmse": 0.1945689971858095,
+                  "p90_absolute_error": 0.2630570446594691,
+                  "p99_absolute_error": 0.41249940863487705,
+                  "worst_decile_mean_absolute_error": 0.32826383683433835,
+                  "max_absolute_error": 0.4135968648135474,
+                  "directional_accuracy": 0.5692307692307692,
+                  "mean_error": 0.12622887045187337
                 },
                 "ridge": {
-                  "n": 64,
-                  "mae": 0.17208562142381975,
-                  "rmse": 0.22334705131631008,
-                  "p90_absolute_error": 0.3251765883973213,
-                  "p99_absolute_error": 0.5858166480321227,
-                  "worst_decile_mean_absolute_error": 0.4429647663510307,
-                  "max_absolute_error": 0.5878802399483591,
-                  "directional_accuracy": 0.265625,
-                  "mean_error": 0.162903144994901
+                  "n": 65,
+                  "mae": 0.17676490344871346,
+                  "rmse": 0.22942123624182809,
+                  "p90_absolute_error": 0.32728619851705665,
+                  "p99_absolute_error": 0.5856653769646891,
+                  "worst_decile_mean_absolute_error": 0.46472773942320333,
+                  "max_absolute_error": 0.5877440099287369,
+                  "directional_accuracy": 0.26153846153846155,
+                  "mean_error": 0.16771606039739778
                 }
               }
             },
@@ -1183,36 +1183,36 @@
                 },
                 "drift": {
                   "n": 15,
-                  "mae": 0.047353902437532035,
-                  "rmse": 0.05256389283001214,
-                  "p90_absolute_error": 0.07812427029999525,
-                  "p99_absolute_error": 0.0880582674605514,
-                  "worst_decile_mean_absolute_error": 0.08443973918148225,
-                  "max_absolute_error": 0.08946547290241164,
+                  "mae": 0.04740864603379833,
+                  "rmse": 0.05261321575554644,
+                  "p90_absolute_error": 0.07817901389626153,
+                  "p99_absolute_error": 0.08811301105681768,
+                  "worst_decile_mean_absolute_error": 0.08449448277774853,
+                  "max_absolute_error": 0.08952021649867792,
                   "directional_accuracy": 1.0,
-                  "mean_error": -0.047353902437532035
+                  "mean_error": -0.04740864603379833
                 },
                 "momentum": {
                   "n": 15,
-                  "mae": 0.08236459777239848,
-                  "rmse": 0.08546635431320729,
-                  "p90_absolute_error": 0.11149867204389527,
-                  "p99_absolute_error": 0.12050474494146673,
-                  "worst_decile_mean_absolute_error": 0.1182168890589951,
-                  "max_absolute_error": 0.12139446667353904,
+                  "mae": 0.0823567206190036,
+                  "rmse": 0.08545876306440617,
+                  "p90_absolute_error": 0.1114907948905004,
+                  "p99_absolute_error": 0.12049686778807187,
+                  "worst_decile_mean_absolute_error": 0.11820901190560024,
+                  "max_absolute_error": 0.12138658952014417,
                   "directional_accuracy": 1.0,
-                  "mean_error": 0.08236459777239848
+                  "mean_error": 0.0823567206190036
                 },
                 "ridge": {
                   "n": 15,
-                  "mae": 0.03079774512739916,
-                  "rmse": 0.03849943563069966,
-                  "p90_absolute_error": 0.06983838925759481,
-                  "p99_absolute_error": 0.07409061889174905,
-                  "worst_decile_mean_absolute_error": 0.07308162700445166,
-                  "max_absolute_error": 0.07448300462569804,
+                  "mae": 0.030834307399277918,
+                  "rmse": 0.03852340907555278,
+                  "p90_absolute_error": 0.06985095963019078,
+                  "p99_absolute_error": 0.07409874487935075,
+                  "worst_decile_mean_absolute_error": 0.07307804823075725,
+                  "max_absolute_error": 0.07449568246491489,
                   "directional_accuracy": 1.0,
-                  "mean_error": -0.029926127867349814
+                  "mean_error": -0.029968573403910643
                 }
               }
             }
@@ -1223,10 +1223,10 @@
           "1": {
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
-              "0.1": 0.017423962267271068,
-              "1.0": 0.017423916284881047,
-              "10.0": 0.017423467640022398,
-              "100.0": 0.017419796276253105
+              "0.1": 0.01741685663569388,
+              "1.0": 0.017416813351798635,
+              "10.0": 0.017416390985311135,
+              "100.0": 0.017412925699010564
             },
             "validation_folds": [
               {
@@ -1239,62 +1239,62 @@
               {
                 "fold": 2,
                 "train_rows": 2565,
+                "validation_rows": 202,
+                "validation_start": "2024-10-28T00:00:00+00:00",
+                "validation_end": "2025-05-17T00:00:00+00:00"
+              },
+              {
+                "fold": 3,
+                "train_rows": 2767,
+                "validation_rows": 202,
+                "validation_start": "2025-05-18T00:00:00+00:00",
+                "validation_end": "2025-12-05T00:00:00+00:00"
+              }
+            ],
+            "final_train_rows": 2972,
+            "final_holdout_rows": 362
+          },
+          "3": {
+            "selected_alpha": 100.0,
+            "validation_mae_by_alpha": {
+              "0.1": 0.03119339851327517,
+              "1.0": 0.03119320556160728,
+              "10.0": 0.031191320137069815,
+              "100.0": 0.031175881819837586
+            },
+            "validation_folds": [
+              {
+                "fold": 1,
+                "train_rows": 2362,
+                "validation_rows": 201,
+                "validation_start": "2024-04-10T00:00:00+00:00",
+                "validation_end": "2024-10-27T00:00:00+00:00"
+              },
+              {
+                "fold": 2,
+                "train_rows": 2563,
                 "validation_rows": 201,
                 "validation_start": "2024-10-28T00:00:00+00:00",
                 "validation_end": "2025-05-16T00:00:00+00:00"
               },
               {
                 "fold": 3,
-                "train_rows": 2766,
-                "validation_rows": 202,
+                "train_rows": 2764,
+                "validation_rows": 201,
                 "validation_start": "2025-05-17T00:00:00+00:00",
-                "validation_end": "2025-12-04T00:00:00+00:00"
+                "validation_end": "2025-12-03T00:00:00+00:00"
               }
             ],
-            "final_train_rows": 2971,
-            "final_holdout_rows": 362
-          },
-          "3": {
-            "selected_alpha": 100.0,
-            "validation_mae_by_alpha": {
-              "0.1": 0.03120881043635696,
-              "1.0": 0.031208616839498857,
-              "10.0": 0.031206725439021962,
-              "100.0": 0.031191261791997008
-            },
-            "validation_folds": [
-              {
-                "fold": 1,
-                "train_rows": 2362,
-                "validation_rows": 200,
-                "validation_start": "2024-04-10T00:00:00+00:00",
-                "validation_end": "2024-10-26T00:00:00+00:00"
-              },
-              {
-                "fold": 2,
-                "train_rows": 2562,
-                "validation_rows": 201,
-                "validation_start": "2024-10-27T00:00:00+00:00",
-                "validation_end": "2025-05-15T00:00:00+00:00"
-              },
-              {
-                "fold": 3,
-                "train_rows": 2763,
-                "validation_rows": 201,
-                "validation_start": "2025-05-16T00:00:00+00:00",
-                "validation_end": "2025-12-02T00:00:00+00:00"
-              }
-            ],
-            "final_train_rows": 2969,
+            "final_train_rows": 2970,
             "final_holdout_rows": 360
           },
           "7": {
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
-              "0.1": 0.046078181064367396,
-              "1.0": 0.04607746346793751,
-              "10.0": 0.04607045144950956,
-              "100.0": 0.04601407633235332
+              "0.1": 0.04600607251024246,
+              "1.0": 0.04600535590889235,
+              "10.0": 0.04599835284837892,
+              "100.0": 0.04594199628054566
             },
             "validation_folds": [
               {
@@ -1307,59 +1307,59 @@
               {
                 "fold": 2,
                 "train_rows": 2557,
-                "validation_rows": 199,
+                "validation_rows": 200,
                 "validation_start": "2024-10-26T00:00:00+00:00",
-                "validation_end": "2025-05-12T00:00:00+00:00"
+                "validation_end": "2025-05-13T00:00:00+00:00"
               },
               {
                 "fold": 3,
-                "train_rows": 2756,
+                "train_rows": 2757,
                 "validation_rows": 200,
-                "validation_start": "2025-05-13T00:00:00+00:00",
-                "validation_end": "2025-11-28T00:00:00+00:00"
+                "validation_start": "2025-05-14T00:00:00+00:00",
+                "validation_end": "2025-11-29T00:00:00+00:00"
               }
             ],
-            "final_train_rows": 2965,
+            "final_train_rows": 2966,
             "final_holdout_rows": 356
           },
           "30": {
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
-              "0.1": 0.09569245569394787,
-              "1.0": 0.09569151090904068,
-              "10.0": 0.09568217836342628,
-              "100.0": 0.09560005679776558
+              "0.1": 0.09576959632229949,
+              "1.0": 0.09576868266188504,
+              "10.0": 0.09575965331481402,
+              "100.0": 0.09568006210919883
             },
             "validation_folds": [
               {
                 "fold": 1,
                 "train_rows": 2335,
-                "validation_rows": 191,
+                "validation_rows": 192,
                 "validation_start": "2024-04-10T00:00:00+00:00",
-                "validation_end": "2024-10-17T00:00:00+00:00"
+                "validation_end": "2024-10-18T00:00:00+00:00"
               },
               {
                 "fold": 2,
-                "train_rows": 2526,
+                "train_rows": 2527,
                 "validation_rows": 192,
-                "validation_start": "2024-10-18T00:00:00+00:00",
-                "validation_end": "2025-04-27T00:00:00+00:00"
+                "validation_start": "2024-10-19T00:00:00+00:00",
+                "validation_end": "2025-04-28T00:00:00+00:00"
               },
               {
                 "fold": 3,
-                "train_rows": 2718,
+                "train_rows": 2719,
                 "validation_rows": 192,
-                "validation_start": "2025-04-28T00:00:00+00:00",
-                "validation_end": "2025-11-05T00:00:00+00:00"
+                "validation_start": "2025-04-29T00:00:00+00:00",
+                "validation_end": "2025-11-06T00:00:00+00:00"
               }
             ],
-            "final_train_rows": 2942,
+            "final_train_rows": 2943,
             "final_holdout_rows": 333
           }
         },
         "validation_method": "three purged expanding chronological folds; alpha chosen by weighted mean MAE",
-        "holdout_start_utc": "2025-12-08T00:00:00+00:00",
-        "holdout_end_utc": "2026-12-07T00:00:00+00:00",
+        "holdout_start_utc": "2025-12-09T00:00:00+00:00",
+        "holdout_end_utc": "2026-12-08T00:00:00+00:00",
         "holdout_is_untouched": false,
         "holdout_training_and_tuning_excluded_in_this_run": true,
         "holdout_globally_unseen": false,
@@ -1379,8 +1379,8 @@
           "target": "log(Open[t+h+2]/Open[t+2]); signal after close t; one complete daily bar reserved for execution latency; entry at first open not passed at the 16:00 UTC run",
           "target_unit": "natural-log return units",
           "horizon_unit": "daily sessions",
-          "historical_window_start_utc": "2025-12-08T00:00:00+00:00",
-          "historical_window_end_utc": "2026-12-07T00:00:00+00:00",
+          "historical_window_start_utc": "2025-12-09T00:00:00+00:00",
+          "historical_window_end_utc": "2026-12-08T00:00:00+00:00",
           "sample_role": "historical_continuity_diagnostic_only",
           "data_qa_status": "PASS",
           "calibration_status": "NOT_CALIBRATED"
@@ -1397,7 +1397,7 @@
     "No calibrated probability or live trading claim is permitted."
   ],
   "supplemental_data": {
-    "retrieved_at_utc": "2026-12-08T17:02:55.986025+00:00",
+    "retrieved_at_utc": "2026-12-09T17:23:34.939122+00:00",
     "coverage": {
       "spot_ohlcv": {
         "status": "PASS",
@@ -1418,7 +1418,7 @@
         "status": "PARTIAL"
       },
       "us_spot_etf_flows": {
-        "status": "STALE"
+        "status": "PASS"
       },
       "global_etp_flows": {
         "status": "UNAVAILABLE",
@@ -1440,21 +1440,21 @@
         "reason": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
       },
       "geopolitical_regulatory_news": {
-        "status": "PARTIAL",
+        "status": "PASS",
         "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
       }
     },
     "spot_live": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-08T17:02:56.224359+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:35.236997+00:00",
       "venues": {
         "Bitstamp_BTCUSD_USD": {
-          "last_trade_price": 46360.91,
-          "price_change_24h_pct": -2.1942570422022634,
-          "base_volume_24h_btc": 2466.41719686,
-          "last_trade_timestamp_utc": "2026-12-08T17:02:55+00:00",
+          "last_trade_price": 50789.15,
+          "price_change_24h_pct": 7.410451197004719,
+          "base_volume_24h_btc": 3141.93400582,
+          "last_trade_timestamp_utc": "2026-12-09T17:23:34+00:00",
           "snapshot_type": "24h ticker last-trade snapshot",
-          "last_trade_age_seconds": 1.224359,
+          "last_trade_age_seconds": 1.236997,
           "status": "PASS"
         }
       },
@@ -1464,7 +1464,7 @@
     },
     "cvd": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-08T17:02:57.159495+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:36.355819+00:00",
       "markets": {
         "spot": {
           "status": "PASS",
@@ -1472,37 +1472,37 @@
           "24h": {
             "status": "PASS",
             "hours": 24,
-            "start_candle_open_utc": "2026-12-07T17:00:00+00:00",
-            "end_candle_close_utc": "2026-12-08T16:59:59.999000+00:00",
-            "total_volume_btc": 28924.40241,
-            "taker_buy_volume_btc": 13092.384710000002,
-            "taker_sell_volume_btc": 15832.017699999997,
-            "cumulative_delta_btc": -2739.6329899999946,
-            "delta_pct_of_total_volume": -9.47170126858982,
+            "start_candle_open_utc": "2026-12-08T17:00:00+00:00",
+            "end_candle_close_utc": "2026-12-09T16:59:59.999000+00:00",
+            "total_volume_btc": 32568.996599999995,
+            "taker_buy_volume_btc": 16681.293370000003,
+            "taker_sell_volume_btc": 15887.703229999992,
+            "cumulative_delta_btc": 793.5901400000112,
+            "delta_pct_of_total_volume": 2.4366428900054333,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           },
           "7d": {
             "status": "PASS",
             "hours": 168,
-            "start_candle_open_utc": "2026-12-01T17:00:00+00:00",
-            "end_candle_close_utc": "2026-12-08T16:59:59.999000+00:00",
-            "total_volume_btc": 519127.88857999985,
-            "taker_buy_volume_btc": 255955.74893,
-            "taker_sell_volume_btc": 263172.13964999985,
-            "cumulative_delta_btc": -7216.39071999985,
-            "delta_pct_of_total_volume": -1.390098832821187,
+            "start_candle_open_utc": "2026-12-02T17:00:00+00:00",
+            "end_candle_close_utc": "2026-12-09T16:59:59.999000+00:00",
+            "total_volume_btc": 533186.14493,
+            "taker_buy_volume_btc": 262127.52943,
+            "taker_sell_volume_btc": 271058.61549999996,
+            "cumulative_delta_btc": -8931.086069999961,
+            "delta_pct_of_total_volume": -1.6750409129953088,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           },
           "30d": {
             "status": "PASS",
             "hours": 720,
-            "start_candle_open_utc": "2026-11-08T17:00:00+00:00",
-            "end_candle_close_utc": "2026-12-08T16:59:59.999000+00:00",
-            "total_volume_btc": 1056468.2446899996,
-            "taker_buy_volume_btc": 522317.79399999994,
-            "taker_sell_volume_btc": 534150.4506899996,
-            "cumulative_delta_btc": -11832.656689999683,
-            "delta_pct_of_total_volume": -1.1200200999389005,
+            "start_candle_open_utc": "2026-11-09T17:00:00+00:00",
+            "end_candle_close_utc": "2026-12-09T16:59:59.999000+00:00",
+            "total_volume_btc": 1070175.4089300002,
+            "taker_buy_volume_btc": 529097.0541200002,
+            "taker_sell_volume_btc": 541078.3548099999,
+            "cumulative_delta_btc": -11981.300689999713,
+            "delta_pct_of_total_volume": -1.1195641938716427,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           }
         },
@@ -1517,10 +1517,58 @@
       "measurement_note": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
     },
     "news": {
-      "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-08T17:03:13.098681+00:00",
+      "status": "PASS",
+      "retrieved_at_utc": "2026-12-09T17:23:52.378119+00:00",
       "window": "7d for GDELT; latest items for official RSS",
       "articles": [
+        {
+          "title": "With Duterte in court , Lerma tells ICC of pain seeing killings cheered",
+          "url": "https://www.philstar.com/headlines/2026/12/09/2575755/duterte-court-lerma-tells-icc-pain-seeing-killings-cheered",
+          "seen_at_utc": "2026-12-09T15:15:00+00:00",
+          "source": "philstar.com",
+          "source_country": "Philippines",
+          "language": "English",
+          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "keyword_tags": [
+            "regulatory"
+          ]
+        },
+        {
+          "title": "Gadi Eisenkot Gets UTJ Support , Moves Closer To Removing Benjamin Netanyahu As Israel PM",
+          "url": "https://www.oneindia.com/international/gadi-eisenkot-gets-utj-support-moves-closer-to-removing-benjamin-netanyahu-as-israel-pm-8284293.html",
+          "seen_at_utc": "2026-12-09T15:15:00+00:00",
+          "source": "oneindia.com",
+          "source_country": "India",
+          "language": "English",
+          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "keyword_tags": [
+            "geopolitical"
+          ]
+        },
+        {
+          "title": "2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing",
+          "url": "https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms",
+          "seen_at_utc": "2026-12-09T15:15:00+00:00",
+          "source": "timesofindia.indiatimes.com",
+          "source_country": "India",
+          "language": "English",
+          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "keyword_tags": [
+            "geopolitical"
+          ]
+        },
+        {
+          "title": "Donald Trump Jr .  Awesome  Prediction for Truth Social Backfires as Bitcoin Prices Slump",
+          "url": "https://www.thedailybeast.com/donald-trump-jrs-awesome-prediction-for-truth-social-backfires-as-bitcoin-prices-slump",
+          "seen_at_utc": "2026-12-09T15:15:00+00:00",
+          "source": "thedailybeast.com",
+          "source_country": "United States",
+          "language": "English",
+          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "keyword_tags": [
+            "crypto"
+          ]
+        },
         {
           "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
           "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
@@ -1809,50 +1857,6 @@
           "keyword_tags": [
             "macro_monetary"
           ]
-        },
-        {
-          "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
-          "published_at_utc": "2026-11-10T16:15:35+00:00",
-          "source": "SEC",
-          "snippet": "The Securities and Exchange Commission today provided its enforcement results for the past fiscal year which ended September 30. Throughout the fiscal year, the SEC\u2019s Division of Enforcement remained focused on its fundamental responsibility: protecting\u2026",
-          "date_semantics": "publisher RSS publication/update date",
-          "keyword_tags": [
-            "regulatory"
-          ]
-        },
-        {
-          "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-          "published_at_utc": "2026-11-09T21:00:00+00:00",
-          "source": "Federal Reserve",
-          "snippet": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-          "date_semantics": "publisher RSS publication/update date",
-          "keyword_tags": [
-            "macro_monetary"
-          ]
-        },
-        {
-          "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-          "published_at_utc": "2026-11-05T16:00:00+00:00",
-          "source": "Federal Reserve",
-          "snippet": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-          "date_semantics": "publisher RSS publication/update date",
-          "keyword_tags": [
-            "macro_monetary"
-          ]
-        },
-        {
-          "title": "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers",
-          "published_at_utc": "2026-11-04T16:28:00+00:00",
-          "source": "SEC",
-          "snippet": "The Securities and Exchange Commission today adopted amendments to the rules that define which registered investment companies, investment advisers, and business development companies qualify as small entities for purposes of the Regulatory Flexibility\u2026",
-          "date_semantics": "publisher RSS publication/update date",
-          "keyword_tags": [
-            "regulatory"
-          ]
         }
       ],
       "source_status": {
@@ -1882,14 +1886,12 @@
           "relevant_article_count": 0
         },
         "GDELT": {
-          "status": "FAIL",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Bitcoin+OR+cryptocurrency+OR+%22digital+assets%22+OR+ETF+OR+SEC+OR+CFTC+OR+Federal+Reserve+OR+FOMC+OR+sanctions+OR+election+OR+tariff+OR+war+OR+conflict%29&mode=ArtList&format=json&maxrecords=50&timespan=7d&sort=DateDesc",
+          "status": "PASS",
+          "article_count": 50,
           "relevant_article_count": 0
         }
       },
-      "errors": {
-        "GDELT": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Bitcoin+OR+cryptocurrency+OR+%22digital+assets%22+OR+ETF+OR+SEC+OR+CFTC+OR+Federal+Reserve+OR+FOMC+OR+sanctions+OR+election+OR+tariff+OR+war+OR+conflict%29&mode=ArtList&format=json&maxrecords=50&timespan=7d&sort=DateDesc"
-      },
+      "errors": {},
       "interpretation_limit": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
     },
     "binance_futures": {
@@ -1902,7 +1904,7 @@
       },
       "symbol": "BTCUSDT perpetual",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-08T17:03:13.153095+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:52.541631+00:00",
       "status": "FAIL",
       "errors": {
         "premium_index": "HTTPError: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT",
@@ -1922,7 +1924,7 @@
       "venue": "Bybit Linear",
       "symbol": "BTCUSDT perpetual",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-08T17:03:13.248621+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:52.735116+00:00",
       "status": "FAIL",
       "errors": {
         "ticker": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT",
@@ -1935,49 +1937,34 @@
       "venue": "OKX",
       "instrument": "BTC-USDT-SWAP",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-08T17:03:14.437473+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:54.041651+00:00",
       "status": "PASS",
-      "last_price_usdt": 46350.3,
-      "ticker_timestamp_utc": "2026-12-08T17:03:12.570000+00:00",
-      "volume_24h_contracts": 15372535.79,
-      "volume_24h_base_currency": 153725.3579,
-      "open_interest_contracts": 3126962.630000009,
-      "open_interest_btc": 31269.62630000009,
-      "open_interest_usd": 1450454123.776024,
-      "open_interest_timestamp_utc": "2026-12-08T17:03:13.591000+00:00",
+      "last_price_usdt": 50786.1,
+      "ticker_timestamp_utc": "2026-12-09T17:23:52.687000+00:00",
+      "volume_24h_contracts": 19360710.01,
+      "volume_24h_base_currency": 193607.1001,
+      "open_interest_contracts": 3271591.9200000083,
+      "open_interest_btc": 32715.919200000084,
+      "open_interest_usd": 1661055921.2143242,
+      "open_interest_timestamp_utc": "2026-12-09T17:23:53.084000+00:00",
       "open_interest_history": {
-        "timestamp_utc": "2026-12-08T00:00:00+00:00",
-        "contracts": 3120989.450000009,
-        "btc": 31209.89450000009,
-        "usd": 1443910164.0952542,
+        "timestamp_utc": "2026-12-09T00:00:00+00:00",
+        "contracts": 3269970.750000008,
+        "btc": 32699.70750000008,
+        "usd": 1661043771.906754,
         "history_rows": 100,
-        "change_1d_pct": -8.0797918170187,
-        "change_7d_pct": -5.525108598967332,
-        "change_30d_pct": -7.608163386619681
+        "change_1d_pct": 6.673978869046326,
+        "change_7d_pct": -3.361681457476118,
+        "change_30d_pct": -5.823225000532172
       },
-      "funding_rate_predicted_current": 3.67681811485e-05,
-      "settled_funding_rate": 5.592521334e-06,
+      "funding_rate_predicted_current": -8.04167048263e-05,
+      "settled_funding_rate": -3.77710391027e-05,
       "funding_settlement_state": "settled",
       "funding_rate_unit": "fraction per provider funding interval",
-      "funding_timestamp_utc": "2026-12-09T00:00:00+00:00",
-      "last_settled_funding_time_utc": "2026-12-08T16:00:00+00:00",
-      "next_funding_time_utc": "2026-12-09T08:00:00+00:00",
+      "funding_timestamp_utc": "2026-12-10T00:00:00+00:00",
+      "last_settled_funding_time_utc": "2026-12-09T16:00:00+00:00",
+      "next_funding_time_utc": "2026-12-10T08:00:00+00:00",
       "funding_history": [
-        {
-          "funding_time_utc": "2026-11-05T16:00:00+00:00",
-          "funding_rate": 0.0001,
-          "funding_rate_field": "realizedRate"
-        },
-        {
-          "funding_time_utc": "2026-11-06T00:00:00+00:00",
-          "funding_rate": 2.77913953074e-05,
-          "funding_rate_field": "realizedRate"
-        },
-        {
-          "funding_time_utc": "2026-11-06T08:00:00+00:00",
-          "funding_rate": 2.65658804118e-05,
-          "funding_rate_field": "realizedRate"
-        },
         {
           "funding_time_utc": "2026-11-06T16:00:00+00:00",
           "funding_rate": 4.10739588384e-05,
@@ -2462,15 +2449,24 @@
           "funding_time_utc": "2026-12-08T16:00:00+00:00",
           "funding_rate": 5.592521334e-06,
           "funding_rate_field": "realizedRate"
+        },
+        {
+          "funding_time_utc": "2026-12-09T00:00:00+00:00",
+          "funding_rate": -6.7190965897e-06,
+          "funding_rate_field": "realizedRate"
+        },
+        {
+          "funding_time_utc": "2026-12-09T08:00:00+00:00",
+          "funding_rate": 7.3752166779e-06,
+          "funding_rate_field": "realizedRate"
+        },
+        {
+          "funding_time_utc": "2026-12-09T16:00:00+00:00",
+          "funding_rate": -3.77710391027e-05,
+          "funding_rate_field": "realizedRate"
         }
       ],
       "daily_taker_volume": [
-        {
-          "timestamp_utc": "2026-11-09T00:00:00+00:00",
-          "sell_volume_btc": 40583.711,
-          "buy_volume_btc": 41703.5511,
-          "delta_btc": 1119.840099999994
-        },
         {
           "timestamp_utc": "2026-11-10T00:00:00+00:00",
           "sell_volume_btc": 47748.1282,
@@ -2641,17 +2637,23 @@
         },
         {
           "timestamp_utc": "2026-12-08T00:00:00+00:00",
-          "sell_volume_btc": 0.0,
-          "buy_volume_btc": 56329.2207,
-          "delta_btc": 56329.2207
+          "sell_volume_btc": 75501.0651,
+          "buy_volume_btc": 75592.7828,
+          "delta_btc": 91.71769999999378
+        },
+        {
+          "timestamp_utc": "2026-12-09T00:00:00+00:00",
+          "sell_volume_btc": 76886.7715,
+          "buy_volume_btc": 83248.9826,
+          "delta_btc": 6362.2111
         }
       ],
       "daily_taker_volume_history_rows": 30,
       "daily_taker_volume_summary": {
         "closed_daily_rows": 29,
         "cumulative_delta_btc": {
-          "1d": 3717.002999999997,
-          "7d": -25428.650399999984,
+          "1d": 91.71769999999378,
+          "7d": -26704.88839999999,
           "30d": null
         },
         "measurement_note": "OKX BTC-USDT perpetual contract taker volume in BTC; buy minus sell. Completed UTC daily bars only; exchange-specific derivatives delta proxy, not spot CVD or total-market CVD."
@@ -2670,180 +2672,186 @@
       "status": "PARTIAL",
       "venue": "Deribit",
       "instrument_scope": "active BTC options",
-      "retrieved_at_utc": "2026-12-08T17:03:17.151955+00:00",
+      "retrieved_at_utc": "2026-12-09T17:23:56.686646+00:00",
       "open_interest_unit": "BTC underlying base currency; provider reports an 8-hour delay",
       "implied_volatility_unit": "percent",
-      "total_call_open_interest_btc": 265210.9000000001,
-      "total_put_open_interest_btc": 205943.59999999998,
-      "put_call_open_interest_ratio": 0.7765276615704706,
-      "total_call_volume_usd_24h": 17352885.229999997,
-      "total_put_volume_usd_24h": 41410852.47,
-      "put_call_volume_ratio": 2.3863958022616396,
+      "total_call_open_interest_btc": 268878.50000000006,
+      "total_put_open_interest_btc": 209118.49999999997,
+      "put_call_open_interest_ratio": 0.7777434789319336,
+      "total_call_volume_usd_24h": 35070181.4,
+      "total_put_volume_usd_24h": 40239504.56,
+      "put_call_volume_ratio": 1.1473993847091992,
       "expiry_term_structure": [
         {
-          "expiry_date": "2026-12-09",
-          "call_open_interest_btc": 950.5000000000001,
-          "put_open_interest_btc": 737.9,
-          "call_volume_usd_24h": 167655.75000000003,
-          "put_volume_usd_24h": 451063.6,
-          "days_to_expiry": 1,
-          "underlying_price_usd": 46314.63,
-          "nearest_atm_instrument": "BTC-9DEC26-46500-P",
-          "nearest_atm_mark_iv_pct": 84.27
-        },
-        {
           "expiry_date": "2026-12-10",
-          "call_open_interest_btc": 505.70000000000005,
-          "put_open_interest_btc": 393.79999999999995,
-          "call_volume_usd_24h": 260125.64,
-          "put_volume_usd_24h": 205012.66999999998,
-          "days_to_expiry": 2,
-          "underlying_price_usd": 46305.53,
-          "nearest_atm_instrument": "BTC-10DEC26-46500-P",
-          "nearest_atm_mark_iv_pct": 91.08
+          "call_open_interest_btc": 1262.9,
+          "put_open_interest_btc": 1126.8,
+          "call_volume_usd_24h": 476782.74999999994,
+          "put_volume_usd_24h": 273734.64,
+          "days_to_expiry": 1,
+          "underlying_price_usd": 50784.69,
+          "nearest_atm_instrument": "BTC-10DEC26-51000-C",
+          "nearest_atm_mark_iv_pct": 85.91
         },
         {
           "expiry_date": "2026-12-11",
-          "call_open_interest_btc": 18676.500000000004,
-          "put_open_interest_btc": 15345.100000000002,
-          "call_volume_usd_24h": 442334.04999999993,
-          "put_volume_usd_24h": 1218437.4,
-          "days_to_expiry": 3,
-          "underlying_price_usd": 46301.8,
-          "nearest_atm_instrument": "BTC-11DEC26-46500-P",
-          "nearest_atm_mark_iv_pct": 92.36
+          "call_open_interest_btc": 19340.300000000003,
+          "put_open_interest_btc": 15742.600000000002,
+          "call_volume_usd_24h": 1738023.5500000003,
+          "put_volume_usd_24h": 2738629.8599999994,
+          "days_to_expiry": 2,
+          "underlying_price_usd": 50782.4,
+          "nearest_atm_instrument": "BTC-11DEC26-51000-C",
+          "nearest_atm_mark_iv_pct": 79.93
         },
         {
           "expiry_date": "2026-12-12",
-          "call_open_interest_btc": 2.7,
-          "put_open_interest_btc": 11.799999999999999,
-          "call_volume_usd_24h": 87814.51999999999,
-          "put_volume_usd_24h": 69942.78,
+          "call_open_interest_btc": 231.6,
+          "put_open_interest_btc": 187.6,
+          "call_volume_usd_24h": 142185.56,
+          "put_volume_usd_24h": 334469.25000000006,
+          "days_to_expiry": 3,
+          "underlying_price_usd": 50782.95,
+          "nearest_atm_instrument": "BTC-12DEC26-51000-P",
+          "nearest_atm_mark_iv_pct": 77.11
+        },
+        {
+          "expiry_date": "2026-12-13",
+          "call_open_interest_btc": 3.3,
+          "put_open_interest_btc": 1.5999999999999999,
+          "call_volume_usd_24h": 19434.46,
+          "put_volume_usd_24h": 55336.13,
           "days_to_expiry": 4,
-          "underlying_price_usd": 46298.47,
-          "nearest_atm_instrument": "BTC-12DEC26-46500-C",
-          "nearest_atm_mark_iv_pct": 90.32
+          "underlying_price_usd": 50784.38,
+          "nearest_atm_instrument": "BTC-13DEC26-51000-C",
+          "nearest_atm_mark_iv_pct": 68.68
         },
         {
           "expiry_date": "2026-12-18",
-          "call_open_interest_btc": 13986.8,
-          "put_open_interest_btc": 7792.9,
-          "call_volume_usd_24h": 1186050.5299999998,
-          "put_volume_usd_24h": 755765.07,
-          "days_to_expiry": 10,
-          "underlying_price_usd": 46298.92,
-          "nearest_atm_instrument": "BTC-18DEC26-46000-P",
-          "nearest_atm_mark_iv_pct": 83.62
+          "call_open_interest_btc": 14429.7,
+          "put_open_interest_btc": 8383.7,
+          "call_volume_usd_24h": 3105540.69,
+          "put_volume_usd_24h": 1577971.2899999998,
+          "days_to_expiry": 9,
+          "underlying_price_usd": 50797.33,
+          "nearest_atm_instrument": "BTC-18DEC26-51000-C",
+          "nearest_atm_mark_iv_pct": 71.67
         },
         {
           "expiry_date": "2026-12-25",
-          "call_open_interest_btc": 115161.30000000003,
-          "put_open_interest_btc": 88191.09999999999,
-          "call_volume_usd_24h": 2675163.64,
-          "put_volume_usd_24h": 10243633.519999998,
-          "days_to_expiry": 17,
-          "underlying_price_usd": 46327.22,
-          "nearest_atm_instrument": "BTC-25DEC26-46000-P",
-          "nearest_atm_mark_iv_pct": 78.46
+          "call_open_interest_btc": 116010.10000000002,
+          "put_open_interest_btc": 87888.79999999997,
+          "call_volume_usd_24h": 5224521.44,
+          "put_volume_usd_24h": 7500441.370000001,
+          "days_to_expiry": 16,
+          "underlying_price_usd": 50832.64,
+          "nearest_atm_instrument": "BTC-25DEC26-51000-P",
+          "nearest_atm_mark_iv_pct": 67.07
         },
         {
           "expiry_date": "2027-01-29",
-          "call_open_interest_btc": 31380.700000000008,
-          "put_open_interest_btc": 30021.899999999994,
-          "call_volume_usd_24h": 2712298.5599999996,
-          "put_volume_usd_24h": 6770991.35,
-          "days_to_expiry": 52,
-          "underlying_price_usd": 46359.73,
-          "nearest_atm_instrument": "BTC-29JAN27-46000-P",
-          "nearest_atm_mark_iv_pct": 70.95
+          "call_open_interest_btc": 31834.900000000012,
+          "put_open_interest_btc": 29846.099999999995,
+          "call_volume_usd_24h": 10919132.169999998,
+          "put_volume_usd_24h": 8705924.179999998,
+          "days_to_expiry": 51,
+          "underlying_price_usd": 50894.3,
+          "nearest_atm_instrument": "BTC-29JAN27-51000-C",
+          "nearest_atm_mark_iv_pct": 62.54
         },
         {
           "expiry_date": "2027-02-26",
-          "call_open_interest_btc": 6896.0,
-          "put_open_interest_btc": 6264.9000000000015,
-          "call_volume_usd_24h": 1644115.7600000002,
-          "put_volume_usd_24h": 1153751.9300000004,
-          "days_to_expiry": 80,
-          "underlying_price_usd": 46424.74,
-          "nearest_atm_instrument": "BTC-26FEB27-46000-P",
-          "nearest_atm_mark_iv_pct": 68.6
+          "call_open_interest_btc": 7730.5,
+          "put_open_interest_btc": 7218.5,
+          "call_volume_usd_24h": 2980539.46,
+          "put_volume_usd_24h": 3580375.88,
+          "days_to_expiry": 79,
+          "underlying_price_usd": 50964.48,
+          "nearest_atm_instrument": "BTC-26FEB27-51000-P",
+          "nearest_atm_mark_iv_pct": 60.6
         },
         {
           "expiry_date": "2027-03-26",
-          "call_open_interest_btc": 41045.00000000002,
-          "put_open_interest_btc": 26196.8,
-          "call_volume_usd_24h": 3629657.1899999995,
-          "put_volume_usd_24h": 11302591.110000001,
-          "days_to_expiry": 108,
-          "underlying_price_usd": 46567.42,
-          "nearest_atm_instrument": "BTC-26MAR27-46000-C",
-          "nearest_atm_mark_iv_pct": 67.47
+          "call_open_interest_btc": 41121.40000000001,
+          "put_open_interest_btc": 26787.6,
+          "call_volume_usd_24h": 6881225.770000001,
+          "put_volume_usd_24h": 5569644.039999999,
+          "days_to_expiry": 107,
+          "underlying_price_usd": 51118.55,
+          "nearest_atm_instrument": "BTC-26MAR27-52000-P",
+          "nearest_atm_mark_iv_pct": 59.42
         },
         {
           "expiry_date": "2027-06-25",
-          "call_open_interest_btc": 17426.999999999996,
-          "put_open_interest_btc": 12687.499999999998,
-          "call_volume_usd_24h": 2595695.55,
-          "put_volume_usd_24h": 6259994.26,
-          "days_to_expiry": 199,
-          "underlying_price_usd": 46960.57,
-          "nearest_atm_instrument": "BTC-25JUN27-46000-C",
-          "nearest_atm_mark_iv_pct": 64.69
+          "call_open_interest_btc": 17599.699999999993,
+          "put_open_interest_btc": 13346.899999999998,
+          "call_volume_usd_24h": 2395968.75,
+          "put_volume_usd_24h": 5623720.180000002,
+          "days_to_expiry": 198,
+          "underlying_price_usd": 51590.67,
+          "nearest_atm_instrument": "BTC-25JUN27-52000-P",
+          "nearest_atm_mark_iv_pct": 58.28
         },
         {
           "expiry_date": "2027-09-24",
-          "call_open_interest_btc": 19178.7,
-          "put_open_interest_btc": 18299.899999999994,
-          "call_volume_usd_24h": 1951974.0400000003,
-          "put_volume_usd_24h": 2979668.78,
-          "days_to_expiry": 290,
-          "underlying_price_usd": 47447.37,
-          "nearest_atm_instrument": "BTC-24SEP27-48000-C",
-          "nearest_atm_mark_iv_pct": 63.07
+          "call_open_interest_btc": 19314.100000000002,
+          "put_open_interest_btc": 18588.299999999996,
+          "call_volume_usd_24h": 1186826.8,
+          "put_volume_usd_24h": 4279257.74,
+          "days_to_expiry": 289,
+          "underlying_price_usd": 52101.74,
+          "nearest_atm_instrument": "BTC-24SEP27-52000-C",
+          "nearest_atm_mark_iv_pct": 58.16
         }
       ],
       "top_strikes_by_open_interest": [
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 60000.0,
-          "call_open_interest_btc": 7000.3,
-          "put_open_interest_btc": 6426.1
+          "call_open_interest_btc": 6632.6,
+          "put_open_interest_btc": 6419.8
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 80000.0,
-          "call_open_interest_btc": 8248.9,
+          "call_open_interest_btc": 8250.2,
           "put_open_interest_btc": 3371.0
         },
         {
           "expiry_date": "2026-12-25",
-          "strike_usd": 50000.0,
-          "call_open_interest_btc": 1428.2,
-          "put_open_interest_btc": 6555.8
+          "strike_usd": 45000.0,
+          "call_open_interest_btc": 386.3,
+          "put_open_interest_btc": 7442.4
         },
         {
           "expiry_date": "2026-12-25",
-          "strike_usd": 45000.0,
-          "call_open_interest_btc": 384.6,
-          "put_open_interest_btc": 7289.6
+          "strike_usd": 50000.0,
+          "call_open_interest_btc": 1605.9,
+          "put_open_interest_btc": 5541.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 35000.0,
           "call_open_interest_btc": 99.0,
-          "put_open_interest_btc": 6995.0
+          "put_open_interest_btc": 6982.4
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 70000.0,
-          "call_open_interest_btc": 3679.0,
-          "put_open_interest_btc": 3096.7
+          "call_open_interest_btc": 3677.2,
+          "put_open_interest_btc": 3096.5
+        },
+        {
+          "expiry_date": "2026-12-25",
+          "strike_usd": 40000.0,
+          "call_open_interest_btc": 287.1,
+          "put_open_interest_btc": 6439.1
         },
         {
           "expiry_date": "2027-09-24",
           "strike_usd": 48000.0,
-          "call_open_interest_btc": 102.5,
-          "put_open_interest_btc": 6565.2
+          "call_open_interest_btc": 109.2,
+          "put_open_interest_btc": 6540.6
         },
         {
           "expiry_date": "2026-12-25",
@@ -2853,26 +2861,20 @@
         },
         {
           "expiry_date": "2026-12-25",
-          "strike_usd": 40000.0,
-          "call_open_interest_btc": 287.1,
-          "put_open_interest_btc": 6289.5
+          "strike_usd": 62000.0,
+          "call_open_interest_btc": 3572.7,
+          "put_open_interest_btc": 2981.2
         },
         {
           "expiry_date": "2027-09-24",
           "strike_usd": 70000.0,
-          "call_open_interest_btc": 6318.2,
+          "call_open_interest_btc": 6318.3,
           "put_open_interest_btc": 200.2
         },
         {
           "expiry_date": "2026-12-25",
-          "strike_usd": 62000.0,
-          "call_open_interest_btc": 3243.0,
-          "put_open_interest_btc": 2983.2
-        },
-        {
-          "expiry_date": "2026-12-25",
           "strike_usd": 90000.0,
-          "call_open_interest_btc": 5555.0,
+          "call_open_interest_btc": 5554.1,
           "put_open_interest_btc": 650.1
         },
         {
@@ -2884,44 +2886,44 @@
         {
           "expiry_date": "2027-01-29",
           "strike_usd": 50000.0,
-          "call_open_interest_btc": 1218.5,
-          "put_open_interest_btc": 4216.9
+          "call_open_interest_btc": 1326.1,
+          "put_open_interest_btc": 4216.5
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 55000.0,
-          "call_open_interest_btc": 1690.2,
+          "call_open_interest_btc": 1797.7,
           "put_open_interest_btc": 3696.5
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 75000.0,
-          "call_open_interest_btc": 3007.8,
+          "call_open_interest_btc": 3005.7,
           "put_open_interest_btc": 2321.8
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 20000.0,
-          "call_open_interest_btc": 20.8,
-          "put_open_interest_btc": 4761.1
+          "call_open_interest_btc": 27.6,
+          "put_open_interest_btc": 4761.0
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 44000.0,
           "call_open_interest_btc": 163.9,
-          "put_open_interest_btc": 4554.6
+          "put_open_interest_btc": 4539.6
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 58000.0,
-          "call_open_interest_btc": 2019.3,
+          "call_open_interest_btc": 2087.7,
           "put_open_interest_btc": 2505.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 65000.0,
-          "call_open_interest_btc": 3274.9,
-          "put_open_interest_btc": 1244.7
+          "call_open_interest_btc": 3277.5,
+          "put_open_interest_btc": 1244.6
         },
         {
           "expiry_date": "2026-12-25",
@@ -2932,7 +2934,7 @@
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 68000.0,
-          "call_open_interest_btc": 3231.7,
+          "call_open_interest_btc": 3231.5,
           "put_open_interest_btc": 1252.3
         },
         {
@@ -2950,20 +2952,32 @@
         {
           "expiry_date": "2027-03-26",
           "strike_usd": 50000.0,
-          "call_open_interest_btc": 964.0,
-          "put_open_interest_btc": 2680.9
+          "call_open_interest_btc": 968.8,
+          "put_open_interest_btc": 2681.9
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 54000.0,
-          "call_open_interest_btc": 627.0,
-          "put_open_interest_btc": 2949.9
+          "call_open_interest_btc": 648.8,
+          "put_open_interest_btc": 2953.9
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 30000.0,
           "call_open_interest_btc": 341.6,
-          "put_open_interest_btc": 3160.0
+          "put_open_interest_btc": 3156.9
+        },
+        {
+          "expiry_date": "2027-03-26",
+          "strike_usd": 55000.0,
+          "call_open_interest_btc": 733.5,
+          "put_open_interest_btc": 2740.5
+        },
+        {
+          "expiry_date": "2027-03-26",
+          "strike_usd": 60000.0,
+          "call_open_interest_btc": 1549.8,
+          "put_open_interest_btc": 1897.2
         },
         {
           "expiry_date": "2026-12-25",
@@ -2974,38 +2988,32 @@
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 86000.0,
-          "call_open_interest_btc": 3255.1,
+          "call_open_interest_btc": 3257.0,
           "put_open_interest_btc": 162.1
-        },
-        {
-          "expiry_date": "2027-03-26",
-          "strike_usd": 60000.0,
-          "call_open_interest_btc": 1538.7,
-          "put_open_interest_btc": 1834.7
-        },
-        {
-          "expiry_date": "2027-03-26",
-          "strike_usd": 55000.0,
-          "call_open_interest_btc": 631.8,
-          "put_open_interest_btc": 2737.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 52000.0,
-          "call_open_interest_btc": 1542.1,
-          "put_open_interest_btc": 1778.4
+          "call_open_interest_btc": 1592.0,
+          "put_open_interest_btc": 1778.5
         },
         {
           "expiry_date": "2027-03-26",
           "strike_usd": 40000.0,
           "call_open_interest_btc": 203.9,
-          "put_open_interest_btc": 3036.5
+          "put_open_interest_btc": 3076.8
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 56000.0,
-          "call_open_interest_btc": 328.4,
-          "put_open_interest_btc": 2729.4
+          "call_open_interest_btc": 381.1,
+          "put_open_interest_btc": 2725.1
+        },
+        {
+          "expiry_date": "2027-01-29",
+          "strike_usd": 60000.0,
+          "call_open_interest_btc": 2321.3,
+          "put_open_interest_btc": 777.9
         },
         {
           "expiry_date": "2026-12-25",
@@ -3016,90 +3024,29 @@
         {
           "expiry_date": "2026-12-18",
           "strike_usd": 60000.0,
-          "call_open_interest_btc": 2556.3,
+          "call_open_interest_btc": 2543.4,
           "put_open_interest_btc": 456.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 82000.0,
-          "call_open_interest_btc": 1615.0,
+          "call_open_interest_btc": 1611.7,
           "put_open_interest_btc": 1387.6
-        },
-        {
-          "expiry_date": "2027-01-29",
-          "strike_usd": 60000.0,
-          "call_open_interest_btc": 2155.6,
-          "put_open_interest_btc": 777.9
         },
         {
           "expiry_date": "2027-01-29",
           "strike_usd": 35000.0,
           "call_open_interest_btc": 7.4,
-          "put_open_interest_btc": 2896.8
+          "put_open_interest_btc": 2907.5
         },
         {
           "expiry_date": "2026-12-11",
           "strike_usd": 55000.0,
-          "call_open_interest_btc": 1945.6,
-          "put_open_interest_btc": 951.7
+          "call_open_interest_btc": 1934.0,
+          "put_open_interest_btc": 951.1
         }
       ],
       "sampled_25d_skew": [
-        {
-          "expiry_date": "2026-12-09",
-          "call_25d_instrument": null,
-          "put_25d_instrument": null,
-          "call_25d_mark_iv_pct": null,
-          "put_25d_mark_iv_pct": null,
-          "put_minus_call_25d_skew_vol_points": null,
-          "greeks_samples": [
-            {
-              "instrument_name": "BTC-9DEC26-39000-P",
-              "expiry_date": "2026-12-09",
-              "option_type": "put",
-              "delta": -0.01335,
-              "gamma": 1e-05,
-              "mark_iv_pct": 191.14,
-              "ticker_timestamp_utc": "2026-12-08T17:03:13.224000+00:00"
-            },
-            {
-              "instrument_name": "BTC-9DEC26-41500-P",
-              "expiry_date": "2026-12-09",
-              "option_type": "put",
-              "delta": -0.03947,
-              "gamma": 3e-05,
-              "mark_iv_pct": 153.95,
-              "ticker_timestamp_utc": "2026-12-08T17:03:14.420000+00:00"
-            },
-            {
-              "instrument_name": "BTC-9DEC26-44000-P",
-              "expiry_date": "2026-12-09",
-              "option_type": "put",
-              "delta": -0.1422,
-              "gamma": 0.0001,
-              "mark_iv_pct": 118.54,
-              "ticker_timestamp_utc": "2026-12-08T17:03:14.420000+00:00"
-            },
-            {
-              "instrument_name": "BTC-9DEC26-48500-C",
-              "expiry_date": "2026-12-09",
-              "option_type": "call",
-              "delta": 0.07788,
-              "gamma": 0.0001,
-              "mark_iv_pct": 77.82,
-              "ticker_timestamp_utc": "2026-12-08T17:03:14.820000+00:00"
-            },
-            {
-              "instrument_name": "BTC-9DEC26-51000-C",
-              "expiry_date": "2026-12-09",
-              "option_type": "call",
-              "delta": 0.00982,
-              "gamma": 1e-05,
-              "mark_iv_pct": 99.16,
-              "ticker_timestamp_utc": "2026-12-08T17:03:13.224000+00:00"
-            }
-          ]
-        },
         {
           "expiry_date": "2026-12-10",
           "call_25d_instrument": null,
@@ -3109,13 +3056,49 @@
           "put_minus_call_25d_skew_vol_points": null,
           "greeks_samples": [
             {
-              "instrument_name": "BTC-10DEC26-51000-C",
+              "instrument_name": "BTC-10DEC26-43000-P",
+              "expiry_date": "2026-12-10",
+              "option_type": "put",
+              "delta": -0.01093,
+              "gamma": 1e-05,
+              "mark_iv_pct": 180.67,
+              "ticker_timestamp_utc": "2026-12-09T17:23:53.273000+00:00"
+            },
+            {
+              "instrument_name": "BTC-10DEC26-45500-P",
+              "expiry_date": "2026-12-10",
+              "option_type": "put",
+              "delta": -0.02846,
+              "gamma": 2e-05,
+              "mark_iv_pct": 143.56,
+              "ticker_timestamp_utc": "2026-12-09T17:23:54.279000+00:00"
+            },
+            {
+              "instrument_name": "BTC-10DEC26-48000-P",
+              "expiry_date": "2026-12-10",
+              "option_type": "put",
+              "delta": -0.09649,
+              "gamma": 8e-05,
+              "mark_iv_pct": 107.91,
+              "ticker_timestamp_utc": "2026-12-09T17:23:54.540000+00:00"
+            },
+            {
+              "instrument_name": "BTC-10DEC26-53000-C",
               "expiry_date": "2026-12-10",
               "option_type": "call",
-              "delta": 0.05528,
-              "gamma": 4e-05,
-              "mark_iv_pct": 89.1,
-              "ticker_timestamp_utc": "2026-12-08T17:03:14.362000+00:00"
+              "delta": 0.1253,
+              "gamma": 0.00011,
+              "mark_iv_pct": 89.63,
+              "ticker_timestamp_utc": "2026-12-09T17:23:54.279000+00:00"
+            },
+            {
+              "instrument_name": "BTC-10DEC26-56000-C",
+              "expiry_date": "2026-12-10",
+              "option_type": "call",
+              "delta": 0.01567,
+              "gamma": 2e-05,
+              "mark_iv_pct": 110.1,
+              "ticker_timestamp_utc": "2026-12-09T17:23:54.279000+00:00"
             }
           ]
         },
@@ -3126,24 +3109,43 @@
           "call_25d_mark_iv_pct": null,
           "put_25d_mark_iv_pct": null,
           "put_minus_call_25d_skew_vol_points": null,
-          "greeks_samples": []
+          "greeks_samples": [
+            {
+              "instrument_name": "BTC-11DEC26-56000-C",
+              "expiry_date": "2026-12-11",
+              "option_type": "call",
+              "delta": 0.04762,
+              "gamma": 3e-05,
+              "mark_iv_pct": 86.78,
+              "ticker_timestamp_utc": "2026-12-09T17:23:54.279000+00:00"
+            }
+          ]
         },
         {
           "expiry_date": "2026-12-12",
           "call_25d_instrument": null,
-          "put_25d_instrument": "BTC-12DEC26-42000-P",
+          "put_25d_instrument": null,
           "call_25d_mark_iv_pct": null,
-          "put_25d_mark_iv_pct": 111.21,
+          "put_25d_mark_iv_pct": null,
+          "put_minus_call_25d_skew_vol_points": null,
+          "greeks_samples": []
+        },
+        {
+          "expiry_date": "2026-12-13",
+          "call_25d_instrument": null,
+          "put_25d_instrument": "BTC-13DEC26-48000-P",
+          "call_25d_mark_iv_pct": null,
+          "put_25d_mark_iv_pct": 78.07,
           "put_minus_call_25d_skew_vol_points": null,
           "greeks_samples": [
             {
-              "instrument_name": "BTC-12DEC26-42000-P",
-              "expiry_date": "2026-12-12",
+              "instrument_name": "BTC-13DEC26-48000-P",
+              "expiry_date": "2026-12-13",
               "option_type": "put",
-              "delta": -0.17558,
-              "gamma": 5e-05,
-              "mark_iv_pct": 111.21,
-              "ticker_timestamp_utc": "2026-12-08T17:03:15.732000+00:00"
+              "delta": -0.22213,
+              "gamma": 8e-05,
+              "mark_iv_pct": 78.07,
+              "ticker_timestamp_utc": "2026-12-09T17:23:55.286000+00:00"
             }
           ]
         }
@@ -3155,47 +3157,15 @@
       "ticker_greeks_sample_count": 7,
       "ticker_greeks_errors": [
         {
-          "instrument_name": "BTC-9DEC26-53000-C",
+          "instrument_name": "BTC-11DEC26-43000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-10DEC26-39000-P",
+          "instrument_name": "BTC-11DEC26-46000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-10DEC26-42000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-10DEC26-44000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-10DEC26-48500-C",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-10DEC26-53000-C",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-11DEC26-40000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-11DEC26-42000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-11DEC26-44000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-11DEC26-48500-C",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-11DEC26-51000-C",
+          "instrument_name": "BTC-11DEC26-48000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
@@ -3203,23 +3173,43 @@
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-12DEC26-40000-P",
+          "instrument_name": "BTC-11DEC26-58000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-12DEC26-44000-P",
+          "instrument_name": "BTC-12DEC26-43000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-12DEC26-48500-C",
+          "instrument_name": "BTC-12DEC26-46000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-12DEC26-51000-C",
+          "instrument_name": "BTC-12DEC26-48000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
           "instrument_name": "BTC-12DEC26-53000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-12DEC26-55000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-13DEC26-43000-P",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-13DEC26-46000-P",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-13DEC26-53000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-13DEC26-56000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         }
       ],
@@ -3231,35 +3221,35 @@
       "source": "The Commoner Bitcoin ETF Tracker by TFTC, tftc.io/bitcoin-etf-flows",
       "source_url": "https://www.tftc.io/bitcoin-etf-flows/latest.json",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "status": "STALE",
-      "retrieved_at_utc": "2026-12-08T17:03:17.311861+00:00",
-      "updated_through": "2026-12-04",
-      "business_sessions_behind_approx": 2,
+      "status": "PASS",
+      "retrieved_at_utc": "2026-12-09T17:23:57.017386+00:00",
+      "updated_through": "2026-12-08",
+      "business_sessions_behind_approx": 1,
       "latest_session": {
-        "date": "2026-12-04",
-        "netFlowUsd": -535599577.09000003,
-        "vendorNetFlowUsd": -535599577.09,
-        "totalNetAssetsUsd": 56037941070.57104,
-        "btcCloseUsd": 48686,
+        "date": "2026-12-08",
+        "netFlowUsd": 418131502.25,
+        "vendorNetFlowUsd": 418131502.25,
+        "totalNetAssetsUsd": 55863269118.43868,
+        "btcCloseUsd": null,
         "perEtfUsd": {
-          "BTC": 4304780,
-          "ARKB": 6719511.96,
-          "BITB": -10464550.8,
+          "BTC": -3145800,
+          "ARKB": 0,
+          "BITB": -1808882.95,
           "BRRR": 0,
           "BTCO": 0,
           "BTCW": 0,
           "EZBC": 0,
-          "FBTC": 0,
-          "GBTC": -11259870,
+          "FBTC": 298192435.2,
+          "GBTC": -10969530,
           "HODL": 0,
-          "IBIT": -528353760,
-          "MSBT": 3454311.75
+          "IBIT": 135863280,
+          "MSBT": 0
         }
       },
-      "cumulative_net_flow_usd": 49453769367.22,
-      "last_21_sessions_net_flow_usd": -7139551577.465,
-      "last_30_sessions_net_flow_usd": -7919691518.425001,
-      "history_rows_available": 744,
+      "cumulative_net_flow_usd": 50085779620.895004,
+      "last_21_sessions_net_flow_usd": -5665420777.84,
+      "last_30_sessions_net_flow_usd": -7260089019.94,
+      "history_rows_available": 746,
       "history_coverage_start": "2024-01-11",
       "full_history_error": null,
       "global_etp_flows": {
@@ -3269,14 +3259,14 @@
     },
     "macro": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-08T17:07:18.421288+00:00",
+      "retrieved_at_utc": "2026-12-09T17:27:58.368585+00:00",
       "series": {
         "DGS2": {
           "label": "US Treasury 2Y yield",
-          "value": 4.79,
+          "value": 4.83,
           "unit": "percent",
-          "observation_date": "2026-12-07",
-          "retrieved_at_utc": "2026-12-08T17:04:17.678393+00:00",
+          "observation_date": "2026-12-08",
+          "retrieved_at_utc": "2026-12-09T17:24:57.537703+00:00",
           "age_calendar_days": 1,
           "status": "PASS",
           "previous_value": null,
@@ -3287,8 +3277,8 @@
           "label": "US Treasury 10Y yield",
           "value": 5.01,
           "unit": "percent",
-          "observation_date": "2026-12-07",
-          "retrieved_at_utc": "2026-12-08T17:04:17.768904+00:00",
+          "observation_date": "2026-12-08",
+          "retrieved_at_utc": "2026-12-09T17:24:57.627143+00:00",
           "age_calendar_days": 1,
           "status": "PASS",
           "previous_value": null,
@@ -3297,10 +3287,10 @@
         },
         "VIXCLS": {
           "label": "CBOE VIX",
-          "value": 23.26,
+          "value": 21.83,
           "unit": "index points",
-          "observation_date": "2026-12-07",
-          "retrieved_at_utc": "2026-12-08T17:07:18.419330+00:00",
+          "observation_date": "2026-12-08",
+          "retrieved_at_utc": "2026-12-09T17:27:58.367085+00:00",
           "age_calendar_days": 1,
           "status": "PASS",
           "previous_value": null,
@@ -3309,42 +3299,42 @@
         }
       },
       "errors": {
-        "DFII10": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DFII10&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "FEDFUNDS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=FEDFUNDS&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "CPIAUCSL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPIAUCSL&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "PCEPILFE": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PCEPILFE&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "UNRATE": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=UNRATE&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "PAYEMS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PAYEMS&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "DTWEXBGS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "WALCL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "RRPONTSYD": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "NFCI": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NFCI&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "SP500": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=SP500&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "NASDAQCOM": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-12-08&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
-        "M2SL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=M2SL&cosd=2021-12-09&coed=2026-12-08 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))"
+        "DFII10": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DFII10&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "FEDFUNDS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=FEDFUNDS&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "CPIAUCSL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPIAUCSL&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "PCEPILFE": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PCEPILFE&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "UNRATE": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=UNRATE&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "PAYEMS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PAYEMS&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "DTWEXBGS": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "WALCL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "RRPONTSYD": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "NFCI": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NFCI&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "SP500": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=SP500&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "NASDAQCOM": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-12-09&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))",
+        "M2SL": "ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=M2SL&cosd=2021-12-10&coed=2026-12-09 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)\"))"
       },
       "acquisition_method": "4-worker bounded concurrency; 8s connect/30s read timeout; 2 bounded retries for transient HTTP/network errors",
       "source_note": "FRED observation dates are not release timestamps; monthly/weekly series naturally lag the run date."
     }
   },
-  "supplemental_acquisition_seconds": 262.435,
+  "supplemental_acquisition_seconds": 263.43,
   "cross_checks": [
     {
       "venue": "Coinbase",
       "status": "PASS",
       "overlap_rows": 300,
-      "overlap_start_utc": "2026-02-11T00:00:00+00:00",
-      "overlap_end_utc": "2026-12-07T00:00:00+00:00",
-      "return_correlation": 0.9775284020443031,
-      "median_absolute_log_basis": 0.0006573867155681582,
+      "overlap_start_utc": "2026-02-12T00:00:00+00:00",
+      "overlap_end_utc": "2026-12-08T00:00:00+00:00",
+      "return_correlation": 0.97752005789512,
+      "median_absolute_log_basis": 0.0006557584393798377,
       "p99_absolute_log_basis": 0.002440201507170565,
       "warning": "USDT/USD quote basis is not FX-adjusted; venues remain separate.",
       "metric_metadata": {
         "primary_series": "Binance spot BTCUSDT / USDT",
         "secondary_series": "Coinbase Exchange BTC-USD / USD",
         "timeframe": "1 daily session",
-        "overlap_start_utc": "2026-02-11T00:00:00+00:00",
-        "overlap_end_utc": "2026-12-07T00:00:00+00:00",
+        "overlap_start_utc": "2026-02-12T00:00:00+00:00",
+        "overlap_end_utc": "2026-12-08T00:00:00+00:00",
         "overlap_rows_unit": "daily observations",
         "return_correlation_unit": "dimensionless",
         "absolute_log_basis_unit": "log price-ratio units; USDT/USD not FX-adjusted",
@@ -3355,18 +3345,18 @@
       "venue": "Kraken",
       "status": "PASS",
       "overlap_rows": 720,
-      "overlap_start_utc": "2024-12-18T00:00:00+00:00",
-      "overlap_end_utc": "2026-12-07T00:00:00+00:00",
-      "return_correlation": 0.9998377576400705,
-      "median_absolute_log_basis": 0.0004487587926868255,
+      "overlap_start_utc": "2024-12-19T00:00:00+00:00",
+      "overlap_end_utc": "2026-12-08T00:00:00+00:00",
+      "return_correlation": 0.9998373799953322,
+      "median_absolute_log_basis": 0.00045103839109836817,
       "p99_absolute_log_basis": 0.001998935241858722,
       "warning": "USDT/USD quote basis is not FX-adjusted; venues remain separate.",
       "metric_metadata": {
         "primary_series": "Binance spot BTCUSDT / USDT",
         "secondary_series": "Kraken XBT/USD / USD",
         "timeframe": "1 daily session",
-        "overlap_start_utc": "2024-12-18T00:00:00+00:00",
-        "overlap_end_utc": "2026-12-07T00:00:00+00:00",
+        "overlap_start_utc": "2024-12-19T00:00:00+00:00",
+        "overlap_end_utc": "2026-12-08T00:00:00+00:00",
         "overlap_rows_unit": "daily observations",
         "return_correlation_unit": "dimensionless",
         "absolute_log_basis_unit": "log price-ratio units; USDT/USD not FX-adjusted",
@@ -3384,13 +3374,13 @@
     "robust_volume_z": "dimensionless rolling score versus prior 90 completed sessions; minimum 60 sessions"
   },
   "performance": {
-    "acquisition_and_qa_seconds": 308.727,
-    "walk_forward_seconds": 0.212,
-    "pre_report_review_seconds": 0.013,
-    "total_seconds_before_report": 308.998
+    "acquisition_and_qa_seconds": 312.93,
+    "walk_forward_seconds": 0.128,
+    "pre_report_review_seconds": 0.009,
+    "total_seconds_before_report": 313.094
   },
   "market_snapshot": {
-    "as_of_utc": "2026-12-08T17:07:18.421328+00:00",
+    "as_of_utc": "2026-12-09T17:27:58.368615+00:00",
     "warning": "These are last closed daily candles, not live spot quotes; USD and USDT are not converted or combined.",
     "venues": [
       {
@@ -3398,95 +3388,95 @@
         "symbol": "BTCUSDT",
         "quote_currency": "USDT",
         "snapshot_type": "latest_closed_daily_candle_not_realtime_spot",
-        "candle_open_timestamp_utc": "2026-12-07T00:00:00+00:00",
-        "candle_close_timestamp_utc": "2026-12-08T00:00:00+00:00",
-        "retrieved_at_utc": "2026-12-08T17:02:53.428668+00:00",
-        "open_quote_per_btc": 46428.48,
-        "high_quote_per_btc": 48766.96,
-        "low_quote_per_btc": 45867.57,
-        "close_quote_per_btc": 47428.06,
-        "volume_btc": 47593.23317,
-        "prior_30d_median_volume_btc": 21466.034675000003,
-        "volume_vs_prior_30d_median": 2.2171413533319466,
-        "intraday_range_pct": 6.244852297555292,
-        "prior_close_quote_per_btc": 46428.74,
-        "close_change_1d_pct": 2.152373723689238,
-        "close_change_7d_pct": -20.439751489446223,
-        "close_change_30d_pct": -37.48574325347622,
-        "volume_7d_btc": 517961.42385,
-        "volume_30d_btc": 1040355.9404800001,
-        "sma_20_quote_per_btc": 57023.6735,
-        "sma_50_quote_per_btc": 68531.8312,
-        "sma_200_quote_per_btc": 70612.4363,
-        "high_20d_quote_per_btc": 65002.0,
+        "candle_open_timestamp_utc": "2026-12-08T00:00:00+00:00",
+        "candle_close_timestamp_utc": "2026-12-09T00:00:00+00:00",
+        "retrieved_at_utc": "2026-12-09T17:23:32.232282+00:00",
+        "open_quote_per_btc": 47427.88,
+        "high_quote_per_btc": 48168.0,
+        "low_quote_per_btc": 46191.05,
+        "close_quote_per_btc": 47328.08,
+        "volume_btc": 25943.58618,
+        "prior_30d_median_volume_btc": 22345.65944,
+        "volume_vs_prior_30d_median": 1.1610123321560832,
+        "intraday_range_pct": 4.168328839492714,
+        "prior_close_quote_per_btc": 47428.06,
+        "close_change_1d_pct": -0.21080347794111276,
+        "close_change_7d_pct": -20.718597059249213,
+        "close_change_30d_pct": -36.770648634147854,
+        "volume_7d_btc": 520476.77265999996,
+        "volume_30d_btc": 1056841.86724,
+        "sma_20_quote_per_btc": 56236.66650000001,
+        "sma_50_quote_per_btc": 67839.6248,
+        "sma_200_quote_per_btc": 70471.3792,
+        "high_20d_quote_per_btc": 64603.12,
         "low_20d_quote_per_btc": 40832.87,
         "high_50d_quote_per_btc": 84898.0,
         "low_50d_quote_per_btc": 40832.87,
-        "atr_14_quote_per_btc": 3849.392051457734,
-        "atr_14_pct_of_close": 8.116275579177673
+        "atr_14_quote_per_btc": 3715.6461906393242,
+        "atr_14_pct_of_close": 7.850828072128267
       },
       {
         "venue": "Bitstamp",
         "symbol": "BTC/USD",
         "quote_currency": "USD",
         "snapshot_type": "latest_closed_daily_candle_not_realtime_spot",
-        "candle_open_timestamp_utc": "2026-12-07T00:00:00+00:00",
-        "candle_close_timestamp_utc": "2026-12-08T00:00:00+00:00",
-        "retrieved_at_utc": "2026-12-08T17:02:55.349099+00:00",
-        "open_quote_per_btc": 46384.76,
-        "high_quote_per_btc": 48730.0,
-        "low_quote_per_btc": 45840.02,
-        "close_quote_per_btc": 47408.34,
-        "volume_btc": 3812.46546356,
-        "prior_30d_median_volume_btc": 1509.5828921050002,
-        "volume_vs_prior_30d_median": 2.525509187669584,
-        "intraday_range_pct": 6.230451553484384,
-        "prior_close_quote_per_btc": 46405.63,
-        "close_change_1d_pct": 2.1607507537339643,
-        "close_change_7d_pct": -20.374496507675456,
-        "close_change_30d_pct": -37.41258445834445,
-        "volume_7d_btc": 33210.106494470005,
-        "volume_30d_btc": 68835.21933989,
-        "sma_20_quote_per_btc": 56947.5155,
-        "sma_50_quote_per_btc": 68438.95,
-        "sma_200_quote_per_btc": 70551.09605000001,
-        "high_20d_quote_per_btc": 64936.34,
+        "candle_open_timestamp_utc": "2026-12-08T00:00:00+00:00",
+        "candle_close_timestamp_utc": "2026-12-09T00:00:00+00:00",
+        "retrieved_at_utc": "2026-12-09T17:23:34.486810+00:00",
+        "open_quote_per_btc": 47401.01,
+        "high_quote_per_btc": 48150.0,
+        "low_quote_per_btc": 46161.51,
+        "close_quote_per_btc": 47287.13,
+        "volume_btc": 2160.52538935,
+        "prior_30d_median_volume_btc": 1707.00605827,
+        "volume_vs_prior_30d_median": 1.2656811490989248,
+        "intraday_range_pct": 4.195037194355137,
+        "prior_close_quote_per_btc": 47408.34,
+        "close_change_1d_pct": -0.25567231419618697,
+        "close_change_7d_pct": -20.692510949676358,
+        "close_change_30d_pct": -36.73329451562511,
+        "volume_7d_btc": 33974.07445564,
+        "volume_30d_btc": 69806.33980095001,
+        "sma_20_quote_per_btc": 56163.063,
+        "sma_50_quote_per_btc": 67747.8924,
+        "sma_200_quote_per_btc": 70410.27665,
+        "high_20d_quote_per_btc": 64504.62,
         "low_20d_quote_per_btc": 40782.16,
         "high_50d_quote_per_btc": 84842.65,
         "low_50d_quote_per_btc": 40782.16,
-        "atr_14_quote_per_btc": 3856.354699356281,
-        "atr_14_pct_of_close": 8.134338176270845
+        "atr_14_quote_per_btc": 3722.9357922594036,
+        "atr_14_pct_of_close": 7.873042394959059
       }
     ]
   },
   "cycle_comparison": {
     "status": "PASS",
     "source": "Bitstamp BTC/USD daily OHLCV; same venue and quote currency",
-    "latest_closed_session_utc": "2026-12-07T00:00:00+00:00",
-    "current_cycle_elapsed_sessions": 961,
-    "comparison_horizon_days": 961,
+    "latest_closed_session_utc": "2026-12-08T00:00:00+00:00",
+    "current_cycle_elapsed_sessions": 962,
+    "comparison_horizon_days": 962,
     "cycles": [
       {
         "cycle": "2012 cycle",
         "halving_date": "2012-11-28",
         "status": "INSUFFICIENT_HISTORY",
-        "first_available_session_utc": "2016-12-10T00:00:00+00:00"
+        "first_available_session_utc": "2016-12-11T00:00:00+00:00"
       },
       {
         "cycle": "2016 cycle",
         "halving_date": "2016-07-09",
         "status": "INSUFFICIENT_HISTORY",
-        "first_available_session_utc": "2016-12-10T00:00:00+00:00"
+        "first_available_session_utc": "2016-12-11T00:00:00+00:00"
       },
       {
         "cycle": "2020 cycle",
         "halving_date": "2020-05-11",
         "status": "PASS",
-        "elapsed_sessions": 961,
-        "comparison_target_session_utc": "2022-12-28T00:00:00+00:00",
+        "elapsed_sessions": 962,
+        "comparison_target_session_utc": "2022-12-29T00:00:00+00:00",
         "start_close_usd": 8571.98,
-        "close_at_same_elapsed_horizon_usd": 16540.0,
-        "return_at_same_elapsed_horizon_pct": 92.95425327637257,
+        "close_at_same_elapsed_horizon_usd": 16628.0,
+        "return_at_same_elapsed_horizon_pct": 93.9808538983992,
         "maximum_close_return_pct": 688.1376298124821,
         "days_to_maximum_close": 546,
         "maximum_close_drawdown_from_peak_pct": -76.66336091416392
@@ -3495,11 +3485,11 @@
         "cycle": "2024 cycle (current)",
         "halving_date": "2024-04-20",
         "status": "PASS",
-        "elapsed_sessions": 961,
-        "comparison_target_session_utc": "2026-12-07T00:00:00+00:00",
+        "elapsed_sessions": 962,
+        "comparison_target_session_utc": "2026-12-08T00:00:00+00:00",
         "start_close_usd": 64990.0,
-        "close_at_same_elapsed_horizon_usd": 47408.34,
-        "return_at_same_elapsed_horizon_pct": -27.052869672257273,
+        "close_at_same_elapsed_horizon_usd": 47287.13,
+        "return_at_same_elapsed_horizon_pct": -27.23937528850593,
         "maximum_close_return_pct": 91.91875673180489,
         "days_to_maximum_close": 534,
         "maximum_close_drawdown_from_peak_pct": -65.504906676929
@@ -3725,37 +3715,37 @@
         }
       },
       "7": {
-        "n": 13,
+        "n": 14,
         "minimum_for_probabilistic_claims": 200,
         "sample_gate": "NOT_MET",
         "models": {
           "ridge": {
-            "mae": 0.09053168139665144,
-            "rmse": 0.14109474053041443,
-            "mean_error": 0.08644881839079012,
-            "directional_accuracy": 0.9230769230769231
+            "mae": 0.10004307870805028,
+            "rmse": 0.14852566108316967,
+            "mean_error": 0.09625184877403621,
+            "directional_accuracy": 0.9285714285714286
           },
           "zero": {
-            "mae": 0.09561114867394423,
-            "rmse": 0.14533161707330366,
-            "mean_error": 0.0930962514531714,
+            "mae": 0.10511460744179417,
+            "rmse": 0.15279814545868153,
+            "mean_error": 0.10277934573679083,
             "directional_accuracy": null
           },
           "drift": {
-            "mae": 0.09987680019926913,
-            "rmse": 0.14857411263102294,
-            "mean_error": 0.09815168792944669,
-            "directional_accuracy": 0.07692307692307693
+            "mae": 0.10942783139376552,
+            "rmse": 0.15618906497303164,
+            "mean_error": 0.1078259414289304,
+            "directional_accuracy": 0.07142857142857142
           },
           "momentum": {
-            "mae": 0.08676801674737876,
-            "rmse": 0.11502110101211892,
-            "mean_error": 0.02787206341552318,
-            "directional_accuracy": 0.9230769230769231
+            "mae": 0.09224534874424838,
+            "rmse": 0.1191350427056127,
+            "mean_error": 0.03755624922181105,
+            "directional_accuracy": 0.9285714285714286
           }
         },
-        "ridge_mae_difference_vs_zero": -0.00507946727729279,
-        "ridge_relative_mae_lift_vs_zero": 0.05312630742064328,
+        "ridge_mae_difference_vs_zero": -0.005071528733743891,
+        "ridge_relative_mae_lift_vs_zero": 0.04824761141359146,
         "active_model_version": "ridge-challenger-0.4-multifold-alpha-100",
         "by_model_version": {
           "ridge-challenger-0.3-alpha-100": {
@@ -3792,37 +3782,37 @@
             "ridge_relative_mae_lift_vs_zero": 0.0431619522978447
           },
           "ridge-challenger-0.4-multifold-alpha-100": {
-            "n": 13,
+            "n": 14,
             "minimum_for_probabilistic_claims": 200,
             "sample_gate": "NOT_MET",
             "models": {
               "ridge": {
-                "mae": 0.09053168139665144,
-                "rmse": 0.14109474053041443,
-                "mean_error": 0.08644881839079012,
-                "directional_accuracy": 0.9230769230769231
+                "mae": 0.10004307870805028,
+                "rmse": 0.14852566108316967,
+                "mean_error": 0.09625184877403621,
+                "directional_accuracy": 0.9285714285714286
               },
               "zero": {
-                "mae": 0.09561114867394423,
-                "rmse": 0.14533161707330366,
-                "mean_error": 0.0930962514531714,
+                "mae": 0.10511460744179417,
+                "rmse": 0.15279814545868153,
+                "mean_error": 0.10277934573679083,
                 "directional_accuracy": null
               },
               "drift": {
-                "mae": 0.09987680019926913,
-                "rmse": 0.14857411263102294,
-                "mean_error": 0.09815168792944669,
-                "directional_accuracy": 0.07692307692307693
+                "mae": 0.10942783139376552,
+                "rmse": 0.15618906497303164,
+                "mean_error": 0.1078259414289304,
+                "directional_accuracy": 0.07142857142857142
               },
               "momentum": {
-                "mae": 0.08676801674737876,
-                "rmse": 0.11502110101211892,
-                "mean_error": 0.02787206341552318,
-                "directional_accuracy": 0.9230769230769231
+                "mae": 0.09224534874424838,
+                "rmse": 0.1191350427056127,
+                "mean_error": 0.03755624922181105,
+                "directional_accuracy": 0.9285714285714286
               }
             },
-            "ridge_mae_difference_vs_zero": -0.00507946727729279,
-            "ridge_relative_mae_lift_vs_zero": 0.05312630742064328
+            "ridge_mae_difference_vs_zero": -0.005071528733743891,
+            "ridge_relative_mae_lift_vs_zero": 0.04824761141359146
           }
         }
       }
@@ -3831,17 +3821,17 @@
   },
   "ledger": {
     "invalidations_created": 0,
-    "score_events_created": 16,
+    "score_events_created": 1,
     "forecast_events_created": 4,
     "duplicate_forecasts_suppressed": 0,
-    "events_proposed": 20,
-    "events_appended": 20,
+    "events_proposed": 5,
+    "events_appended": 5,
     "persistence_status": "VERIFIED_IN_WORKSPACE_PENDING_WORKFLOW_COMMIT",
-    "existing_events_before_run": 96,
-    "total_events_proposed": 116,
-    "total_events_after_run": 116,
+    "existing_events_before_run": 116,
+    "total_events_proposed": 121,
+    "total_events_after_run": 121,
     "append_only": true,
-    "ledger_sha256_after_append": "6b308fb3e73abbff867cc18f4533f79b484f53c085156db6f3f35b68824909e8"
+    "ledger_sha256_after_append": "29b0ea33e58c599977e87bd4169d3b22d40d7b417fcc824ff4472399887ec75c"
   },
   "risk": {
     "overlay_version": "1.1",
@@ -3893,23 +3883,23 @@
       {
         "statement": "binance_acquisition_and_qa: PASS.",
         "evidence": {
-          "rows": 3400,
+          "rows": 3401,
           "duplicates": 0,
           "missing_volume": 0,
           "first_timestamp_utc": "2017-08-17T00:00:00+00:00",
-          "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+          "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 17.048,
+          "latest_candle_age_hours": 17.392,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
-          "volume_median_btc": 36205.008965,
+          "volume_median_btc": 36204.87708,
           "volume_median_scope": "full available history; descriptive only",
           "volume_robust_z_window_sessions": 90,
           "volume_robust_z_min_history_sessions": 60,
           "volume_robust_z_scope": "current volume versus median and MAD of the prior 90 completed daily sessions; current session excluded",
-          "volume_p99_btc": 385897.82514079974,
+          "volume_p99_btc": 385886.91829,
           "volume_max_btc": 760705.362783,
           "volume_robust_z_max": 16.306271304475462,
           "volume_robust_z_max_timestamp_utc": "2017-12-22T00:00:00+00:00",
@@ -3918,9 +3908,9 @@
           "volume_max_timestamp_utc": "2022-11-08T00:00:00+00:00",
           "absolute_close_return_max_timestamp_utc": "2020-03-12T00:00:00+00:00",
           "intraday_range_pct_max_timestamp_utc": "2020-03-13T00:00:00+00:00",
-          "absolute_close_return_p99": 0.11705097605693439,
+          "absolute_close_return_p99": 0.11703428665492312,
           "absolute_close_return_max": 0.5026069427414583,
-          "intraday_range_pct_p99": 0.19306274579551594,
+          "intraday_range_pct_p99": 0.1930532888562085,
           "intraday_range_pct_max": 0.45268030691602723,
           "diagnostic_note": "Zero-volume and tail metrics are descriptive QA diagnostics, not automatic rejection thresholds."
         }
@@ -3931,12 +3921,12 @@
           "rows": 3650,
           "duplicates": 0,
           "missing_volume": 0,
-          "first_timestamp_utc": "2016-12-10T00:00:00+00:00",
-          "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+          "first_timestamp_utc": "2016-12-11T00:00:00+00:00",
+          "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 17.049,
+          "latest_candle_age_hours": 17.393,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 3117.75096722,
@@ -3967,12 +3957,12 @@
           "rows": 300,
           "duplicates": 0,
           "missing_volume": 0,
-          "first_timestamp_utc": "2026-02-11T00:00:00+00:00",
-          "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+          "first_timestamp_utc": "2026-02-12T00:00:00+00:00",
+          "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 17.049,
+          "latest_candle_age_hours": 17.393,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 7297.54846374,
@@ -4003,12 +3993,12 @@
           "rows": 720,
           "duplicates": 0,
           "missing_volume": 0,
-          "first_timestamp_utc": "2024-12-18T00:00:00+00:00",
-          "last_timestamp_utc": "2026-12-07T00:00:00+00:00",
+          "first_timestamp_utc": "2024-12-19T00:00:00+00:00",
+          "last_timestamp_utc": "2026-12-08T00:00:00+00:00",
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 17.049,
+          "latest_candle_age_hours": 17.393,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 1699.2682048299998,
@@ -4033,7 +4023,7 @@
         }
       },
       {
-        "statement": "supplemental_market_context: PARTIAL.",
+        "statement": "supplemental_market_context: PASS.",
         "evidence": "stato registrato nel run report"
       },
       {
@@ -4059,10 +4049,10 @@
           "matured_by_horizon": {
             "1": 14,
             "3": 14,
-            "7": 13,
+            "7": 14,
             "30": 0
           },
-          "new_score_events": 16
+          "new_score_events": 1
         }
       },
       {
@@ -4096,9 +4086,9 @@
         }
       },
       {
-        "statement": "Supplemental feed us_spot_etf_flows: STALE.",
+        "statement": "Supplemental feed us_spot_etf_flows: PASS.",
         "evidence": {
-          "status": "STALE"
+          "status": "PASS"
         }
       },
       {
@@ -4136,9 +4126,9 @@
         }
       },
       {
-        "statement": "Supplemental feed geopolitical_regulatory_news: PARTIAL.",
+        "statement": "Supplemental feed geopolitical_regulatory_news: PASS.",
         "evidence": {
-          "status": "PARTIAL",
+          "status": "PASS",
           "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
         }
       },
@@ -4147,31 +4137,31 @@
         "evidence": {
           "status": "PASS",
           "source": "Bitstamp BTC/USD daily OHLCV; same venue and quote currency",
-          "latest_closed_session_utc": "2026-12-07T00:00:00+00:00",
-          "current_cycle_elapsed_sessions": 961,
-          "comparison_horizon_days": 961,
+          "latest_closed_session_utc": "2026-12-08T00:00:00+00:00",
+          "current_cycle_elapsed_sessions": 962,
+          "comparison_horizon_days": 962,
           "cycles": [
             {
               "cycle": "2012 cycle",
               "halving_date": "2012-11-28",
               "status": "INSUFFICIENT_HISTORY",
-              "first_available_session_utc": "2016-12-10T00:00:00+00:00"
+              "first_available_session_utc": "2016-12-11T00:00:00+00:00"
             },
             {
               "cycle": "2016 cycle",
               "halving_date": "2016-07-09",
               "status": "INSUFFICIENT_HISTORY",
-              "first_available_session_utc": "2016-12-10T00:00:00+00:00"
+              "first_available_session_utc": "2016-12-11T00:00:00+00:00"
             },
             {
               "cycle": "2020 cycle",
               "halving_date": "2020-05-11",
               "status": "PASS",
-              "elapsed_sessions": 961,
-              "comparison_target_session_utc": "2022-12-28T00:00:00+00:00",
+              "elapsed_sessions": 962,
+              "comparison_target_session_utc": "2022-12-29T00:00:00+00:00",
               "start_close_usd": 8571.98,
-              "close_at_same_elapsed_horizon_usd": 16540.0,
-              "return_at_same_elapsed_horizon_pct": 92.95425327637257,
+              "close_at_same_elapsed_horizon_usd": 16628.0,
+              "return_at_same_elapsed_horizon_pct": 93.9808538983992,
               "maximum_close_return_pct": 688.1376298124821,
               "days_to_maximum_close": 546,
               "maximum_close_drawdown_from_peak_pct": -76.66336091416392
@@ -4180,11 +4170,11 @@
               "cycle": "2024 cycle (current)",
               "halving_date": "2024-04-20",
               "status": "PASS",
-              "elapsed_sessions": 961,
-              "comparison_target_session_utc": "2026-12-07T00:00:00+00:00",
+              "elapsed_sessions": 962,
+              "comparison_target_session_utc": "2026-12-08T00:00:00+00:00",
               "start_close_usd": 64990.0,
-              "close_at_same_elapsed_horizon_usd": 47408.34,
-              "return_at_same_elapsed_horizon_pct": -27.052869672257273,
+              "close_at_same_elapsed_horizon_usd": 47287.13,
+              "return_at_same_elapsed_horizon_pct": -27.23937528850593,
               "maximum_close_return_pct": 91.91875673180489,
               "days_to_maximum_close": 534,
               "maximum_close_drawdown_from_peak_pct": -65.504906676929
@@ -4219,11 +4209,11 @@
     ],
     "FORECAST": {
       "new_point_forecasts_issued_this_run": 4,
-      "new_forecasts_scored_this_run": 16,
+      "new_forecasts_scored_this_run": 1,
       "matured_prospective_counts_by_horizon": {
         "1": 14,
         "3": 14,
-        "7": 13,
+        "7": 14,
         "30": 0
       },
       "calibrated_probabilities_published": false,
@@ -4236,7 +4226,7 @@
     "matured_prospective_forecasts_by_horizon": {
       "1": 14,
       "3": 14,
-      "7": 13,
+      "7": 14,
       "30": 0
     },
     "minimum_required_per_horizon": 200,
@@ -4256,30 +4246,30 @@
     "observed_drivers": [
       {
         "name": "Variazione close-to-close",
-        "value": 2.152373723689238,
+        "value": -0.21080347794111276,
         "unit": "%",
         "window": "1 sessione giornaliera",
-        "timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "timestamp_utc": "2026-12-08T00:00:00+00:00",
         "source": "Binance spot BTCUSDT",
         "qa_status": "PASS",
         "interpretation": "Osservazione descrittiva; non attribuzione causale."
       },
       {
         "name": "Ampiezza intraday high-low/open",
-        "value": 6.244852297555292,
+        "value": 4.168328839492714,
         "unit": "%",
         "window": "candela giornaliera",
-        "timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "timestamp_utc": "2026-12-08T00:00:00+00:00",
         "source": "Binance spot BTCUSDT",
         "qa_status": "PASS",
         "interpretation": "Osservazione descrittiva; non attribuzione causale."
       },
       {
         "name": "Volume rispetto alla mediana precedente",
-        "value": 2.2171413533319466,
+        "value": 1.1610123321560832,
         "unit": "multiplo",
         "window": "volume giornaliero / mediana 30 sessioni precedenti",
-        "timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "timestamp_utc": "2026-12-08T00:00:00+00:00",
         "source": "Binance spot BTCUSDT",
         "qa_status": "PASS",
         "interpretation": "Osservazione descrittiva; non attribuzione causale."
@@ -4292,20 +4282,30 @@
   "longitudinal_comparison": {
     "status": "COMPARISON_AVAILABLE",
     "comparison_performed": true,
-    "previous_run_started_at_utc": "2026-12-07T16:58:17.566955+00:00",
-    "previous_run_finished_at_utc": "2026-12-07T16:58:55.812416+00:00",
-    "previous_run_status": "BLOCKED",
+    "previous_run_started_at_utc": "2026-12-08T17:02:09.694010+00:00",
+    "previous_run_finished_at_utc": "2026-12-08T17:07:18.691945+00:00",
+    "previous_run_status": "COMPLETE_NOT_PROMOTED",
     "current_run_status": "COMPLETE_NOT_PROMOTED",
     "same_venue_price_snapshots": [
       {
         "venue": "Binance",
         "symbol": "BTCUSDT",
-        "status": "NOT_COMPARABLE_NO_MATCHING_PRIOR_SNAPSHOT"
+        "quote_currency": "USDT",
+        "previous_candle_open_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "current_candle_open_timestamp_utc": "2026-12-08T00:00:00+00:00",
+        "close_change_since_previous_report_pct": -0.21080347794111276,
+        "unit": "%",
+        "comparison_type": "same_venue_same_quote_only"
       },
       {
         "venue": "Bitstamp",
         "symbol": "BTC/USD",
-        "status": "NOT_COMPARABLE_NO_MATCHING_PRIOR_SNAPSHOT"
+        "quote_currency": "USD",
+        "previous_candle_open_timestamp_utc": "2026-12-07T00:00:00+00:00",
+        "current_candle_open_timestamp_utc": "2026-12-08T00:00:00+00:00",
+        "close_change_since_previous_report_pct": -0.25567231419618697,
+        "unit": "%",
+        "comparison_type": "same_venue_same_quote_only"
       }
     ],
     "historical_benchmark_comparison": {
@@ -4313,16 +4313,16 @@
     },
     "prospective_matured_counts": {
       "1": {
-        "previous_matured": 0,
+        "previous_matured": 14,
         "current_matured": 14
       },
       "3": {
-        "previous_matured": 0,
+        "previous_matured": 14,
         "current_matured": 14
       },
       "7": {
-        "previous_matured": 0,
-        "current_matured": 13
+        "previous_matured": 13,
+        "current_matured": 14
       },
       "30": {
         "previous_matured": 0,
@@ -4332,9 +4332,9 @@
     "interpretation_policy": "Compare price snapshots only within identical venue/symbol/quote. Compare MAE only on identical holdout windows; all such historical results remain continuity diagnostics."
   },
   "code_provenance": {
-    "commit_sha": "c5569a134303fb26b444c367bfae1c592e4a12a1",
+    "commit_sha": "bbc0be807e477cfd3ae307a21bbf2e41776050c8",
     "ref": "refs/heads/main",
-    "workflow_run_id": "48113250219",
+    "workflow_run_id": "48360815691",
     "event_name": "schedule"
   },
   "anomaly_event_cross_venue_checks": {
@@ -4479,47 +4479,12 @@
       "quote_basis_caveat": "The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged."
     }
   },
-  "rotating_event_review": {
-    "timestamp_utc": "2020-03-12T00:00:00+00:00",
-    "venues": {
-      "Binance_BTCUSDT": {
-        "status": "PASS",
-        "open": 7934.58,
-        "high": 7966.17,
-        "low": 4410.0,
-        "close": 4800.0,
-        "volume_btc": 261505.608653,
-        "intraday_range_pct": 44.818629341439625,
-        "close_log_return": -0.5026069427414592,
-        "volume_vs_prior_90d_median": 5.083543066164295,
-        "quote_currency": "USDT"
-      },
-      "Bitstamp_BTCUSD": {
-        "status": "PASS",
-        "open": 7956.29,
-        "high": 7969.9,
-        "low": 4776.59,
-        "close": 4841.67,
-        "volume_btc": 58513.38918903,
-        "intraday_range_pct": 40.13566624645406,
-        "close_log_return": -0.4939694596760823,
-        "volume_vs_prior_90d_median": 10.054439449782079,
-        "quote_currency": "USD"
-      }
-    },
-    "absolute_close_return_difference": 0.008637483065376927,
-    "volume_comparison_policy": "Venue volumes are not expected to match; compare each venue with its own trailing median.",
-    "binance_usdt_to_bitstamp_usd_close_price_ratio": 0.9913934654778207,
-    "implied_usd_per_usdt_if_btc_prices_were_at_parity": 1.00868125,
-    "binance_usdt_to_bitstamp_usd_open_price_ratio": 0.9972713412909786,
-    "quote_basis_caveat": "The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged."
-  },
   "pre_report_review": {
     "version": "pre-report-review-1.0",
     "executed_before_report_serialization": true,
-    "reviewed_at_utc": "2026-12-08T17:07:18.676452+00:00",
-    "run_id": "48113250219",
-    "rotating_adversarial_lens": "outlier_close_return",
+    "reviewed_at_utc": "2026-12-09T17:27:58.522676+00:00",
+    "run_id": "48360815691",
+    "rotating_adversarial_lens": "ledger_replay",
     "checks": [
       {
         "check_id": "primary_sources_acquired_and_qa",
@@ -4533,7 +4498,7 @@
         "category": "data",
         "status": "PASS",
         "blocking": true,
-        "evidence": "required_domains=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; reported=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; statuses={'spot_ohlcv': 'PASS', 'spot_live_quotes': 'PARTIAL', 'per_exchange_derivatives': 'PARTIAL', 'options': 'PARTIAL', 'us_spot_etf_flows': 'STALE', 'global_etp_flows': 'UNAVAILABLE', 'exchange_flows_and_reserves': 'UNAVAILABLE', 'liquidations': 'UNAVAILABLE', 'macro_and_indices': 'PARTIAL', 'spot_futures_cvd': 'PARTIAL', 'geopolitical_regulatory_news': 'PARTIAL'}"
+        "evidence": "required_domains=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; reported=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; statuses={'spot_ohlcv': 'PASS', 'spot_live_quotes': 'PARTIAL', 'per_exchange_derivatives': 'PARTIAL', 'options': 'PARTIAL', 'us_spot_etf_flows': 'PASS', 'global_etp_flows': 'UNAVAILABLE', 'exchange_flows_and_reserves': 'UNAVAILABLE', 'liquidations': 'UNAVAILABLE', 'macro_and_indices': 'PARTIAL', 'spot_futures_cvd': 'PARTIAL', 'geopolitical_regulatory_news': 'PASS'}"
       },
       {
         "check_id": "rolling_volume_outlier_method",
@@ -4554,7 +4519,7 @@
         "category": "lineage",
         "status": "PASS",
         "blocking": true,
-        "evidence": "monthly_archives=112; daily_current_month_objects=7; expected month/day archive keys derived from parsed first/last UTC timestamps."
+        "evidence": "monthly_archives=112; daily_current_month_objects=8; expected month/day archive keys derived from parsed first/last UTC timestamps."
       },
       {
         "check_id": "bitstamp_pagination_accounting",
@@ -4568,7 +4533,7 @@
         "category": "lineage",
         "status": "PASS",
         "blocking": true,
-        "evidence": "verified_objects=150; errors=[]"
+        "evidence": "verified_objects=152; errors=[]"
       },
       {
         "check_id": "raw_manifest_provenance",
@@ -4645,7 +4610,7 @@
         "category": "ledger",
         "status": "PASS",
         "blocking": true,
-        "evidence": "events=116; unique_event_ids=116; invalidated=4; active_forecasts=64; scores must map to non-invalidated forecasts; active entries must be future at issue."
+        "evidence": "events=121; unique_event_ids=121; invalidated=4; active_forecasts=68; scores must map to non-invalidated forecasts; active entries must be future at issue."
       },
       {
         "check_id": "risk_fail_closed",
@@ -4694,35 +4659,19 @@
         "category": "operations",
         "status": "PASS",
         "blocking": true,
-        "evidence": "acquisition_and_qa_seconds=308.727; walk_forward_seconds=0.212; measured stages must be non-negative and remain within the 120-minute workflow budget."
+        "evidence": "acquisition_and_qa_seconds=312.93; walk_forward_seconds=0.128; measured stages must be non-negative and remain within the 120-minute workflow budget."
       },
       {
-        "check_id": "rotating_red_team_outlier_close_return",
+        "check_id": "rotating_red_team_ledger_replay",
         "category": "red_team",
         "status": "PASS",
-        "blocking": false,
-        "evidence": "event=2020-03-12T00:00:00+00:00; screening_thresholds=2% absolute log-return difference and 2% raw quote-price ratio gap; thresholds are WARN-only, not calibrated FX or data rejection rules; context={'timestamp_utc': '2020-03-12T00:00:00+00:00', 'venues': {'Binance_BTCUSDT': {'status': 'PASS', 'open': 7934.58, 'high': 7966.17, 'low': 4410.0, 'close': 4800.0, 'volume_btc': 261505.608653, 'intraday_range_pct': 44.818629341439625, 'close_log_return': -0.5026069427414592, 'volume_vs_prior_90d_median': 5.083543066164295, 'quote_currency': 'USDT'}, 'Bitstamp_BTCUSD': {'status': 'PASS', 'open': 7956.29, 'high': 7969.9, 'low': 4776.59, 'close': 4841.67, 'volume_btc': 58513.38918903, 'intraday_range_pct': 40.13566624645406, 'close_log_return': -0.4939694596760823, 'volume_vs_prior_90d_median': 10.054439449782079, 'quote_currency': 'USD'}}, 'absolute_close_return_difference': 0.008637483065376927, 'volume_comparison_policy': 'Venue volumes are not expected to match; compare each venue with its own trailing median.', 'binance_usdt_to_bitstamp_usd_close_price_ratio': 0.9913934654778207, 'implied_usd_per_usdt_if_btc_prices_were_at_parity': 1.00868125, 'binance_usdt_to_bitstamp_usd_open_price_ratio': 0.9972713412909786, 'quote_basis_caveat': 'The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged.'}"
+        "blocking": true,
+        "evidence": "Adversarial replay lens: duplicate ids, orphan scores and backdated entries."
       }
     ],
     "review_cycles": [
       {
         "cycle": 1,
-        "review_lens": "data",
-        "status": "PASS",
-        "checks_reviewed": 7,
-        "failures": [],
-        "warnings": []
-      },
-      {
-        "cycle": 2,
-        "review_lens": "quant",
-        "status": "PASS",
-        "checks_reviewed": 5,
-        "failures": [],
-        "warnings": []
-      },
-      {
-        "cycle": 3,
         "review_lens": "ledger",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4730,7 +4679,7 @@
         "warnings": []
       },
       {
-        "cycle": 4,
+        "cycle": 2,
         "review_lens": "risk",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4738,7 +4687,7 @@
         "warnings": []
       },
       {
-        "cycle": 5,
+        "cycle": 3,
         "review_lens": "operations",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4746,7 +4695,7 @@
         "warnings": []
       },
       {
-        "cycle": 6,
+        "cycle": 4,
         "review_lens": "red_team",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4754,8 +4703,24 @@
         "warnings": []
       },
       {
-        "cycle": 7,
+        "cycle": 5,
         "review_lens": "protocol",
+        "status": "PASS",
+        "checks_reviewed": 5,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 6,
+        "review_lens": "data",
+        "status": "PASS",
+        "checks_reviewed": 7,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 7,
+        "review_lens": "quant",
         "status": "PASS",
         "checks_reviewed": 5,
         "failures": [],
@@ -4771,13 +4736,13 @@
   },
   "post_persistence_verification": {
     "status": "PASS",
-    "events_before": 96,
-    "events_after": 116,
-    "new_events_proposed": 20,
+    "events_before": 116,
+    "events_after": 121,
+    "new_events_proposed": 5,
     "all_prior_event_ids_preserved": true,
     "all_proposed_event_ids_present": true,
     "event_ids_unique": true,
-    "ledger_sha256": "6b308fb3e73abbff867cc18f4533f79b484f53c085156db6f3f35b68824909e8"
+    "ledger_sha256": "29b0ea33e58c599977e87bd4169d3b22d40d7b417fcc824ff4472399887ec75c"
   },
-  "finished_at_utc": "2026-12-08T17:07:18.691945+00:00"
+  "finished_at_utc": "2026-12-09T17:27:58.533279+00:00"
 }
