@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-16T07:38:04.308779+00:00",
+  "started_at_utc": "2026-12-16T22:55:23.695606+00:00",
   "status": "COMPLETE_NOT_PROMOTED",
   "protocol": "V5.6",
   "steps": [
@@ -15,7 +15,7 @@
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 7.646,
+        "latest_candle_age_hours": 22.935,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 36194.859534999996,
@@ -51,7 +51,7 @@
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 7.647,
+        "latest_candle_age_hours": 22.936,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 3117.75096722,
@@ -86,7 +86,7 @@
       "schema_version": "1.0",
       "source_grade": "B",
       "license_terms_note": "Public endpoint; provider terms apply; legal review not performed.",
-      "retrieved_at_utc": "2026-12-16T07:38:47.822299+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:09.973556+00:00",
       "parser": "Coinbase candle array parser",
       "parser_version": "0.2",
       "schema": [
@@ -101,10 +101,10 @@
         {
           "source": "Coinbase Exchange candles API",
           "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-02-19T00%3A00%3A00%2B00%3A00&end=2026-12-16T00%3A00%3A00%2B00%3A00",
-          "retrieved_at_utc": "2026-12-16T07:38:47.822265+00:00",
+          "retrieved_at_utc": "2026-12-16T22:56:09.973519+00:00",
           "file": "data/raw/coinbase/coinbase_btcusd_1d_recent.json",
-          "size_bytes": 18501,
-          "sha256": "67c5043055060a3efe42aa9f23b1f0b3f1e337f0c4956f231faf64ff79c67a36",
+          "size_bytes": 18500,
+          "sha256": "ca5574d34efd11c11fd5187e2b1d46ad22c7d786823d84298617af467fa8fd61",
           "venue": "Coinbase",
           "symbol": "BTC-USD",
           "quote_currency": "USD",
@@ -126,7 +126,7 @@
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 7.647,
+        "latest_candle_age_hours": 22.936,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 7313.4463729399995,
@@ -162,7 +162,7 @@
       "schema_version": "1.0",
       "source_grade": "B",
       "license_terms_note": "Public endpoint; provider terms apply; legal review not performed.",
-      "retrieved_at_utc": "2026-12-16T07:38:48.046360+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:10.272264+00:00",
       "parser": "Kraken OHLC parser",
       "parser_version": "0.2",
       "schema": [
@@ -177,10 +177,10 @@
         {
           "source": "Kraken public OHLC API",
           "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
-          "retrieved_at_utc": "2026-12-16T07:38:48.046096+00:00",
+          "retrieved_at_utc": "2026-12-16T22:56:10.271986+00:00",
           "file": "data/raw/kraken/kraken_btcusd_1d_recent.json",
-          "size_bytes": 62321,
-          "sha256": "5c21b7debbe0576a7a2ccda44a64205c0011558dd03e2797344cf7ce76100b02",
+          "size_bytes": 62322,
+          "sha256": "5bfe1ed167c6f476073ad25705a5e0ebe17e9727f1f7e9fd86fd22fb995c136d",
           "venue": "Kraken",
           "symbol": "XBT/USD",
           "quote_currency": "USD",
@@ -202,7 +202,7 @@
         "gap_count": 0,
         "closed_candles_only": "PASS",
         "latest_age_days": 1,
-        "latest_candle_age_hours": 7.647,
+        "latest_candle_age_hours": 22.936,
         "zero_volume_rows": 0,
         "zero_volume_pct": 0.0,
         "volume_median_btc": 1728.756662055,
@@ -229,7 +229,7 @@
     },
     {
       "step": "supplemental_market_context",
-      "status": "PARTIAL",
+      "status": "PASS",
       "coverage": {
         "spot_ohlcv": {
           "status": "PASS",
@@ -250,7 +250,7 @@
           "status": "PARTIAL"
         },
         "us_spot_etf_flows": {
-          "status": "STALE"
+          "status": "PASS"
         },
         "global_etp_flows": {
           "status": "UNAVAILABLE",
@@ -272,7 +272,7 @@
           "reason": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
         },
         "geopolitical_regulatory_news": {
-          "status": "PASS",
+          "status": "PARTIAL",
           "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
         }
       }
@@ -288,7 +288,7 @@
             "zero": {
               "n": 362,
               "mae": 0.016778228034913363,
-              "rmse": 0.025755587406403636,
+              "rmse": 0.025755587406403633,
               "p90_absolute_error": 0.039331733958154695,
               "p99_absolute_error": 0.08816713481054703,
               "worst_decile_mean_absolute_error": 0.06175002064144808,
@@ -322,12 +322,12 @@
               "n": 362,
               "mae": 0.016852562187700135,
               "rmse": 0.02577763871103657,
-              "p90_absolute_error": 0.038889907797859564,
+              "p90_absolute_error": 0.03888990779785957,
               "p99_absolute_error": 0.09200970015054875,
-              "worst_decile_mean_absolute_error": 0.06138389580947237,
+              "worst_decile_mean_absolute_error": 0.061383895809472365,
               "max_absolute_error": 0.15020452558407216,
               "directional_accuracy": 0.494475138121547,
-              "mean_error": 0.0020937190905034537
+              "mean_error": 0.0020937190905034524
             }
           },
           "3": {
@@ -367,13 +367,13 @@
             "ridge": {
               "n": 360,
               "mae": 0.03076145354775846,
-              "rmse": 0.04664809083178289,
+              "rmse": 0.046648090831782896,
               "p90_absolute_error": 0.06417135297701738,
               "p99_absolute_error": 0.1618560764042397,
               "worst_decile_mean_absolute_error": 0.11009585327140903,
               "max_absolute_error": 0.3105638183785812,
               "directional_accuracy": 0.45555555555555555,
-              "mean_error": 0.006341921153103066
+              "mean_error": 0.006341921153103061
             }
           },
           "7": {
@@ -465,7 +465,7 @@
               "worst_decile_mean_absolute_error": 0.382243645623441,
               "max_absolute_error": 0.5869204639562295,
               "directional_accuracy": 0.4594594594594595,
-              "mean_error": 0.06319661267648163
+              "mean_error": 0.06319661267648165
             }
           }
         },
@@ -473,14 +473,14 @@
           "1": {
             "ridge_vs_zero": {
               "n": 362,
-              "mean_absolute_loss_difference": 7.433415278677047e-05,
-              "hac_standard_error": 7.712468254421241e-05,
+              "mean_absolute_loss_difference": 7.433415278677014e-05,
+              "hac_standard_error": 7.712468254421237e-05,
               "normal_approx_95pct_ci": [
-                -7.683022499988584e-05,
-                0.00022549853057342678
+                -7.683022499988608e-05,
+                0.00022549853057342637
               ],
-              "z_score": 0.9638179417355496,
-              "two_sided_p_value_normal_approx": 0.335137209839249,
+              "z_score": 0.9638179417355458,
+              "two_sided_p_value_normal_approx": 0.33513720983925094,
               "hac_lags": 0,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -489,14 +489,14 @@
             },
             "ridge_vs_drift": {
               "n": 362,
-              "mean_absolute_loss_difference": 1.8137230636652953e-05,
-              "hac_standard_error": 8.153401836550532e-05,
+              "mean_absolute_loss_difference": 1.813723063665258e-05,
+              "hac_standard_error": 8.15340183655053e-05,
               "normal_approx_95pct_ci": [
-                -0.00014166944535973748,
-                0.00017794390663304337
+                -0.0001416694453597378,
+                0.000177943906633043
               ],
-              "z_score": 0.2224498559036591,
-              "two_sided_p_value_normal_approx": 0.8239637044906488,
+              "z_score": 0.22244985590365457,
+              "two_sided_p_value_normal_approx": 0.8239637044906524,
               "hac_lags": 0,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -507,14 +507,14 @@
           "3": {
             "ridge_vs_zero": {
               "n": 360,
-              "mean_absolute_loss_difference": 0.0002676677369295343,
-              "hac_standard_error": 0.00020382045388139307,
+              "mean_absolute_loss_difference": 0.0002676677369295341,
+              "hac_standard_error": 0.00020382045388139288,
               "normal_approx_95pct_ci": [
-                -0.00013182035267799612,
-                0.0006671558265370647
+                -0.00013182035267799596,
+                0.0006671558265370641
               ],
-              "z_score": 1.3132525800638986,
-              "two_sided_p_value_normal_approx": 0.18909785161384138,
+              "z_score": 1.3132525800638988,
+              "two_sided_p_value_normal_approx": 0.18909785161384132,
               "hac_lags": 2,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -523,14 +523,14 @@
             },
             "ridge_vs_drift": {
               "n": 360,
-              "mean_absolute_loss_difference": -4.106258782887514e-05,
-              "hac_standard_error": 0.00020247859570343693,
+              "mean_absolute_loss_difference": -4.1062587828875414e-05,
+              "hac_standard_error": 0.00020247859570343699,
               "normal_approx_95pct_ci": [
-                -0.00043792063540761157,
-                0.00035579545974986123
+                -0.0004379206354076119,
+                0.0003557954597498611
               ],
-              "z_score": -0.20279964746998755,
-              "two_sided_p_value_normal_approx": 0.8392916334893685,
+              "z_score": -0.20279964746998883,
+              "two_sided_p_value_normal_approx": 0.8392916334893675,
               "hac_lags": 2,
               "interpretation": "challenger_better",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -541,14 +541,14 @@
           "7": {
             "ridge_vs_zero": {
               "n": 356,
-              "mean_absolute_loss_difference": 0.0005574157197442366,
+              "mean_absolute_loss_difference": 0.0005574157197442361,
               "hac_standard_error": 0.0004734663839730367,
               "normal_approx_95pct_ci": [
-                -0.0003705783928429154,
-                0.0014854098323313885
+                -0.00037057839284291585,
+                0.001485409832331388
               ],
-              "z_score": 1.1773079116340828,
-              "two_sided_p_value_normal_approx": 0.23907263024620728,
+              "z_score": 1.1773079116340817,
+              "two_sided_p_value_normal_approx": 0.23907263024620773,
               "hac_lags": 6,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -557,14 +557,14 @@
             },
             "ridge_vs_drift": {
               "n": 356,
-              "mean_absolute_loss_difference": -0.0005613249120526905,
-              "hac_standard_error": 0.0005050946513164609,
+              "mean_absolute_loss_difference": -0.000561324912052691,
+              "hac_standard_error": 0.000505094651316461,
               "normal_approx_95pct_ci": [
-                -0.001551310428632954,
-                0.00042866060452757294
+                -0.0015513104286329546,
+                0.00042866060452757273
               ],
-              "z_score": -1.1113261852796759,
-              "two_sided_p_value_normal_approx": 0.2664279721857309,
+              "z_score": -1.1113261852796765,
+              "two_sided_p_value_normal_approx": 0.26642797218573067,
               "hac_lags": 6,
               "interpretation": "challenger_better",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -575,14 +575,14 @@
           "30": {
             "ridge_vs_zero": {
               "n": 333,
-              "mean_absolute_loss_difference": 0.0033894330993159867,
-              "hac_standard_error": 0.005790080758422332,
+              "mean_absolute_loss_difference": 0.0033894330993159884,
+              "hac_standard_error": 0.005790080758422333,
               "normal_approx_95pct_ci": [
                 -0.007959125187191784,
-                0.014737991385823757
+                0.01473799138582376
               ],
-              "z_score": 0.585386152755412,
-              "two_sided_p_value_normal_approx": 0.558288097495555,
+              "z_score": 0.5853861527554122,
+              "two_sided_p_value_normal_approx": 0.5582880974955547,
               "hac_lags": 29,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -591,14 +591,14 @@
             },
             "ridge_vs_drift": {
               "n": 333,
-              "mean_absolute_loss_difference": 0.0009506113022755299,
-              "hac_standard_error": 0.0021438623225173434,
+              "mean_absolute_loss_difference": 0.0009506113022755336,
+              "hac_standard_error": 0.0021438623225173447,
               "normal_approx_95pct_ci": [
-                -0.0032513588498584633,
-                0.005152581454409523
+                -0.003251358849858462,
+                0.005152581454409529
               ],
-              "z_score": 0.4434106109758546,
-              "two_sided_p_value_normal_approx": 0.6574687622464801,
+              "z_score": 0.44341061097585605,
+              "two_sided_p_value_normal_approx": 0.657468762246479,
               "hac_lags": 29,
               "interpretation": "challenger_worse",
               "warning": "Asymptotic normal approximation; overlapping targets use horizon-1 HAC lags.",
@@ -634,7 +634,7 @@
                   "worst_decile_mean_absolute_error": 0.06426165433897055,
                   "max_absolute_error": 0.15195615304151405,
                   "directional_accuracy": 0.48175182481751827,
-                  "mean_error": 0.0028135961516063237
+                  "mean_error": 0.002813596151606324
                 },
                 "momentum": {
                   "n": 274,
@@ -650,13 +650,13 @@
                 "ridge": {
                   "n": 274,
                   "mae": 0.017537516596186145,
-                  "rmse": 0.027009843198715907,
-                  "p90_absolute_error": 0.039188200396103746,
+                  "rmse": 0.027009843198715904,
+                  "p90_absolute_error": 0.03918820039610375,
                   "p99_absolute_error": 0.10975294798360898,
-                  "worst_decile_mean_absolute_error": 0.06400425607755324,
+                  "worst_decile_mean_absolute_error": 0.06400425607755322,
                   "max_absolute_error": 0.15020452558407216,
                   "directional_accuracy": 0.5109489051094891,
-                  "mean_error": 0.0019959080505540547
+                  "mean_error": 0.0019959080505540542
                 }
               }
             },
@@ -706,7 +706,7 @@
                   "worst_decile_mean_absolute_error": 0.04835535520436298,
                   "max_absolute_error": 0.06299897119544927,
                   "directional_accuracy": 0.4142857142857143,
-                  "mean_error": 0.0031166391577424186
+                  "mean_error": 0.0031166391577424173
                 }
               }
             },
@@ -752,11 +752,11 @@
                   "mae": 0.019914654092511263,
                   "rmse": 0.02762605445004685,
                   "p90_absolute_error": 0.052030879120443733,
-                  "p99_absolute_error": 0.06517222466663515,
-                  "worst_decile_mean_absolute_error": 0.0636053835078878,
-                  "max_absolute_error": 0.06597938526356562,
+                  "p99_absolute_error": 0.06517222466663516,
+                  "worst_decile_mean_absolute_error": 0.06360538350788782,
+                  "max_absolute_error": 0.06597938526356563,
                   "directional_accuracy": 0.5555555555555556,
-                  "mean_error": -0.0003954020073072396
+                  "mean_error": -0.0003954020073072388
                 }
               }
             }
@@ -803,12 +803,12 @@
                   "n": 272,
                   "mae": 0.032759840407842356,
                   "rmse": 0.05010161392466841,
-                  "p90_absolute_error": 0.06783098574621062,
-                  "p99_absolute_error": 0.19765930849724533,
-                  "worst_decile_mean_absolute_error": 0.11854923475512366,
+                  "p90_absolute_error": 0.06783098574621063,
+                  "p99_absolute_error": 0.19765930849724536,
+                  "worst_decile_mean_absolute_error": 0.11854923475512365,
                   "max_absolute_error": 0.3105638183785812,
                   "directional_accuracy": 0.45955882352941174,
-                  "mean_error": 0.005542272393666336
+                  "mean_error": 0.0055422723936663296
                 }
               }
             },
@@ -818,7 +818,7 @@
               "metrics": {
                 "zero": {
                   "n": 70,
-                  "mae": 0.02492758593649435,
+                  "mae": 0.024927585936494353,
                   "rmse": 0.03525078728798851,
                   "p90_absolute_error": 0.059429698436606185,
                   "p99_absolute_error": 0.10600572975065363,
@@ -851,14 +851,14 @@
                 },
                 "ridge": {
                   "n": 70,
-                  "mae": 0.025705028251675113,
+                  "mae": 0.02570502825167512,
                   "rmse": 0.035717794105018304,
                   "p90_absolute_error": 0.057492772483508314,
                   "p99_absolute_error": 0.10740373642317269,
                   "worst_decile_mean_absolute_error": 0.08089418075614241,
                   "max_absolute_error": 0.1438144826013987,
                   "directional_accuracy": 0.4,
-                  "mean_error": 0.011010140727345658
+                  "mean_error": 0.011010140727345656
                 }
               }
             },
@@ -901,14 +901,14 @@
                 },
                 "ridge": {
                   "n": 18,
-                  "mae": 0.02022748381348147,
+                  "mae": 0.020227483813481474,
                   "rmse": 0.025062158074283917,
-                  "p90_absolute_error": 0.041430097534492456,
-                  "p99_absolute_error": 0.053435733993410436,
-                  "worst_decile_mean_absolute_error": 0.051791984292348235,
-                  "max_absolute_error": 0.05428251414244249,
+                  "p90_absolute_error": 0.04143009753449245,
+                  "p99_absolute_error": 0.05343573399341045,
+                  "worst_decile_mean_absolute_error": 0.05179198429234824,
+                  "max_absolute_error": 0.054282514142442506,
                   "directional_accuracy": 0.6111111111111112,
-                  "mean_error": 0.0002713151736480344
+                  "mean_error": 0.00027131517364803134
                 }
               }
             }
@@ -960,7 +960,7 @@
                   "worst_decile_mean_absolute_error": 0.187403248200102,
                   "max_absolute_error": 0.3154627596301203,
                   "directional_accuracy": 0.47388059701492535,
-                  "mean_error": 0.012120277219470793
+                  "mean_error": 0.01212027721947079
                 }
               }
             },
@@ -1054,13 +1054,13 @@
                 "ridge": {
                   "n": 18,
                   "mae": 0.032194306955516394,
-                  "rmse": 0.04982864549425078,
+                  "rmse": 0.049828645494250784,
                   "p90_absolute_error": 0.0740923683425393,
                   "p99_absolute_error": 0.13659265280218386,
                   "worst_decile_mean_absolute_error": 0.11585397831969063,
                   "max_absolute_error": 0.14727621238407448,
                   "directional_accuracy": 0.6666666666666666,
-                  "mean_error": 0.01894901110087519
+                  "mean_error": 0.018949011100875178
                 }
               }
             }
@@ -1105,14 +1105,14 @@
                 },
                 "ridge": {
                   "n": 246,
-                  "mae": 0.1191023848071192,
+                  "mae": 0.11910238480711921,
                   "rmse": 0.1585360612717625,
                   "p90_absolute_error": 0.27873888114340734,
                   "p99_absolute_error": 0.36470402232292276,
                   "worst_decile_mean_absolute_error": 0.3280401481912737,
                   "max_absolute_error": 0.42188531362548864,
                   "directional_accuracy": 0.491869918699187,
-                  "mean_error": 0.031286183029146215
+                  "mean_error": 0.03128618302914622
                 }
               }
             },
@@ -1205,14 +1205,14 @@
                 },
                 "ridge": {
                   "n": 17,
-                  "mae": 0.06895199561008146,
+                  "mae": 0.06895199561008149,
                   "rmse": 0.126546619194863,
-                  "p90_absolute_error": 0.18062130479711383,
+                  "p90_absolute_error": 0.18062130479711386,
                   "p99_absolute_error": 0.3627033292698898,
                   "worst_decile_mean_absolute_error": 0.3530124473861197,
                   "max_absolute_error": 0.36726374427401687,
                   "directional_accuracy": 0.8823529411764706,
-                  "mean_error": 0.014838166376211622
+                  "mean_error": 0.014838166376211617
                 }
               }
             }
@@ -1224,7 +1224,7 @@
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
               "0.1": 0.017200012840560486,
-              "1.0": 0.01719996972639958,
+              "1.0": 0.017199969726399575,
               "10.0": 0.01719954894793996,
               "100.0": 0.01719609352255701
             },
@@ -1257,7 +1257,7 @@
           "3": {
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
-              "0.1": 0.031117220742185776,
+              "0.1": 0.03111722074218577,
               "1.0": 0.031117042909258995,
               "10.0": 0.031115300398870054,
               "100.0": 0.03110072019695716
@@ -1292,7 +1292,7 @@
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
               "0.1": 0.04568564354914073,
-              "1.0": 0.04568495491756687,
+              "1.0": 0.04568495491756686,
               "10.0": 0.04567824907934494,
               "100.0": 0.04562414493820032
             },
@@ -1325,8 +1325,8 @@
           "30": {
             "selected_alpha": 100.0,
             "validation_mae_by_alpha": {
-              "0.1": 0.09626647861573022,
-              "1.0": 0.09626562792883095,
+              "0.1": 0.09626647861573023,
+              "1.0": 0.09626562792883096,
               "10.0": 0.09625723745654002,
               "100.0": 0.0961861328785301
             },
@@ -1397,7 +1397,7 @@
     "No calibrated probability or live trading claim is permitted."
   ],
   "supplemental_data": {
-    "retrieved_at_utc": "2026-12-16T07:38:48.070481+00:00",
+    "retrieved_at_utc": "2026-12-16T22:56:10.307779+00:00",
     "coverage": {
       "spot_ohlcv": {
         "status": "PASS",
@@ -1418,7 +1418,7 @@
         "status": "PARTIAL"
       },
       "us_spot_etf_flows": {
-        "status": "STALE"
+        "status": "PASS"
       },
       "global_etp_flows": {
         "status": "UNAVAILABLE",
@@ -1440,21 +1440,21 @@
         "reason": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
       },
       "geopolitical_regulatory_news": {
-        "status": "PASS",
+        "status": "PARTIAL",
         "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
       }
     },
     "spot_live": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-16T07:38:48.213139+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:10.461801+00:00",
       "venues": {
         "Bitstamp_BTCUSD_USD": {
-          "last_trade_price": 44202.16,
-          "price_change_24h_pct": -0.09205998975201357,
-          "base_volume_24h_btc": 2777.18778155,
-          "last_trade_timestamp_utc": "2026-12-16T07:38:47+00:00",
+          "last_trade_price": 43891.09,
+          "price_change_24h_pct": -0.7951560126384205,
+          "base_volume_24h_btc": 4202.27818846,
+          "last_trade_timestamp_utc": "2026-12-16T22:56:08+00:00",
           "snapshot_type": "24h ticker last-trade snapshot",
-          "last_trade_age_seconds": 1.213139,
+          "last_trade_age_seconds": 2.461801,
           "status": "PASS"
         }
       },
@@ -1464,7 +1464,7 @@
     },
     "cvd": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-16T07:38:49.010200+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:11.209653+00:00",
       "markets": {
         "spot": {
           "status": "PASS",
@@ -1472,37 +1472,37 @@
           "24h": {
             "status": "PASS",
             "hours": 24,
-            "start_candle_open_utc": "2026-12-15T07:00:00+00:00",
-            "end_candle_close_utc": "2026-12-16T06:59:59.999000+00:00",
-            "total_volume_btc": 36610.90496,
-            "taker_buy_volume_btc": 19094.349599999998,
-            "taker_sell_volume_btc": 17516.555360000002,
-            "cumulative_delta_btc": 1577.7942399999956,
-            "delta_pct_of_total_volume": 4.309629171209636,
+            "start_candle_open_utc": "2026-12-15T22:00:00+00:00",
+            "end_candle_close_utc": "2026-12-16T21:59:59.999000+00:00",
+            "total_volume_btc": 35816.14708,
+            "taker_buy_volume_btc": 18497.69671,
+            "taker_sell_volume_btc": 17318.450370000002,
+            "cumulative_delta_btc": 1179.2463399999979,
+            "delta_pct_of_total_volume": 3.2924991551045357,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           },
           "7d": {
             "status": "PASS",
             "hours": 168,
-            "start_candle_open_utc": "2026-12-09T07:00:00+00:00",
-            "end_candle_close_utc": "2026-12-16T06:59:59.999000+00:00",
-            "total_volume_btc": 201787.99999999997,
-            "taker_buy_volume_btc": 98644.98041,
-            "taker_sell_volume_btc": 103143.01958999997,
-            "cumulative_delta_btc": -4498.039179999963,
-            "delta_pct_of_total_volume": -2.2290915118837415,
+            "start_candle_open_utc": "2026-12-09T22:00:00+00:00",
+            "end_candle_close_utc": "2026-12-16T21:59:59.999000+00:00",
+            "total_volume_btc": 193765.6856900001,
+            "taker_buy_volume_btc": 95251.13825000005,
+            "taker_sell_volume_btc": 98514.54744000005,
+            "cumulative_delta_btc": -3263.4091900000058,
+            "delta_pct_of_total_volume": -1.6842038766456493,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           },
           "30d": {
             "status": "PASS",
             "hours": 720,
-            "start_candle_open_utc": "2026-11-16T07:00:00+00:00",
-            "end_candle_close_utc": "2026-12-16T06:59:59.999000+00:00",
-            "total_volume_btc": 1103064.1453200004,
-            "taker_buy_volume_btc": 545467.7407100003,
-            "taker_sell_volume_btc": 557596.4046100001,
-            "cumulative_delta_btc": -12128.66389999981,
-            "delta_pct_of_total_volume": -1.099542936959597,
+            "start_candle_open_utc": "2026-11-16T22:00:00+00:00",
+            "end_candle_close_utc": "2026-12-16T21:59:59.999000+00:00",
+            "total_volume_btc": 1114872.3885799996,
+            "taker_buy_volume_btc": 551332.38569,
+            "taker_sell_volume_btc": 563540.0028899995,
+            "cumulative_delta_btc": -12207.617199999513,
+            "delta_pct_of_total_volume": -1.0949788805468774,
             "method": "sum(hourly taker-buy base volume minus taker-sell base volume)"
           }
         },
@@ -1517,32 +1517,31 @@
       "measurement_note": "Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta."
     },
     "news": {
-      "status": "PASS",
-      "retrieved_at_utc": "2026-12-16T07:39:04.779153+00:00",
+      "status": "PARTIAL",
+      "retrieved_at_utc": "2026-12-16T22:56:22.727598+00:00",
       "window": "7d for GDELT; latest items for official RSS",
       "articles": [
         {
-          "title": "Ukraine - \u00dcberblick : Raketen auf Kiew und Gefangenenaustausch",
-          "url": "https://www.az-online.de/politik/ukraine-ueberblick-raketen-auf-kiew-und-gefangenenaustausch-zr-94641137.html",
-          "seen_at_utc": "2026-12-16T05:30:00+00:00",
-          "source": "az-online.de",
-          "source_country": "Germany",
-          "language": "German",
-          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+          "published_at_utc": "2026-12-16T14:30:24+00:00",
+          "source": "SEC",
+          "snippet": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose\u2026",
+          "date_semantics": "publisher RSS publication/update date",
           "keyword_tags": [
+            "regulatory",
             "geopolitical"
           ]
         },
         {
-          "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
-          "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
-          "seen_at_utc": "2026-12-16T05:30:00+00:00",
-          "source": "thehindubusinessline.com",
-          "source_country": "India",
-          "language": "English",
-          "date_semantics": "GDELT first-seen timestamp, not publisher publication time",
+          "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+          "published_at_utc": "2026-12-16T12:12:03+00:00",
+          "source": "White House",
+          "snippet": "The United States Senate passed the Fostering the Future Act, marking a significant legislative achievement after months of determined advocacy by First Lady Melania Trump on behalf of America\u2019s foster youth. \u201cCongress put America\u2019s children above politics, acknowledging our nation\u2019s moral duty to empower our most vulnerable youth. The Fostering the Future Act will go [\u2026] The post First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law appear",
+          "date_semantics": "publisher RSS publication/update date",
           "keyword_tags": [
-            "geopolitical"
+            "regulatory"
           ]
         },
         {
@@ -1833,17 +1832,6 @@
           ]
         },
         {
-          "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-          "published_at_utc": "2026-12-01T21:00:52+00:00",
-          "source": "SEC",
-          "snippet": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,\u2026",
-          "date_semantics": "publisher RSS publication/update date",
-          "keyword_tags": [
-            "regulatory"
-          ]
-        },
-        {
           "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
           "published_at_utc": "2026-12-01T21:00:00+00:00",
@@ -1852,6 +1840,17 @@
           "date_semantics": "publisher RSS publication/update date",
           "keyword_tags": [
             "regulatory",
+            "macro_monetary"
+          ]
+        },
+        {
+          "title": "Federal Reserve announces College Fed Challenge winners",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+          "published_at_utc": "2026-11-20T21:15:00+00:00",
+          "source": "Federal Reserve",
+          "snippet": "Federal Reserve announces College Fed Challenge winners",
+          "date_semantics": "publisher RSS publication/update date",
+          "keyword_tags": [
             "macro_monetary"
           ]
         }
@@ -1870,7 +1869,7 @@
         "White House": {
           "status": "PASS",
           "article_count": 30,
-          "relevant_article_count": 2
+          "relevant_article_count": 3
         },
         "ECB": {
           "status": "PASS",
@@ -1883,12 +1882,14 @@
           "relevant_article_count": 0
         },
         "GDELT": {
-          "status": "PASS",
-          "article_count": 50,
+          "status": "FAIL",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Bitcoin+OR+cryptocurrency+OR+%22digital+assets%22+OR+ETF+OR+SEC+OR+CFTC+OR+Federal+Reserve+OR+FOMC+OR+sanctions+OR+election+OR+tariff+OR+war+OR+conflict%29&mode=ArtList&format=json&maxrecords=50&timespan=7d&sort=DateDesc",
           "relevant_article_count": 0
         }
       },
-      "errors": {},
+      "errors": {
+        "GDELT": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Bitcoin+OR+cryptocurrency+OR+%22digital+assets%22+OR+ETF+OR+SEC+OR+CFTC+OR+Federal+Reserve+OR+FOMC+OR+sanctions+OR+election+OR+tariff+OR+war+OR+conflict%29&mode=ArtList&format=json&maxrecords=50&timespan=7d&sort=DateDesc"
+      },
       "interpretation_limit": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
     },
     "binance_futures": {
@@ -1901,7 +1902,7 @@
       },
       "symbol": "BTCUSDT perpetual",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-16T07:39:04.838923+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:22.796819+00:00",
       "status": "FAIL",
       "errors": {
         "premium_index": "HTTPError: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT",
@@ -1921,7 +1922,7 @@
       "venue": "Bybit Linear",
       "symbol": "BTCUSDT perpetual",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-16T07:39:04.914899+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:22.846843+00:00",
       "status": "FAIL",
       "errors": {
         "ticker": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT",
@@ -1934,44 +1935,34 @@
       "venue": "OKX",
       "instrument": "BTC-USDT-SWAP",
       "quote_currency": "USDT",
-      "retrieved_at_utc": "2026-12-16T07:39:05.783857+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:23.809930+00:00",
       "status": "PASS",
-      "last_price_usdt": 44234.2,
-      "ticker_timestamp_utc": "2026-12-16T07:39:04.571000+00:00",
-      "volume_24h_contracts": 20180524.8,
-      "volume_24h_base_currency": 201805.248,
-      "open_interest_contracts": 3144935.1000000113,
-      "open_interest_btc": 31449.35100000011,
-      "open_interest_usd": 1391014229.535305,
-      "open_interest_timestamp_utc": "2026-12-16T07:39:05.170000+00:00",
+      "last_price_usdt": 43935.1,
+      "ticker_timestamp_utc": "2026-12-16T22:56:22.802000+00:00",
+      "volume_24h_contracts": 21217622.91,
+      "volume_24h_base_currency": 212176.2291,
+      "open_interest_contracts": 3199559.5800000117,
+      "open_interest_btc": 31995.595800000116,
+      "open_interest_usd": 1406011262.275625,
+      "open_interest_timestamp_utc": "2026-12-16T22:56:23.144000+00:00",
       "open_interest_history": {
         "timestamp_utc": "2026-12-16T00:00:00+00:00",
-        "contracts": 3146145.750000011,
-        "btc": 31461.457500000113,
-        "usd": 1392507512.0863652,
+        "contracts": 3199189.640000011,
+        "btc": 32044.097900000113,
+        "usd": 1403762205.524885,
         "history_rows": 100,
-        "change_1d_pct": 4.154686963437726,
-        "change_7d_pct": -2.5214699451905687,
-        "change_30d_pct": 2.8973787649238414
+        "change_1d_pct": 6.083546377349247,
+        "change_7d_pct": -0.7162474839442545,
+        "change_30d_pct": 4.802953861772008
       },
-      "funding_rate_predicted_current": -1.07271653125e-05,
-      "settled_funding_rate": 6.38069720098e-05,
+      "funding_rate_predicted_current": 8.55741250063e-05,
+      "settled_funding_rate": 6.31725299372e-05,
       "funding_settlement_state": "settled",
       "funding_rate_unit": "fraction per provider funding interval",
-      "funding_timestamp_utc": "2026-12-16T08:00:00+00:00",
-      "last_settled_funding_time_utc": "2026-12-16T00:00:00+00:00",
-      "next_funding_time_utc": "2026-12-16T16:00:00+00:00",
+      "funding_timestamp_utc": "2026-12-17T00:00:00+00:00",
+      "last_settled_funding_time_utc": "2026-12-16T16:00:00+00:00",
+      "next_funding_time_utc": "2026-12-17T08:00:00+00:00",
       "funding_history": [
-        {
-          "funding_time_utc": "2026-11-13T00:00:00+00:00",
-          "funding_rate": 0.0001,
-          "funding_rate_field": "realizedRate"
-        },
-        {
-          "funding_time_utc": "2026-11-13T08:00:00+00:00",
-          "funding_rate": -6.41996236096e-05,
-          "funding_rate_field": "realizedRate"
-        },
         {
           "funding_time_utc": "2026-11-13T16:00:00+00:00",
           "funding_rate": 3.81700234244e-05,
@@ -2461,6 +2452,16 @@
           "funding_time_utc": "2026-12-16T00:00:00+00:00",
           "funding_rate": 6.38069720098e-05,
           "funding_rate_field": "realizedRate"
+        },
+        {
+          "funding_time_utc": "2026-12-16T08:00:00+00:00",
+          "funding_rate": -9.3278118793e-06,
+          "funding_rate_field": "realizedRate"
+        },
+        {
+          "funding_time_utc": "2026-12-16T16:00:00+00:00",
+          "funding_rate": 6.31725299372e-05,
+          "funding_rate_field": "realizedRate"
         }
       ],
       "daily_taker_volume": [
@@ -2640,9 +2641,9 @@
         },
         {
           "timestamp_utc": "2026-12-16T00:00:00+00:00",
-          "sell_volume_btc": 24298.8957,
-          "buy_volume_btc": 24328.0504,
-          "delta_btc": 29.15469999999914
+          "sell_volume_btc": 101460.4088,
+          "buy_volume_btc": 101983.095,
+          "delta_btc": 522.6861999999965
         }
       ],
       "daily_taker_volume_history_rows": 30,
@@ -2669,162 +2670,174 @@
       "status": "PARTIAL",
       "venue": "Deribit",
       "instrument_scope": "active BTC options",
-      "retrieved_at_utc": "2026-12-16T07:39:09.682851+00:00",
+      "retrieved_at_utc": "2026-12-16T22:56:27.912397+00:00",
       "open_interest_unit": "BTC underlying base currency; provider reports an 8-hour delay",
       "implied_volatility_unit": "percent",
-      "total_call_open_interest_btc": 269301.30000000005,
-      "total_put_open_interest_btc": 220376.60000000003,
-      "put_call_open_interest_ratio": 0.8183272787765971,
-      "total_call_volume_usd_24h": 14326899.360000001,
-      "total_put_volume_usd_24h": 30187387.07,
-      "put_call_volume_ratio": 2.1070425855214494,
+      "total_call_open_interest_btc": 273035.10000000003,
+      "total_put_open_interest_btc": 221188.80000000005,
+      "put_call_open_interest_ratio": 0.8101112274575687,
+      "total_call_volume_usd_24h": 35906253.83,
+      "total_put_volume_usd_24h": 56977087.92,
+      "put_call_volume_ratio": 1.5868290852552023,
       "expiry_term_structure": [
         {
-          "expiry_date": "2026-12-16",
-          "call_open_interest_btc": 1861.5,
-          "put_open_interest_btc": 2433.4999999999995,
-          "call_volume_usd_24h": 370957.2700000001,
-          "put_volume_usd_24h": 727561.99,
-          "days_to_expiry": 0,
-          "underlying_price_usd": 44173.07,
-          "nearest_atm_instrument": "BTC-16DEC26-44000-P",
-          "nearest_atm_mark_iv_pct": 83.03
-        },
-        {
           "expiry_date": "2026-12-17",
-          "call_open_interest_btc": 1105.3,
-          "put_open_interest_btc": 949.6000000000001,
-          "call_volume_usd_24h": 245229.88,
-          "put_volume_usd_24h": 422981.24000000005,
+          "call_open_interest_btc": 1352.4999999999998,
+          "put_open_interest_btc": 1273.3999999999999,
+          "call_volume_usd_24h": 157177.41999999998,
+          "put_volume_usd_24h": 477041.24,
           "days_to_expiry": 1,
-          "underlying_price_usd": 44157.17,
+          "underlying_price_usd": 43889.84,
           "nearest_atm_instrument": "BTC-17DEC26-44000-C",
-          "nearest_atm_mark_iv_pct": 81.71
+          "nearest_atm_mark_iv_pct": 70.46
         },
         {
           "expiry_date": "2026-12-18",
-          "call_open_interest_btc": 19172.199999999997,
-          "put_open_interest_btc": 13591.1,
-          "call_volume_usd_24h": 1261402.3399999999,
-          "put_volume_usd_24h": 2165839.38,
+          "call_open_interest_btc": 19619.1,
+          "put_open_interest_btc": 14301.1,
+          "call_volume_usd_24h": 757893.2599999999,
+          "put_volume_usd_24h": 2043554.9,
           "days_to_expiry": 2,
-          "underlying_price_usd": 44157.35,
+          "underlying_price_usd": 43884.85,
           "nearest_atm_instrument": "BTC-18DEC26-44000-C",
-          "nearest_atm_mark_iv_pct": 80.36
+          "nearest_atm_mark_iv_pct": 72.42
         },
         {
           "expiry_date": "2026-12-19",
-          "call_open_interest_btc": 426.6,
-          "put_open_interest_btc": 588.6999999999999,
-          "call_volume_usd_24h": 509149.8000000001,
-          "put_volume_usd_24h": 1372701.42,
+          "call_open_interest_btc": 921.5,
+          "put_open_interest_btc": 2370.5,
+          "call_volume_usd_24h": 470465.41,
+          "put_volume_usd_24h": 2613419.5899999994,
           "days_to_expiry": 3,
-          "underlying_price_usd": 44153.85,
+          "underlying_price_usd": 43887.13,
           "nearest_atm_instrument": "BTC-19DEC26-44000-C",
-          "nearest_atm_mark_iv_pct": 79.21
+          "nearest_atm_mark_iv_pct": 74.8
+        },
+        {
+          "expiry_date": "2026-12-20",
+          "call_open_interest_btc": 134.0,
+          "put_open_interest_btc": 64.60000000000001,
+          "call_volume_usd_24h": 158858.16999999998,
+          "put_volume_usd_24h": 192779.81999999998,
+          "days_to_expiry": 4,
+          "underlying_price_usd": 43885.86,
+          "nearest_atm_instrument": "BTC-20DEC26-44000-C",
+          "nearest_atm_mark_iv_pct": 68.99
         },
         {
           "expiry_date": "2026-12-25",
-          "call_open_interest_btc": 118081.10000000005,
-          "put_open_interest_btc": 91938.40000000002,
-          "call_volume_usd_24h": 1943082.1800000002,
-          "put_volume_usd_24h": 4527550.970000001,
+          "call_open_interest_btc": 119323.3,
+          "put_open_interest_btc": 91175.40000000002,
+          "call_volume_usd_24h": 2822589.8200000003,
+          "put_volume_usd_24h": 19403066.720000003,
           "days_to_expiry": 9,
-          "underlying_price_usd": 44148.4,
+          "underlying_price_usd": 43881.23,
           "nearest_atm_instrument": "BTC-25DEC26-44000-C",
-          "nearest_atm_mark_iv_pct": 73.99
+          "nearest_atm_mark_iv_pct": 73.69
         },
         {
           "expiry_date": "2027-01-01",
-          "call_open_interest_btc": 675.8000000000001,
-          "put_open_interest_btc": 2480.7000000000003,
-          "call_volume_usd_24h": 328291.94,
-          "put_volume_usd_24h": 1204356.83,
+          "call_open_interest_btc": 911.0,
+          "put_open_interest_btc": 2582.2,
+          "call_volume_usd_24h": 482212.68000000005,
+          "put_volume_usd_24h": 583523.8899999999,
           "days_to_expiry": 16,
-          "underlying_price_usd": 44145.25,
+          "underlying_price_usd": 43872.37,
           "nearest_atm_instrument": "BTC-1JAN27-44000-P",
-          "nearest_atm_mark_iv_pct": 70.4
+          "nearest_atm_mark_iv_pct": 71.99
         },
         {
           "expiry_date": "2027-01-29",
-          "call_open_interest_btc": 35962.20000000001,
-          "put_open_interest_btc": 33897.9,
-          "call_volume_usd_24h": 2869854.01,
-          "put_volume_usd_24h": 4807620.5200000005,
+          "call_open_interest_btc": 36616.50000000002,
+          "put_open_interest_btc": 34034.30000000001,
+          "call_volume_usd_24h": 8542046.269999998,
+          "put_volume_usd_24h": 7933928.790000001,
           "days_to_expiry": 44,
-          "underlying_price_usd": 44153.09,
+          "underlying_price_usd": 43880.26,
           "nearest_atm_instrument": "BTC-29JAN27-44000-P",
-          "nearest_atm_mark_iv_pct": 68.59
+          "nearest_atm_mark_iv_pct": 70.76
         },
         {
           "expiry_date": "2027-02-26",
-          "call_open_interest_btc": 9494.299999999997,
-          "put_open_interest_btc": 11773.600000000002,
-          "call_volume_usd_24h": 1610531.3500000003,
-          "put_volume_usd_24h": 3568596.94,
+          "call_open_interest_btc": 9879.400000000001,
+          "put_open_interest_btc": 11948.000000000002,
+          "call_volume_usd_24h": 5161718.13,
+          "put_volume_usd_24h": 5565662.789999999,
           "days_to_expiry": 72,
-          "underlying_price_usd": 44203.26,
+          "underlying_price_usd": 43950.13,
           "nearest_atm_instrument": "BTC-26FEB27-44000-C",
-          "nearest_atm_mark_iv_pct": 66.56
+          "nearest_atm_mark_iv_pct": 68.08
         },
         {
           "expiry_date": "2027-03-26",
-          "call_open_interest_btc": 43666.0,
-          "put_open_interest_btc": 28949.100000000002,
-          "call_volume_usd_24h": 2074054.18,
-          "put_volume_usd_24h": 6106084.609999999,
+          "call_open_interest_btc": 44863.60000000001,
+          "put_open_interest_btc": 29409.800000000007,
+          "call_volume_usd_24h": 6250803.590000001,
+          "put_volume_usd_24h": 7960485.8100000005,
           "days_to_expiry": 100,
-          "underlying_price_usd": 44349.45,
+          "underlying_price_usd": 44082.24,
           "nearest_atm_instrument": "BTC-26MAR27-44000-P",
-          "nearest_atm_mark_iv_pct": 65.48
+          "nearest_atm_mark_iv_pct": 66.76
         },
         {
           "expiry_date": "2027-06-25",
-          "call_open_interest_btc": 18800.300000000003,
-          "put_open_interest_btc": 14792.800000000003,
-          "call_volume_usd_24h": 2182638.02,
-          "put_volume_usd_24h": 3770986.38,
+          "call_open_interest_btc": 19260.100000000002,
+          "put_open_interest_btc": 15091.800000000001,
+          "call_volume_usd_24h": 9243012.549999999,
+          "put_volume_usd_24h": 7496376.86,
           "days_to_expiry": 191,
-          "underlying_price_usd": 44792.63,
+          "underlying_price_usd": 44501.17,
           "nearest_atm_instrument": "BTC-25JUN27-45000-P",
-          "nearest_atm_mark_iv_pct": 62.28
+          "nearest_atm_mark_iv_pct": 62.84
         },
         {
           "expiry_date": "2027-09-24",
-          "call_open_interest_btc": 20055.999999999996,
-          "put_open_interest_btc": 18981.200000000004,
-          "call_volume_usd_24h": 931708.39,
-          "put_volume_usd_24h": 1513106.79,
+          "call_open_interest_btc": 20154.1,
+          "put_open_interest_btc": 18937.7,
+          "call_volume_usd_24h": 1859476.5300000005,
+          "put_volume_usd_24h": 2707247.5099999993,
           "days_to_expiry": 282,
-          "underlying_price_usd": 45315.31,
+          "underlying_price_usd": 44990.97,
           "nearest_atm_instrument": "BTC-24SEP27-45000-C",
-          "nearest_atm_mark_iv_pct": 61.37
+          "nearest_atm_mark_iv_pct": 61.79
         }
       ],
       "top_strikes_by_open_interest": [
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 60000.0,
-          "call_open_interest_btc": 6583.7,
-          "put_open_interest_btc": 6377.9
+          "call_open_interest_btc": 6576.4,
+          "put_open_interest_btc": 6353.8
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 80000.0,
           "call_open_interest_btc": 8255.4,
-          "put_open_interest_btc": 3368.7
+          "put_open_interest_btc": 3347.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 40000.0,
-          "call_open_interest_btc": 293.2,
-          "put_open_interest_btc": 9245.8
+          "call_open_interest_btc": 298.9,
+          "put_open_interest_btc": 8565.4
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 35000.0,
-          "call_open_interest_btc": 98.1,
-          "put_open_interest_btc": 7368.7
+          "call_open_interest_btc": 98.0,
+          "put_open_interest_btc": 7383.7
+        },
+        {
+          "expiry_date": "2026-12-25",
+          "strike_usd": 45000.0,
+          "call_open_interest_btc": 782.7,
+          "put_open_interest_btc": 6568.6
+        },
+        {
+          "expiry_date": "2026-12-25",
+          "strike_usd": 50000.0,
+          "call_open_interest_btc": 2168.8,
+          "put_open_interest_btc": 5142.2
         },
         {
           "expiry_date": "2027-09-24",
@@ -2834,44 +2847,32 @@
         },
         {
           "expiry_date": "2026-12-25",
-          "strike_usd": 45000.0,
-          "call_open_interest_btc": 483.1,
-          "put_open_interest_btc": 6601.8
-        },
-        {
-          "expiry_date": "2026-12-25",
-          "strike_usd": 50000.0,
-          "call_open_interest_btc": 1799.9,
-          "put_open_interest_btc": 5161.1
-        },
-        {
-          "expiry_date": "2026-12-25",
           "strike_usd": 100000.0,
           "call_open_interest_btc": 6345.2,
-          "put_open_interest_btc": 292.0
+          "put_open_interest_btc": 291.0
         },
         {
           "expiry_date": "2027-09-24",
           "strike_usd": 70000.0,
-          "call_open_interest_btc": 6338.9,
+          "call_open_interest_btc": 6376.9,
           "put_open_interest_btc": 200.2
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 70000.0,
-          "call_open_interest_btc": 3330.6,
-          "put_open_interest_btc": 3095.7
+          "call_open_interest_btc": 3334.6,
+          "put_open_interest_btc": 3088.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 62000.0,
-          "call_open_interest_btc": 3406.0,
+          "call_open_interest_btc": 3349.7,
           "put_open_interest_btc": 2979.9
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 90000.0,
-          "call_open_interest_btc": 5607.2,
+          "call_open_interest_btc": 5614.2,
           "put_open_interest_btc": 650.1
         },
         {
@@ -2883,38 +2884,44 @@
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 55000.0,
-          "call_open_interest_btc": 1882.8,
-          "put_open_interest_btc": 3645.8
+          "call_open_interest_btc": 1884.2,
+          "put_open_interest_btc": 3645.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 75000.0,
           "call_open_interest_btc": 3008.5,
-          "put_open_interest_btc": 2321.3
+          "put_open_interest_btc": 2320.3
         },
         {
           "expiry_date": "2027-01-29",
           "strike_usd": 50000.0,
-          "call_open_interest_btc": 1446.5,
+          "call_open_interest_btc": 1434.5,
           "put_open_interest_btc": 3375.1
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 20000.0,
           "call_open_interest_btc": 27.1,
-          "put_open_interest_btc": 4757.7
-        },
-        {
-          "expiry_date": "2026-12-25",
-          "strike_usd": 58000.0,
-          "call_open_interest_btc": 2163.5,
-          "put_open_interest_btc": 2499.1
+          "put_open_interest_btc": 4760.8
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 44000.0,
-          "call_open_interest_btc": 176.0,
-          "put_open_interest_btc": 4422.0
+          "call_open_interest_btc": 180.3,
+          "put_open_interest_btc": 4470.7
+        },
+        {
+          "expiry_date": "2026-12-25",
+          "strike_usd": 58000.0,
+          "call_open_interest_btc": 2072.3,
+          "put_open_interest_btc": 2495.9
+        },
+        {
+          "expiry_date": "2027-03-26",
+          "strike_usd": 60000.0,
+          "call_open_interest_btc": 2661.2,
+          "put_open_interest_btc": 1894.3
         },
         {
           "expiry_date": "2026-12-25",
@@ -2923,76 +2930,64 @@
           "put_open_interest_btc": 1964.7
         },
         {
-          "expiry_date": "2027-03-26",
-          "strike_usd": 60000.0,
-          "call_open_interest_btc": 2615.7,
-          "put_open_interest_btc": 1894.5
-        },
-        {
           "expiry_date": "2026-12-25",
           "strike_usd": 68000.0,
-          "call_open_interest_btc": 3205.6,
-          "put_open_interest_btc": 1251.7
+          "call_open_interest_btc": 3206.4,
+          "put_open_interest_btc": 1250.7
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 88000.0,
           "call_open_interest_btc": 4238.1,
-          "put_open_interest_btc": 190.7
+          "put_open_interest_btc": 190.4
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 65000.0,
-          "call_open_interest_btc": 3083.8,
+          "call_open_interest_btc": 3082.7,
           "put_open_interest_btc": 1218.1
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 54000.0,
-          "call_open_interest_btc": 1133.6,
-          "put_open_interest_btc": 3004.0
+          "call_open_interest_btc": 1207.2,
+          "put_open_interest_btc": 3004.8
         },
         {
           "expiry_date": "2027-01-29",
           "strike_usd": 42000.0,
-          "call_open_interest_btc": 27.3,
-          "put_open_interest_btc": 4058.7
+          "call_open_interest_btc": 29.3,
+          "put_open_interest_btc": 4044.8
         },
         {
           "expiry_date": "2027-03-26",
           "strike_usd": 50000.0,
-          "call_open_interest_btc": 1034.6,
-          "put_open_interest_btc": 2700.7
+          "call_open_interest_btc": 1259.9,
+          "put_open_interest_btc": 2700.6
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 78000.0,
-          "call_open_interest_btc": 2153.1,
+          "call_open_interest_btc": 2152.6,
           "put_open_interest_btc": 1576.9
         },
         {
-          "expiry_date": "2027-01-29",
-          "strike_usd": 60000.0,
-          "call_open_interest_btc": 2895.7,
-          "put_open_interest_btc": 768.6
-        },
-        {
           "expiry_date": "2027-03-26",
-          "strike_usd": 40000.0,
-          "call_open_interest_btc": 205.0,
-          "put_open_interest_btc": 3294.5
+          "strike_usd": 55000.0,
+          "call_open_interest_btc": 914.8,
+          "put_open_interest_btc": 2707.1
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 30000.0,
-          "call_open_interest_btc": 341.8,
-          "put_open_interest_btc": 3139.5
+          "call_open_interest_btc": 341.7,
+          "put_open_interest_btc": 3178.6
         },
         {
-          "expiry_date": "2027-01-29",
-          "strike_usd": 40000.0,
-          "call_open_interest_btc": 23.8,
-          "put_open_interest_btc": 3451.3
+          "expiry_date": "2026-12-25",
+          "strike_usd": 52000.0,
+          "call_open_interest_btc": 1851.2,
+          "put_open_interest_btc": 1652.2
         },
         {
           "expiry_date": "2026-12-25",
@@ -3001,34 +2996,40 @@
           "put_open_interest_btc": 749.8
         },
         {
-          "expiry_date": "2026-12-25",
-          "strike_usd": 52000.0,
-          "call_open_interest_btc": 1750.9,
-          "put_open_interest_btc": 1677.7
-        },
-        {
-          "expiry_date": "2027-03-26",
-          "strike_usd": 55000.0,
-          "call_open_interest_btc": 719.6,
-          "put_open_interest_btc": 2707.1
+          "expiry_date": "2027-01-29",
+          "strike_usd": 60000.0,
+          "call_open_interest_btc": 2663.0,
+          "put_open_interest_btc": 768.6
         },
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 86000.0,
-          "call_open_interest_btc": 3256.1,
+          "call_open_interest_btc": 3255.8,
           "put_open_interest_btc": 161.8
         },
         {
           "expiry_date": "2027-01-29",
+          "strike_usd": 40000.0,
+          "call_open_interest_btc": 23.8,
+          "put_open_interest_btc": 3325.6
+        },
+        {
+          "expiry_date": "2027-01-29",
           "strike_usd": 62000.0,
-          "call_open_interest_btc": 2496.2,
+          "call_open_interest_btc": 2501.8,
           "put_open_interest_btc": 827.7
         },
         {
           "expiry_date": "2027-01-29",
           "strike_usd": 65000.0,
-          "call_open_interest_btc": 2436.4,
+          "call_open_interest_btc": 2445.3,
           "put_open_interest_btc": 832.7
+        },
+        {
+          "expiry_date": "2027-03-26",
+          "strike_usd": 40000.0,
+          "call_open_interest_btc": 205.0,
+          "put_open_interest_btc": 3048.8
         },
         {
           "expiry_date": "2026-12-18",
@@ -3039,13 +3040,13 @@
         {
           "expiry_date": "2026-12-25",
           "strike_usd": 56000.0,
-          "call_open_interest_btc": 430.8,
+          "call_open_interest_btc": 431.0,
           "put_open_interest_btc": 2631.3
         }
       ],
       "sampled_25d_skew": [
         {
-          "expiry_date": "2026-12-16",
+          "expiry_date": "2026-12-17",
           "call_25d_instrument": null,
           "put_25d_instrument": null,
           "call_25d_mark_iv_pct": null,
@@ -3053,106 +3054,106 @@
           "put_minus_call_25d_skew_vol_points": null,
           "greeks_samples": [
             {
-              "instrument_name": "BTC-16DEC26-40000-P",
-              "expiry_date": "2026-12-16",
-              "option_type": "put",
-              "delta": 0.0,
-              "gamma": 0.0,
-              "mark_iv_pct": 163.72,
-              "ticker_timestamp_utc": "2026-12-16T07:39:04.939000+00:00"
-            },
-            {
-              "instrument_name": "BTC-16DEC26-42000-P",
-              "expiry_date": "2026-12-16",
-              "option_type": "put",
-              "delta": 0.0,
-              "gamma": 0.0,
-              "mark_iv_pct": 120.72,
-              "ticker_timestamp_utc": "2026-12-16T07:39:04.939000+00:00"
-            },
-            {
-              "instrument_name": "BTC-16DEC26-46500-C",
-              "expiry_date": "2026-12-16",
-              "option_type": "call",
-              "delta": 0.0,
-              "gamma": 0.0,
-              "mark_iv_pct": 75.55,
-              "ticker_timestamp_utc": "2026-12-16T07:39:05.946000+00:00"
-            },
-            {
-              "instrument_name": "BTC-16DEC26-48500-C",
-              "expiry_date": "2026-12-16",
-              "option_type": "call",
-              "delta": 0.0,
-              "gamma": 0.0,
-              "mark_iv_pct": 126.8,
-              "ticker_timestamp_utc": "2026-12-16T07:39:05.946000+00:00"
-            },
-            {
-              "instrument_name": "BTC-16DEC26-51000-C",
-              "expiry_date": "2026-12-16",
-              "option_type": "call",
-              "delta": 0.0,
-              "gamma": 0.0,
-              "mark_iv_pct": 145.89,
-              "ticker_timestamp_utc": "2026-12-16T07:39:05.946000+00:00"
-            }
-          ]
-        },
-        {
-          "expiry_date": "2026-12-17",
-          "call_25d_instrument": null,
-          "put_25d_instrument": "BTC-17DEC26-42000-P",
-          "call_25d_mark_iv_pct": null,
-          "put_25d_mark_iv_pct": 99.5,
-          "put_minus_call_25d_skew_vol_points": null,
-          "greeks_samples": [
-            {
-              "instrument_name": "BTC-17DEC26-42000-P",
+              "instrument_name": "BTC-17DEC26-38000-P",
               "expiry_date": "2026-12-17",
               "option_type": "put",
-              "delta": -0.16329,
-              "gamma": 0.00011,
-              "mark_iv_pct": 99.5,
-              "ticker_timestamp_utc": "2026-12-16T07:39:07.088000+00:00"
+              "delta": -0.00122,
+              "gamma": 0.0,
+              "mark_iv_pct": 148.88,
+              "ticker_timestamp_utc": "2026-12-16T22:56:23.777000+00:00"
+            },
+            {
+              "instrument_name": "BTC-17DEC26-40000-P",
+              "expiry_date": "2026-12-17",
+              "option_type": "put",
+              "delta": -0.01474,
+              "gamma": 2e-05,
+              "mark_iv_pct": 133.73,
+              "ticker_timestamp_utc": "2026-12-16T22:56:23.777000+00:00"
+            },
+            {
+              "instrument_name": "BTC-17DEC26-41500-P",
+              "expiry_date": "2026-12-17",
+              "option_type": "put",
+              "delta": -0.05221,
+              "gamma": 7e-05,
+              "mark_iv_pct": 108.21,
+              "ticker_timestamp_utc": "2026-12-16T22:56:24.015000+00:00"
+            },
+            {
+              "instrument_name": "BTC-17DEC26-46000-C",
+              "expiry_date": "2026-12-17",
+              "option_type": "call",
+              "delta": 0.02025,
+              "gamma": 5e-05,
+              "mark_iv_pct": 70.95,
+              "ticker_timestamp_utc": "2026-12-16T22:56:23.777000+00:00"
+            },
+            {
+              "instrument_name": "BTC-17DEC26-48500-C",
+              "expiry_date": "2026-12-17",
+              "option_type": "call",
+              "delta": 0.00209,
+              "gamma": 0.0,
+              "mark_iv_pct": 107.84,
+              "ticker_timestamp_utc": "2026-12-16T22:56:23.777000+00:00"
             }
           ]
         },
         {
           "expiry_date": "2026-12-18",
           "call_25d_instrument": null,
-          "put_25d_instrument": "BTC-18DEC26-42000-P",
+          "put_25d_instrument": null,
           "call_25d_mark_iv_pct": null,
-          "put_25d_mark_iv_pct": 92.53,
+          "put_25d_mark_iv_pct": null,
           "put_minus_call_25d_skew_vol_points": null,
           "greeks_samples": [
             {
-              "instrument_name": "BTC-18DEC26-42000-P",
+              "instrument_name": "BTC-18DEC26-40000-P",
               "expiry_date": "2026-12-18",
               "option_type": "put",
-              "delta": -0.22274,
-              "gamma": 0.0001,
-              "mark_iv_pct": 92.53,
-              "ticker_timestamp_utc": "2026-12-16T07:39:07.960000+00:00"
+              "delta": -0.0758,
+              "gamma": 5e-05,
+              "mark_iv_pct": 107.7,
+              "ticker_timestamp_utc": "2026-12-16T22:56:24.784000+00:00"
             }
           ]
         },
         {
           "expiry_date": "2026-12-19",
-          "call_25d_instrument": "BTC-19DEC26-46500-C",
+          "call_25d_instrument": null,
           "put_25d_instrument": null,
-          "call_25d_mark_iv_pct": 70.97,
+          "call_25d_mark_iv_pct": null,
           "put_25d_mark_iv_pct": null,
           "put_minus_call_25d_skew_vol_points": null,
           "greeks_samples": [
             {
-              "instrument_name": "BTC-19DEC26-46500-C",
+              "instrument_name": "BTC-19DEC26-39000-P",
               "expiry_date": "2026-12-19",
-              "option_type": "call",
-              "delta": 0.22051,
-              "gamma": 0.0001,
-              "mark_iv_pct": 70.97,
-              "ticker_timestamp_utc": "2026-12-16T07:39:08.889000+00:00"
+              "option_type": "put",
+              "delta": -0.08369,
+              "gamma": 4e-05,
+              "mark_iv_pct": 109.37,
+              "ticker_timestamp_utc": "2026-12-16T22:56:25.705000+00:00"
+            }
+          ]
+        },
+        {
+          "expiry_date": "2026-12-20",
+          "call_25d_instrument": null,
+          "put_25d_instrument": null,
+          "call_25d_mark_iv_pct": null,
+          "put_25d_mark_iv_pct": null,
+          "put_minus_call_25d_skew_vol_points": null,
+          "greeks_samples": [
+            {
+              "instrument_name": "BTC-20DEC26-39000-P",
+              "expiry_date": "2026-12-20",
+              "option_type": "put",
+              "delta": -0.0938,
+              "gamma": 4e-05,
+              "mark_iv_pct": 96.44,
+              "ticker_timestamp_utc": "2026-12-16T22:56:26.905000+00:00"
             }
           ]
         }
@@ -3164,23 +3165,7 @@
       "ticker_greeks_sample_count": 8,
       "ticker_greeks_errors": [
         {
-          "instrument_name": "BTC-17DEC26-38000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-17DEC26-40000-P",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-17DEC26-46500-C",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-17DEC26-48500-C",
-          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
-        },
-        {
-          "instrument_name": "BTC-17DEC26-51000-C",
+          "instrument_name": "BTC-17DEC26-50500-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
@@ -3188,79 +3173,99 @@
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-18DEC26-40000-P",
+          "instrument_name": "BTC-18DEC26-41500-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-18DEC26-46500-C",
+          "instrument_name": "BTC-18DEC26-46000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-18DEC26-49000-C",
+          "instrument_name": "BTC-18DEC26-48000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-18DEC26-51000-C",
+          "instrument_name": "BTC-18DEC26-50000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-19DEC26-39000-P",
+          "instrument_name": "BTC-19DEC26-37000-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-19DEC26-40000-P",
+          "instrument_name": "BTC-19DEC26-41500-P",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-19DEC26-42000-P",
+          "instrument_name": "BTC-19DEC26-46000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-19DEC26-49000-C",
+          "instrument_name": "BTC-19DEC26-48000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         },
         {
-          "instrument_name": "BTC-19DEC26-51000-C",
+          "instrument_name": "BTC-19DEC26-50000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-20DEC26-37000-P",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-20DEC26-41500-P",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-20DEC26-46000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-20DEC26-48000-C",
+          "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
+        },
+        {
+          "instrument_name": "BTC-20DEC26-49000-C",
           "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.deribit.com/api/v2/public/ticker"
         }
       ],
       "greeks_status": "PASS",
-      "raw_option_instruments": 1032,
+      "raw_option_instruments": 1050,
       "open_interest_delay_hours": 8
     },
     "us_spot_etf_flows": {
       "source": "The Commoner Bitcoin ETF Tracker by TFTC, tftc.io/bitcoin-etf-flows",
       "source_url": "https://www.tftc.io/bitcoin-etf-flows/latest.json",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "status": "STALE",
-      "retrieved_at_utc": "2026-12-16T07:39:09.864660+00:00",
-      "updated_through": "2026-12-14",
-      "business_sessions_behind_approx": 2,
+      "status": "PASS",
+      "retrieved_at_utc": "2026-12-16T22:56:28.121858+00:00",
+      "updated_through": "2026-12-15",
+      "business_sessions_behind_approx": 1,
       "latest_session": {
-        "date": "2026-12-14",
-        "netFlowUsd": -293098053.76,
-        "vendorNetFlowUsd": -293098053.76,
-        "totalNetAssetsUsd": 54255003881.70832,
-        "btcCloseUsd": 46499,
+        "date": "2026-12-15",
+        "netFlowUsd": -250804207.7,
+        "vendorNetFlowUsd": -250804207.7,
+        "totalNetAssetsUsd": 52619953333.62648,
+        "btcCloseUsd": 45387,
         "perEtfUsd": {
-          "BTC": 37174685,
-          "BITB": -3283875.4,
+          "BTC": 0,
+          "BITB": 0,
           "BRRR": 0,
           "BTCO": 0,
           "BTCW": 0,
           "EZBC": 0,
-          "FBTC": -115355271.9,
-          "GBTC": -47973742,
-          "HODL": 0,
-          "IBIT": -153889840,
-          "MSBT": -5602373.699999999,
-          "TBIT": -4167635.7600000002
+          "FBTC": -111420474.7,
+          "GBTC": 0,
+          "HODL": 1282387,
+          "IBIT": -140666120,
+          "MSBT": 0,
+          "TBIT": 0
         }
       },
-      "cumulative_net_flow_usd": 49731558852.85,
-      "last_21_sessions_net_flow_usd": -5139662451.985001,
-      "last_30_sessions_net_flow_usd": -7301375040.505,
-      "history_rows_available": 750,
+      "cumulative_net_flow_usd": 49480754645.15,
+      "last_21_sessions_net_flow_usd": -5205016426.285,
+      "last_30_sessions_net_flow_usd": -7153561894.805,
+      "history_rows_available": 751,
       "history_coverage_start": "2024-01-11",
       "full_history_error": null,
       "global_etp_flows": {
@@ -3270,15 +3275,15 @@
     },
     "macro": {
       "status": "PARTIAL",
-      "retrieved_at_utc": "2026-12-16T07:43:11.057787+00:00",
+      "retrieved_at_utc": "2026-12-16T23:00:29.166752+00:00",
       "series": {
         "DGS2": {
           "label": "US Treasury 2Y yield",
-          "value": 4.67,
+          "value": 4.71,
           "unit": "percent",
-          "observation_date": "2026-12-15",
-          "retrieved_at_utc": "2026-12-16T07:40:10.439509+00:00",
-          "age_calendar_days": 1,
+          "observation_date": "2026-12-16",
+          "retrieved_at_utc": "2026-12-16T22:57:28.712445+00:00",
+          "age_calendar_days": 0,
           "status": "PASS",
           "previous_value": null,
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -3286,11 +3291,11 @@
         },
         "DGS10": {
           "label": "US Treasury 10Y yield",
-          "value": 4.84,
+          "value": 4.9,
           "unit": "percent",
-          "observation_date": "2026-12-15",
-          "retrieved_at_utc": "2026-12-16T07:40:10.385487+00:00",
-          "age_calendar_days": 1,
+          "observation_date": "2026-12-16",
+          "retrieved_at_utc": "2026-12-16T22:57:28.620870+00:00",
+          "age_calendar_days": 0,
           "status": "PASS",
           "previous_value": null,
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
@@ -3301,7 +3306,7 @@
           "value": 25.4,
           "unit": "index points",
           "observation_date": "2026-12-15",
-          "retrieved_at_utc": "2026-12-16T07:43:11.055999+00:00",
+          "retrieved_at_utc": "2026-12-16T23:00:29.164767+00:00",
           "age_calendar_days": 1,
           "status": "PASS",
           "previous_value": null,
@@ -3328,7 +3333,7 @@
       "source_note": "FRED observation dates are not release timestamps; monthly/weekly series naturally lag the run date."
     }
   },
-  "supplemental_acquisition_seconds": 262.987,
+  "supplemental_acquisition_seconds": 258.859,
   "cross_checks": [
     {
       "venue": "Coinbase",
@@ -3336,7 +3341,7 @@
       "overlap_rows": 300,
       "overlap_start_utc": "2026-02-19T00:00:00+00:00",
       "overlap_end_utc": "2026-12-15T00:00:00+00:00",
-      "return_correlation": 0.9999390886068238,
+      "return_correlation": 0.9999390886068239,
       "median_absolute_log_basis": 0.0006488202963251992,
       "p99_absolute_log_basis": 0.0021590196120464234,
       "warning": "USDT/USD quote basis is not FX-adjusted; venues remain separate.",
@@ -3385,13 +3390,13 @@
     "robust_volume_z": "dimensionless rolling score versus prior 90 completed sessions; minimum 60 sessions"
   },
   "performance": {
-    "acquisition_and_qa_seconds": 306.749,
-    "walk_forward_seconds": 0.169,
-    "pre_report_review_seconds": 0.012,
-    "total_seconds_before_report": 306.968
+    "acquisition_and_qa_seconds": 305.471,
+    "walk_forward_seconds": 0.275,
+    "pre_report_review_seconds": 0.017,
+    "total_seconds_before_report": 305.811
   },
   "market_snapshot": {
-    "as_of_utc": "2026-12-16T07:43:11.057828+00:00",
+    "as_of_utc": "2026-12-16T23:00:29.166788+00:00",
     "warning": "These are last closed daily candles, not live spot quotes; USD and USDT are not converted or combined.",
     "venues": [
       {
@@ -3401,7 +3406,7 @@
         "snapshot_type": "latest_closed_daily_candle_not_realtime_spot",
         "candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
         "candle_close_timestamp_utc": "2026-12-16T00:00:00+00:00",
-        "retrieved_at_utc": "2026-12-16T07:38:45.179404+00:00",
+        "retrieved_at_utc": "2026-12-16T22:56:07.752233+00:00",
         "open_quote_per_btc": 45740.22,
         "high_quote_per_btc": 46185.45,
         "low_quote_per_btc": 43675.0,
@@ -3433,7 +3438,7 @@
         "snapshot_type": "latest_closed_daily_candle_not_realtime_spot",
         "candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
         "candle_close_timestamp_utc": "2026-12-16T00:00:00+00:00",
-        "retrieved_at_utc": "2026-12-16T07:38:47.522383+00:00",
+        "retrieved_at_utc": "2026-12-16T22:56:09.591554+00:00",
         "open_quote_per_btc": 45683.02,
         "high_quote_per_btc": 46121.48,
         "low_quote_per_btc": 43632.36,
@@ -3832,13 +3837,13 @@
   },
   "ledger": {
     "invalidations_created": 0,
-    "score_events_created": 2,
-    "forecast_events_created": 4,
-    "duplicate_forecasts_suppressed": 0,
-    "events_proposed": 6,
-    "events_appended": 6,
+    "score_events_created": 0,
+    "forecast_events_created": 0,
+    "duplicate_forecasts_suppressed": 4,
+    "events_proposed": 0,
+    "events_appended": 0,
     "persistence_status": "VERIFIED_IN_WORKSPACE_PENDING_WORKFLOW_COMMIT",
-    "existing_events_before_run": 148,
+    "existing_events_before_run": 154,
     "total_events_proposed": 154,
     "total_events_after_run": 154,
     "append_only": true,
@@ -3902,7 +3907,7 @@
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 7.646,
+          "latest_candle_age_hours": 22.935,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 36194.859534999996,
@@ -3937,7 +3942,7 @@
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 7.647,
+          "latest_candle_age_hours": 22.936,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 3117.75096722,
@@ -3973,7 +3978,7 @@
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 7.647,
+          "latest_candle_age_hours": 22.936,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 7313.4463729399995,
@@ -4009,7 +4014,7 @@
           "gap_count": 0,
           "closed_candles_only": "PASS",
           "latest_age_days": 1,
-          "latest_candle_age_hours": 7.647,
+          "latest_candle_age_hours": 22.936,
           "zero_volume_rows": 0,
           "zero_volume_pct": 0.0,
           "volume_median_btc": 1728.756662055,
@@ -4034,7 +4039,7 @@
         }
       },
       {
-        "statement": "supplemental_market_context: PARTIAL.",
+        "statement": "supplemental_market_context: PASS.",
         "evidence": "stato registrato nel run report"
       },
       {
@@ -4063,7 +4068,7 @@
             "7": 14,
             "30": 0
           },
-          "new_score_events": 2
+          "new_score_events": 0
         }
       },
       {
@@ -4097,9 +4102,9 @@
         }
       },
       {
-        "statement": "Supplemental feed us_spot_etf_flows: STALE.",
+        "statement": "Supplemental feed us_spot_etf_flows: PASS.",
         "evidence": {
-          "status": "STALE"
+          "status": "PASS"
         }
       },
       {
@@ -4137,9 +4142,9 @@
         }
       },
       {
-        "statement": "Supplemental feed geopolitical_regulatory_news: PASS.",
+        "statement": "Supplemental feed geopolitical_regulatory_news: PARTIAL.",
         "evidence": {
-          "status": "PASS",
+          "status": "PARTIAL",
           "reason": "Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred."
         }
       },
@@ -4219,8 +4224,8 @@
       }
     ],
     "FORECAST": {
-      "new_point_forecasts_issued_this_run": 4,
-      "new_forecasts_scored_this_run": 2,
+      "new_point_forecasts_issued_this_run": 0,
+      "new_forecasts_scored_this_run": 0,
       "matured_prospective_counts_by_horizon": {
         "1": 19,
         "3": 18,
@@ -4293,8 +4298,8 @@
   "longitudinal_comparison": {
     "status": "COMPARISON_AVAILABLE",
     "comparison_performed": true,
-    "previous_run_started_at_utc": "2026-12-15T12:29:02.274904+00:00",
-    "previous_run_finished_at_utc": "2026-12-15T12:33:58.374956+00:00",
+    "previous_run_started_at_utc": "2026-12-16T07:38:04.308779+00:00",
+    "previous_run_finished_at_utc": "2026-12-16T07:43:11.276794+00:00",
     "previous_run_status": "COMPLETE_NOT_PROMOTED",
     "current_run_status": "COMPLETE_NOT_PROMOTED",
     "same_venue_price_snapshots": [
@@ -4302,9 +4307,9 @@
         "venue": "Binance",
         "symbol": "BTCUSDT",
         "quote_currency": "USDT",
-        "previous_candle_open_timestamp_utc": "2026-12-14T00:00:00+00:00",
+        "previous_candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
         "current_candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
-        "close_change_since_previous_report_pct": -3.134812206849902,
+        "close_change_since_previous_report_pct": 0.0,
         "unit": "%",
         "comparison_type": "same_venue_same_quote_only"
       },
@@ -4312,23 +4317,48 @@
         "venue": "Bitstamp",
         "symbol": "BTC/USD",
         "quote_currency": "USD",
-        "previous_candle_open_timestamp_utc": "2026-12-14T00:00:00+00:00",
+        "previous_candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
         "current_candle_open_timestamp_utc": "2026-12-15T00:00:00+00:00",
-        "close_change_since_previous_report_pct": -3.178243050328966,
+        "close_change_since_previous_report_pct": 0.0,
         "unit": "%",
         "comparison_type": "same_venue_same_quote_only"
       }
     ],
     "historical_benchmark_comparison": {
-      "status": "NOT_COMPARABLE_DIFFERENT_OR_MISSING_HOLDOUT_WINDOW"
+      "status": "COMPARABLE_SAME_HISTORICAL_CONTINUITY_WINDOW",
+      "holdout_start_utc": "2025-12-16T00:00:00+00:00",
+      "holdout_end_utc": "2026-12-15T00:00:00+00:00",
+      "zero_return_mae": {
+        "1": {
+          "previous_zero_mae_log_return_units": 0.016778228034913363,
+          "current_zero_mae_log_return_units": 0.016778228034913363,
+          "difference_log_return_units": 0.0
+        },
+        "3": {
+          "previous_zero_mae_log_return_units": 0.030493785810828924,
+          "current_zero_mae_log_return_units": 0.030493785810828924,
+          "difference_log_return_units": 0.0
+        },
+        "7": {
+          "previous_zero_mae_log_return_units": 0.048660410847720645,
+          "current_zero_mae_log_return_units": 0.048660410847720645,
+          "difference_log_return_units": 0.0
+        },
+        "30": {
+          "previous_zero_mae_log_return_units": 0.1292274569701655,
+          "current_zero_mae_log_return_units": 0.1292274569701655,
+          "difference_log_return_units": 0.0
+        }
+      },
+      "warning": "Same previously inspected historical window; not independent prospective evidence."
     },
     "prospective_matured_counts": {
       "1": {
-        "previous_matured": 18,
+        "previous_matured": 19,
         "current_matured": 19
       },
       "3": {
-        "previous_matured": 17,
+        "previous_matured": 18,
         "current_matured": 18
       },
       "7": {
@@ -4343,9 +4373,9 @@
     "interpretation_policy": "Compare price snapshots only within identical venue/symbol/quote. Compare MAE only on identical holdout windows; all such historical results remain continuity diagnostics."
   },
   "code_provenance": {
-    "commit_sha": "4f9dc1dffd366ee5ea768c5c091f488660110928",
+    "commit_sha": "712d3f187e37f10dcc717bfb2667e14335921e84",
     "ref": "refs/heads/main",
-    "workflow_run_id": "49745466590",
+    "workflow_run_id": "49925894624",
     "event_name": "schedule"
   },
   "anomaly_event_cross_venue_checks": {
@@ -4491,46 +4521,46 @@
     }
   },
   "rotating_event_review": {
-    "timestamp_utc": "2020-03-12T00:00:00+00:00",
+    "timestamp_utc": "2020-03-13T00:00:00+00:00",
     "venues": {
       "Binance_BTCUSDT": {
         "status": "PASS",
-        "open": 7934.58,
-        "high": 7966.17,
-        "low": 4410.0,
-        "close": 4800.0,
-        "volume_btc": 261505.608653,
-        "intraday_range_pct": 44.818629341439625,
-        "close_log_return": -0.5026069427414592,
-        "volume_vs_prior_90d_median": 5.083543066164295,
+        "open": 4800.01,
+        "high": 5955.0,
+        "low": 3782.13,
+        "close": 5578.6,
+        "volume_btc": 402201.673764,
+        "intraday_range_pct": 45.268030691602725,
+        "close_log_return": 0.15032193094234547,
+        "volume_vs_prior_90d_median": 7.639212539174264,
         "quote_currency": "USDT"
       },
       "Bitstamp_BTCUSD": {
         "status": "PASS",
-        "open": 7956.29,
-        "high": 7969.9,
-        "low": 4776.59,
-        "close": 4841.67,
-        "volume_btc": 58513.38918903,
-        "intraday_range_pct": 40.13566624645406,
-        "close_log_return": -0.4939694596760823,
-        "volume_vs_prior_90d_median": 10.054439449782079,
+        "open": 4841.67,
+        "high": 5990.35,
+        "low": 3850.0,
+        "close": 5622.74,
+        "volume_btc": 54419.64133553,
+        "intraday_range_pct": 44.20685424657195,
+        "close_log_return": 0.14955938704060256,
+        "volume_vs_prior_90d_median": 9.231324833310927,
         "quote_currency": "USD"
       }
     },
-    "absolute_close_return_difference": 0.008637483065376927,
+    "absolute_close_return_difference": 0.000762543901742907,
     "volume_comparison_policy": "Venue volumes are not expected to match; compare each venue with its own trailing median.",
-    "binance_usdt_to_bitstamp_usd_close_price_ratio": 0.9913934654778207,
-    "implied_usd_per_usdt_if_btc_prices_were_at_parity": 1.00868125,
-    "binance_usdt_to_bitstamp_usd_open_price_ratio": 0.9972713412909786,
+    "binance_usdt_to_bitstamp_usd_close_price_ratio": 0.9921497348267927,
+    "implied_usd_per_usdt_if_btc_prices_were_at_parity": 1.007912379450041,
+    "binance_usdt_to_bitstamp_usd_open_price_ratio": 0.9913955308808737,
     "quote_basis_caveat": "The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged."
   },
   "pre_report_review": {
     "version": "pre-report-review-1.0",
     "executed_before_report_serialization": true,
-    "reviewed_at_utc": "2026-12-16T07:43:11.261499+00:00",
-    "run_id": "49745466590",
-    "rotating_adversarial_lens": "outlier_close_return",
+    "reviewed_at_utc": "2026-12-16T23:00:29.487061+00:00",
+    "run_id": "49925894624",
+    "rotating_adversarial_lens": "outlier_intraday_range",
     "checks": [
       {
         "check_id": "primary_sources_acquired_and_qa",
@@ -4544,7 +4574,7 @@
         "category": "data",
         "status": "PASS",
         "blocking": true,
-        "evidence": "required_domains=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; reported=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; statuses={'spot_ohlcv': 'PASS', 'spot_live_quotes': 'PARTIAL', 'per_exchange_derivatives': 'PARTIAL', 'options': 'PARTIAL', 'us_spot_etf_flows': 'STALE', 'global_etp_flows': 'UNAVAILABLE', 'exchange_flows_and_reserves': 'UNAVAILABLE', 'liquidations': 'UNAVAILABLE', 'macro_and_indices': 'PARTIAL', 'spot_futures_cvd': 'PARTIAL', 'geopolitical_regulatory_news': 'PASS'}"
+        "evidence": "required_domains=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; reported=['exchange_flows_and_reserves', 'geopolitical_regulatory_news', 'global_etp_flows', 'liquidations', 'macro_and_indices', 'options', 'per_exchange_derivatives', 'spot_futures_cvd', 'spot_live_quotes', 'spot_ohlcv', 'us_spot_etf_flows']; statuses={'spot_ohlcv': 'PASS', 'spot_live_quotes': 'PARTIAL', 'per_exchange_derivatives': 'PARTIAL', 'options': 'PARTIAL', 'us_spot_etf_flows': 'PASS', 'global_etp_flows': 'UNAVAILABLE', 'exchange_flows_and_reserves': 'UNAVAILABLE', 'liquidations': 'UNAVAILABLE', 'macro_and_indices': 'PARTIAL', 'spot_futures_cvd': 'PARTIAL', 'geopolitical_regulatory_news': 'PARTIAL'}"
       },
       {
         "check_id": "rolling_volume_outlier_method",
@@ -4579,7 +4609,7 @@
         "category": "lineage",
         "status": "PASS",
         "blocking": true,
-        "evidence": "verified_objects=160; errors=[]"
+        "evidence": "verified_objects=159; errors=[]"
       },
       {
         "check_id": "raw_manifest_provenance",
@@ -4705,27 +4735,19 @@
         "category": "operations",
         "status": "PASS",
         "blocking": true,
-        "evidence": "acquisition_and_qa_seconds=306.749; walk_forward_seconds=0.169; measured stages must be non-negative and remain within the 120-minute workflow budget."
+        "evidence": "acquisition_and_qa_seconds=305.471; walk_forward_seconds=0.275; measured stages must be non-negative and remain within the 120-minute workflow budget."
       },
       {
-        "check_id": "rotating_red_team_outlier_close_return",
+        "check_id": "rotating_red_team_outlier_intraday_range",
         "category": "red_team",
         "status": "PASS",
         "blocking": false,
-        "evidence": "event=2020-03-12T00:00:00+00:00; screening_thresholds=2% absolute log-return difference and 2% raw quote-price ratio gap; thresholds are WARN-only, not calibrated FX or data rejection rules; context={'timestamp_utc': '2020-03-12T00:00:00+00:00', 'venues': {'Binance_BTCUSDT': {'status': 'PASS', 'open': 7934.58, 'high': 7966.17, 'low': 4410.0, 'close': 4800.0, 'volume_btc': 261505.608653, 'intraday_range_pct': 44.818629341439625, 'close_log_return': -0.5026069427414592, 'volume_vs_prior_90d_median': 5.083543066164295, 'quote_currency': 'USDT'}, 'Bitstamp_BTCUSD': {'status': 'PASS', 'open': 7956.29, 'high': 7969.9, 'low': 4776.59, 'close': 4841.67, 'volume_btc': 58513.38918903, 'intraday_range_pct': 40.13566624645406, 'close_log_return': -0.4939694596760823, 'volume_vs_prior_90d_median': 10.054439449782079, 'quote_currency': 'USD'}}, 'absolute_close_return_difference': 0.008637483065376927, 'volume_comparison_policy': 'Venue volumes are not expected to match; compare each venue with its own trailing median.', 'binance_usdt_to_bitstamp_usd_close_price_ratio': 0.9913934654778207, 'implied_usd_per_usdt_if_btc_prices_were_at_parity': 1.00868125, 'binance_usdt_to_bitstamp_usd_open_price_ratio': 0.9972713412909786, 'quote_basis_caveat': 'The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged.'}"
+        "evidence": "event=2020-03-13T00:00:00+00:00; screening_thresholds=2% absolute log-return difference and 2% raw quote-price ratio gap; thresholds are WARN-only, not calibrated FX or data rejection rules; context={'timestamp_utc': '2020-03-13T00:00:00+00:00', 'venues': {'Binance_BTCUSDT': {'status': 'PASS', 'open': 4800.01, 'high': 5955.0, 'low': 3782.13, 'close': 5578.6, 'volume_btc': 402201.673764, 'intraday_range_pct': 45.268030691602725, 'close_log_return': 0.15032193094234547, 'volume_vs_prior_90d_median': 7.639212539174264, 'quote_currency': 'USDT'}, 'Bitstamp_BTCUSD': {'status': 'PASS', 'open': 4841.67, 'high': 5990.35, 'low': 3850.0, 'close': 5622.74, 'volume_btc': 54419.64133553, 'intraday_range_pct': 44.20685424657195, 'close_log_return': 0.14955938704060256, 'volume_vs_prior_90d_median': 9.231324833310927, 'quote_currency': 'USD'}}, 'absolute_close_return_difference': 0.000762543901742907, 'volume_comparison_policy': 'Venue volumes are not expected to match; compare each venue with its own trailing median.', 'binance_usdt_to_bitstamp_usd_close_price_ratio': 0.9921497348267927, 'implied_usd_per_usdt_if_btc_prices_were_at_parity': 1.007912379450041, 'binance_usdt_to_bitstamp_usd_open_price_ratio': 0.9913955308808737, 'quote_basis_caveat': 'The implied USD-per-USDT figure is a diagnostic under a BTC-price-parity assumption, not an observed USDT/USD exchange rate. USD and USDT candles are not converted or merged.'}"
       }
     ],
     "review_cycles": [
       {
         "cycle": 1,
-        "review_lens": "data",
-        "status": "PASS",
-        "checks_reviewed": 7,
-        "failures": [],
-        "warnings": []
-      },
-      {
-        "cycle": 2,
         "review_lens": "quant",
         "status": "PASS",
         "checks_reviewed": 5,
@@ -4733,7 +4755,7 @@
         "warnings": []
       },
       {
-        "cycle": 3,
+        "cycle": 2,
         "review_lens": "ledger",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4741,7 +4763,7 @@
         "warnings": []
       },
       {
-        "cycle": 4,
+        "cycle": 3,
         "review_lens": "risk",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4749,7 +4771,7 @@
         "warnings": []
       },
       {
-        "cycle": 5,
+        "cycle": 4,
         "review_lens": "operations",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4757,7 +4779,7 @@
         "warnings": []
       },
       {
-        "cycle": 6,
+        "cycle": 5,
         "review_lens": "red_team",
         "status": "PASS",
         "checks_reviewed": 1,
@@ -4765,10 +4787,18 @@
         "warnings": []
       },
       {
-        "cycle": 7,
+        "cycle": 6,
         "review_lens": "protocol",
         "status": "PASS",
         "checks_reviewed": 5,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "cycle": 7,
+        "review_lens": "data",
+        "status": "PASS",
+        "checks_reviewed": 7,
         "failures": [],
         "warnings": []
       }
@@ -4782,13 +4812,13 @@
   },
   "post_persistence_verification": {
     "status": "PASS",
-    "events_before": 148,
+    "events_before": 154,
     "events_after": 154,
-    "new_events_proposed": 6,
+    "new_events_proposed": 0,
     "all_prior_event_ids_preserved": true,
     "all_proposed_event_ids_present": true,
     "event_ids_unique": true,
     "ledger_sha256": "37769cf1b44993d3853a829378761f8e8254f0d050a0584d7c75ecfc78c6167c"
   },
-  "finished_at_utc": "2026-12-16T07:43:11.276794+00:00"
+  "finished_at_utc": "2026-12-16T23:00:29.506948+00:00"
 }
