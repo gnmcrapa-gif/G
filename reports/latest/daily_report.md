@@ -2,10 +2,10 @@
 
 - Protocollo: **V5.6**
 - Stato: **COMPLETE_NOT_PROMOTED**
-- Avvio UTC: 2026-12-16T22:55:23.695606+00:00
-- Fine UTC: 2026-12-16T23:00:29.506948+00:00
-- Commit: `712d3f187e37f10dcc717bfb2667e14335921e84`
-- Workflow run: 49925894624
+- Avvio UTC: 2026-12-17T20:20:59.575091+00:00
+- Fine UTC: 2026-12-17T20:26:16.999723+00:00
+- Commit: `1aeb754f335341162a73407fb1cf2833329d96ae`
+- Workflow run: 50148772392
 
 > I valori di mercato sono distinti tra osservazioni live, snapshot e candele chiuse. USD e USDT non sono convertiti né uniti.
 
@@ -13,10 +13,10 @@
 
 | Feed | Stato | Evidenza / dettaglio |
 |---|---|---|
-| binance_acquisition_and_qa | PASS | righe=3408, gap=0, duplicati=0, ultima candela=2026-12-15T00:00:00+00:00 |
-| bitstamp_acquisition_and_qa | PASS | righe=3650, gap=0, duplicati=0, ultima candela=2026-12-15T00:00:00+00:00 |
-| coinbase_recent_cross_check | PASS | righe=300, gap=0, duplicati=0, ultima candela=2026-12-15T00:00:00+00:00 |
-| kraken_recent_cross_check | PASS | righe=720, gap=0, duplicati=0, ultima candela=2026-12-15T00:00:00+00:00 |
+| binance_acquisition_and_qa | PASS | righe=3409, gap=0, duplicati=0, ultima candela=2026-12-16T00:00:00+00:00 |
+| bitstamp_acquisition_and_qa | PASS | righe=3650, gap=0, duplicati=0, ultima candela=2026-12-16T00:00:00+00:00 |
+| coinbase_recent_cross_check | PASS | righe=300, gap=0, duplicati=0, ultima candela=2026-12-16T00:00:00+00:00 |
+| kraken_recent_cross_check | PASS | righe=720, gap=0, duplicati=0, ultima candela=2026-12-16T00:00:00+00:00 |
 | supplemental_market_context | PASS | PASS |
 | walk_forward | SCORED_NOT_PROMOTED | SCORED_NOT_PROMOTED |
 
@@ -24,21 +24,21 @@
 
 | Venue | Strumento | Candela UTC | Close | 1D | 7D | 30D | Range intraday | Vol 1D BTC | Vol 7D BTC | Vol 30D BTC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Binance | BTCUSDT (USDT) | 2026-12-15T00:00:00+00:00 | 44,306.35 | -3.135% | -6.385% | -32.203% | 5.488% | 43,175.80 | 200,038.44 | 1,101,798.17 |
-| Bitstamp | BTC/USD (USD) | 2026-12-15T00:00:00+00:00 | 44,240.93 | -3.178% | -6.442% | -32.263% | 5.449% | 3,564.90 | 14,160.68 | 70,136.44 |
+| Binance | BTCUSDT (USDT) | 2026-12-16T00:00:00+00:00 | 44,038.03 | -0.606% | -12.680% | -32.127% | 6.168% | 34,991.42 | 193,907.79 | 1,114,860.35 |
+| Bitstamp | BTC/USD (USD) | 2026-12-16T00:00:00+00:00 | 43,976.27 | -0.598% | -12.798% | -32.158% | 6.128% | 4,218.13 | 14,675.91 | 73,363.95 |
 
 ### Quotazioni spot — ultimo scambio osservato
 
 | Venue | Stato | Prezzo | Variazione 24h | Volume base 24h | Timestamp ultimo scambio UTC | Età sec |
 |---|---|---:|---:|---:|---|---:|
-| Bitstamp_BTCUSD_USD | PASS | 43,891.09 | -0.795% | 4,202.28 BTC | 2026-12-16T22:56:08+00:00 | 2.5 |
+| Bitstamp_BTCUSD_USD | PASS | 46,090.34 | 4.807% | 2,984.41 BTC | 2026-12-17T20:21:53+00:00 | 2.0 |
 
 ### Livelli tecnici descrittivi — non segnali
 
 | Venue | SMA20 | SMA50 | SMA200 | Massimo 20D | Minimo 20D | ATR14 |
 |---|---:|---:|---:|---:|---:|---:|
-| Binance | 51,516.83 | 63,013.01 | 69,476.34 | 62,248.91 | 40,832.87 | 3,221.07 |
-| Bitstamp | 51,465.21 | 62,931.23 | 69,417.40 | 62,125.00 | 40,782.16 | 3,225.76 |
+| Binance | 50,689.87 | 62,275.58 | 69,327.11 | 62,248.91 | 40,832.87 | 3,186.21 |
+| Bitstamp | 50,639.41 | 62,194.54 | 69,268.47 | 62,125.00 | 40,782.16 | 3,189.01 |
 
 ## 3. Copertura dei dati supplementari
 
@@ -87,16 +87,16 @@
 ### OKX BTC-USDT Perpetual
 
 - Stato: PASS; strumento BTC-USDT-SWAP.
-- Snapshot acquisito UTC: 2026-12-16T22:56:23.809930+00:00.
-- Ultimo prezzo: 43,935.10 USDT (ticker 2026-12-16T22:56:22.802000+00:00).
-- Volume 24h: 212,176.23 BTC (21,217,622.91 contratti).
-- Open interest snapshot: 31,995.60 BTC (1,406,011,262 USD; snapshot 2026-12-16T22:56:23.144000+00:00).
-- OI storico giornaliero UTC: 1D 6.08%; 7D -0.72%; 30D 4.80% (ultimo punto 2026-12-16T00:00:00+00:00).
-- Funding previsto per il prossimo settlement (2026-12-17T00:00:00+00:00): 0.00008557 (frazione per intervallo).
-- Ultimo funding effettivamente settled: 0.00006317 al 2026-12-16T16:00:00+00:00 (stato settled).
-- Settlement successivo dopo il periodo corrente: 2026-12-17T08:00:00+00:00.
+- Snapshot acquisito UTC: 2026-12-17T20:22:11.803321+00:00.
+- Ultimo prezzo: 46,081.80 USDT (ticker 2026-12-17T20:22:10.247000+00:00).
+- Volume 24h: 189,785.91 BTC (18,978,590.81 contratti).
+- Open interest snapshot: 31,362.66 BTC (1,445,649,300 USD; snapshot 2026-12-17T20:22:11.029000+00:00).
+- OI storico giornaliero UTC: 1D -2.11%; 7D 1.37%; 30D 0.46% (ultimo punto 2026-12-17T00:00:00+00:00).
+- Funding previsto per il prossimo settlement (2026-12-18T00:00:00+00:00): 0.00008875 (frazione per intervallo).
+- Ultimo funding effettivamente settled: 0.00005903 al 2026-12-17T16:00:00+00:00 (stato settled).
+- Settlement successivo dopo il periodo corrente: 2026-12-18T08:00:00+00:00.
 - Storico funding: 100 settlement acquisiti.
-- Delta taker futures BTC (buy − sell, barre UTC chiuse): 1D -2,245.00 BTC; 7D -2,358.85 BTC; 30D n/d BTC.
+- Delta taker futures BTC (buy − sell, barre UTC chiuse): 1D 753.97 BTC; 7D -8,976.72 BTC; 30D n/d BTC.
 - Copertura delta taker: 29 barre UTC complete su 30 scaricate.
 - Nota CVD: OKX BTC-USDT perpetual contract taker volume in BTC; buy minus sell. Completed UTC daily bars only; exchange-specific derivatives delta proxy, not spot CVD or total-market CVD.
 - Liquidazioni: NOT_ACQUIRED; nessuna stima ricavata da endpoint non pertinenti.
@@ -107,9 +107,9 @@
 - Stato: PARTIAL. Hourly Binance kline taker-buy base volume minus inferred taker-sell base volume for rolling 24h/7d/30d windows; not tick-level order-book delta.
 | Mercato | Finestra | Delta BTC | Delta / volume % | Volume BTC | Buy BTC | Sell BTC |
 |---|---:|---:|---:|---:|---:|---:|
-| Spot BTCUSDT | 24h | 1,179.25 | 3.29% | 35,816.15 | 18,497.70 | 17,318.45 |
-| Spot BTCUSDT | 7d | -3,263.41 | -1.68% | 193,765.69 | 95,251.14 | 98,514.55 |
-| Spot BTCUSDT | 30d | -12,207.62 | -1.09% | 1,114,872.39 | 551,332.39 | 563,540.00 |
+| Spot BTCUSDT | 24h | 4,398.94 | 15.38% | 28,610.73 | 16,504.83 | 12,105.90 |
+| Spot BTCUSDT | 7d | 2,980.52 | 1.56% | 190,483.65 | 96,732.09 | 93,751.57 |
+| Spot BTCUSDT | 30d | -10,614.18 | -0.95% | 1,114,718.28 | 552,052.05 | 562,666.23 |
 | Futures BTCUSDT | 24h | n/d | n/d% | n/d | n/d | n/d |
 | Futures BTCUSDT | 7d | n/d | n/d% | n/d | n/d | n/d |
 | Futures BTCUSDT | 30d | n/d | n/d% | n/d | n/d | n/d |
@@ -117,75 +117,81 @@
 ### Opzioni Deribit
 
 - Stato: PARTIAL; open interest con ritardo provider di 8 ore.
-- OI call/put: 273,035.1000 / 221,188.8000 BTC.
-- Put/call OI: 0.8101.
-- Put/call volume USD 24h: 1.5868.
+- OI call/put: 280,277.5000 / 224,657.5000 BTC.
+- Put/call OI: 0.8016.
+- Put/call volume USD 24h: 1.7572.
 
 | Scadenza | DTE | ATM IV % | OI call BTC | OI put BTC |
 |---|---:|---:|---:|---:|
-| 2026-12-17 | 1 | 70.46 | 1,352.50 | 1,273.40 |
-| 2026-12-18 | 2 | 72.42 | 19,619.10 | 14,301.10 |
-| 2026-12-19 | 3 | 74.80 | 921.50 | 2,370.50 |
-| 2026-12-20 | 4 | 68.99 | 134.00 | 64.60 |
-| 2026-12-25 | 9 | 73.69 | 119,323.30 | 91,175.40 |
-| 2027-01-01 | 16 | 71.99 | 911.00 | 2,582.20 |
-| 2027-01-29 | 44 | 70.76 | 36,616.50 | 34,034.30 |
-| 2027-02-26 | 72 | 68.08 | 9,879.40 | 11,948.00 |
-| 2027-03-26 | 100 | 66.76 | 44,863.60 | 29,409.80 |
-| 2027-06-25 | 191 | 62.84 | 19,260.10 | 15,091.80 |
-| 2027-09-24 | 282 | 61.79 | 20,154.10 | 18,937.70 |
+| 2026-12-18 | 1 | 58.96 | 20,108.70 | 14,552.50 |
+| 2026-12-19 | 2 | 62.99 | 2,790.90 | 4,089.80 |
+| 2026-12-20 | 3 | 56.51 | 816.50 | 415.30 |
+| 2026-12-21 | 4 | 58.27 | 51.80 | 219.00 |
+| 2026-12-25 | 8 | 66.85 | 119,662.30 | 91,321.90 |
+| 2027-01-01 | 15 | 66.80 | 1,113.70 | 3,014.10 |
+| 2027-01-08 | 22 | 65.57 | 31.00 | 97.70 |
+| 2027-01-29 | 43 | 65.46 | 38,158.30 | 34,714.30 |
+| 2027-02-26 | 71 | 63.56 | 11,089.60 | 12,547.80 |
+| 2027-03-26 | 99 | 62.92 | 46,040.80 | 29,416.30 |
+| 2027-06-25 | 190 | 60.48 | 19,930.60 | 15,265.00 |
+| 2027-09-24 | 281 | 59.14 | 20,483.30 | 19,003.80 |
 
 | Scadenza | 25Δ put IV % | 25Δ call IV % | Put-call skew vol points |
 |---|---:|---:|---:|
-| 2026-12-17 | n/d | n/d | n/d |
 | 2026-12-18 | n/d | n/d | n/d |
-| 2026-12-19 | n/d | n/d | n/d |
+| 2026-12-19 | 74.75 | n/d | n/d |
 | 2026-12-20 | n/d | n/d | n/d |
+| 2026-12-21 | n/d | n/d | n/d |
 - Gamma/dealer positioning: NOT_IDENTIFIABLE; Public open interest and option Greeks do not reveal whether dealers are net long or short; no dealer-side sign is inferred.
 
 ### ETF spot Bitcoin USA
 
-- Stato: PASS; dati aggiornati al 2026-12-15 (circa 1 sessioni USA di ritardo).
-- Flusso ultima sessione: -250,804,207.70 USD.
-- AUM totale ultima sessione: 52,619,953,333.63 USD.
-- Flusso cumulativo dalla partenza: 49,480,754,645.15 USD.
-- Flusso ultime 21 sessioni: -5,205,016,426.28 USD.
-- Flusso ultime 30 sessioni: -7,153,561,894.81 USD.
+- Stato: PASS; dati aggiornati al 2026-12-16 (circa 1 sessioni USA di ritardo).
+- Flusso ultima sessione: -281,630,563.62 USD.
+- AUM totale ultima sessione: 50,469,016,527.55 USD.
+- Flusso cumulativo dalla partenza: 49,199,124,081.53 USD.
+- Flusso ultime 21 sessioni: -5,494,633,209.61 USD.
+- Flusso ultime 30 sessioni: -7,319,629,124.81 USD.
 - Fonte/licenza: The Commoner Bitcoin ETF Tracker by TFTC, tftc.io/bitcoin-etf-flows / https://creativecommons.org/licenses/by/4.0/.
 
 ## 4. Macro e mercati USA
 
 | Serie | Periodo osservato | Freschezza fino | Valore | Unità | Stato | Recuperato UTC | Fonte / metodo |
 |---|---|---|---:|---|---|---|---|
-| DGS2 — US Treasury 2Y yield | 2026-12-16 | 2026-12-16 | 4.7100 | percent | PASS | 2026-12-16T22:57:28.712445+00:00 | official Treasury daily par yield curve; independent of FRED transport |
-| DGS10 — US Treasury 10Y yield | 2026-12-16 | 2026-12-16 | 4.9000 | percent | PASS | 2026-12-16T22:57:28.620870+00:00 | official Treasury daily par yield curve; independent of FRED transport |
-| VIXCLS — CBOE VIX | 2026-12-15 | 2026-12-15 | 25.4000 | index points | PASS | 2026-12-16T23:00:29.164767+00:00 | Cboe official historical daily VIX close; independent of FRED transport |
+| DGS2 — US Treasury 2Y yield | 2026-12-16 | 2026-12-16 | 4.7100 | percent | PASS | 2026-12-17T20:23:16.002914+00:00 | official Treasury daily par yield curve; independent of FRED transport |
+| DGS10 — US Treasury 10Y yield | 2026-12-16 | 2026-12-16 | 4.9000 | percent | PASS | 2026-12-17T20:23:16.089651+00:00 | official Treasury daily par yield curve; independent of FRED transport |
+| VIXCLS — CBOE VIX | 2026-12-16 | 2026-12-16 | 23.7700 | index points | PASS | 2026-12-17T20:26:16.662314+00:00 | Cboe official historical daily VIX close; independent of FRED transport |
 
-Feed macro non acquisiti: {'DFII10': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DFII10&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'FEDFUNDS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=FEDFUNDS&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'CPIAUCSL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPIAUCSL&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'PCEPILFE': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PCEPILFE&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'UNRATE': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=UNRATE&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'PAYEMS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PAYEMS&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'DTWEXBGS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'WALCL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'RRPONTSYD': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'NFCI': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NFCI&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'SP500': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=SP500&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'NASDAQCOM': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-12-16&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'M2SL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=M2SL&cosd=2021-12-17&coed=2026-12-16 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))'}
+Feed macro non acquisiti: {'DFII10': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DFII10&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'FEDFUNDS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=FEDFUNDS&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'CPIAUCSL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPIAUCSL&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'PCEPILFE': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PCEPILFE&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'UNRATE': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=UNRATE&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'PAYEMS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PAYEMS&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'DTWEXBGS': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'WALCL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'RRPONTSYD': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'NFCI': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NFCI&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'SP500': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=SP500&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'NASDAQCOM': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-12-17&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))', 'M2SL': 'ConnectionError: HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=M2SL&cosd=2021-12-18&coed=2026-12-17 (Caused by ReadTimeoutError("HTTPSConnectionPool(host=\'fred.stlouisfed.org\', port=443): Read timed out. (read timeout=30)"))'}
 
 ## 5. Ciclo Bitcoin — confronto post-halving
 
 - Stato: PASS; fonte: Bitstamp BTC/USD daily OHLCV; same venue and quote currency.
-- Orizzonte corrente: 969 sessioni dal 20 aprile 2024.
+- Orizzonte corrente: 970 sessioni dal 20 aprile 2024.
 - Limite: Descriptive comparison at the same elapsed days after halving; sample is small, cycles are structurally different, and this is not a timing forecast.
 | Ciclo | Stato | Giorni/sessioni | Rendimento stesso orizzonte | Massimo rendimento | Giorni al picco | Drawdown massimo da picco |
 |---|---|---:|---:|---:|---:|---:|
 | 2012 cycle | INSUFFICIENT_HISTORY | n/d | n/d% | n/d% | n/d | n/d% |
 | 2016 cycle | INSUFFICIENT_HISTORY | n/d | n/d% | n/d% | n/d | n/d% |
-| 2020 cycle | PASS | 969 | 96.29% | 688.14% | 546 | -76.66% |
-| 2024 cycle (current) | PASS | 969 | -31.93% | 91.92% | 534 | -65.50% |
+| 2020 cycle | PASS | 970 | 97.74% | 688.14% | 546 | -76.66% |
+| 2024 cycle (current) | PASS | 970 | -32.33% | 91.92% | 534 | -65.50% |
 
 ## 6. Eventi, regolamentazione e geopolitica — feed descrittivi
 
 - Stato: PARTIAL. Headlines and keyword tags are descriptive only; no sentiment, event-impact score or trading signal is inferred.
 | Fonte | Stato | Acquisiti | Rilevanti nel report |
 |---|---|---:|---:|
-| Federal Reserve | PASS | 20 | 10 |
+| Federal Reserve | PASS | 20 | 11 |
 | SEC | PASS | 25 | 15 |
-| White House | PASS | 30 | 3 |
-| ECB | PASS | 15 | 5 |
+| White House | PASS | 30 | 4 |
+| ECB | PASS | 15 | 7 |
 | CFTC | NOT_CONFIGURED | n/d | 0 |
 | GDELT | FAIL | n/d | 0 |
+- 2026-12-17T16:02:05+00:00 — White House — President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights [regulatory] — https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/
+- 2026-12-17T16:00:00+00:00 — Federal Reserve — Federal Reserve Board issues enforcement action with former employee of Heritage State Bank [macro_monetary] — https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
+- 2026-12-17T16:00:00+00:00 — Federal Reserve — Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank [macro_monetary] — https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
+- 2026-12-17T14:00:00+00:00 — ECB — Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A) [macro_monetary] — https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
+- 2026-12-17T13:15:00+00:00 — ECB — Monetary policy decisions [macro_monetary] — https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
 - 2026-12-16T14:30:24+00:00 — SEC — SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election [regulatory, geopolitical] — https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested
 - 2026-12-16T12:12:03+00:00 — White House — First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law [regulatory] — https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/
 - 2026-12-15T19:34:10+00:00 — White House — Doral Declaration [regulatory] — https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
@@ -193,11 +199,6 @@ Feed macro non acquisiti: {'DFII10': 'ConnectionError: HTTPSConnectionPool(host=
 - 2026-12-15T18:00:14+00:00 — SEC — SEC Hosts Examinations Summit With CFTC, FINRA and NFA [regulatory] — https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa
 - 2026-12-14T16:45:00+00:00 — SEC — SEC Approves 2027 PCAOB Budget and Accounting Support Fee [regulatory] — https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee
 - 2026-12-14T16:40:00+00:00 — ECB — ECB selects design for new euro banknotes [macro_monetary] — https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html
-- 2026-12-14T15:00:00+00:00 — ECB — ECB adopts opinions on appointment of its future President and two Executive Board members [macro_monetary] — https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html
-- 2026-12-11T19:00:00+00:00 — SEC — SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions [regulatory] — https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions
-- 2026-12-11T17:39:07+00:00 — SEC — SEC Seeks Candidates for Membership on the Investor Advisory Committee [regulatory] — https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee
-- 2026-12-11T16:18:00+00:00 — SEC — SEC Appoints Steven D. Laughton to Second Term on PCAOB [regulatory] — https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob
-- 2026-12-11T16:00:00+00:00 — Federal Reserve — Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank [macro_monetary] — https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
 
 ## 7. Fatti, interpretazioni, ipotesi e previsioni
 
@@ -228,8 +229,8 @@ Feed macro non acquisiti: {'DFII10': 'ConnectionError: HTTPSConnectionPool(host=
 ### IPOTESI
 - Volume normalizzato e geometria delle candele potrebbero aggiungere informazione oltre le feature price-only. — stato: PROPOSED_NOT_RUN; esperimento: V5.6-OHLCV-001.
 ### FORECAST
-- Point forecast emessi in questo run: 0.
-- Forecast maturati/scorati in questo run: 0.
+- Point forecast emessi in questo run: 4.
+- Forecast maturati/scorati in questo run: 2.
 - Probabilità calibrate pubblicate: False.
 - Eventuali valori nel ledger sono point forecast sperimentali; non sono probabilità calibrate né segnali operativi.
 
@@ -239,15 +240,15 @@ Le metriche seguenti sono diagnostiche sul periodo storico già ispezionato; non
 
 | Orizzonte | N | Zero MAE | Drift MAE | Momentum MAE | Ridge MAE |
 |---:|---:|---:|---:|---:|---:|
-| 1 sessioni | 362 | 0.016778 | 0.016834 | 0.027689 | 0.016853 |
-| 3 sessioni | 360 | 0.030494 | 0.030803 | 0.049311 | 0.030761 |
-| 7 sessioni | 356 | 0.048660 | 0.049779 | 0.077163 | 0.049218 |
-| 30 sessioni | 333 | 0.129227 | 0.131666 | 0.188224 | 0.132617 |
+| 1 sessioni | 362 | 0.016843 | 0.016898 | 0.027669 | 0.016910 |
+| 3 sessioni | 360 | 0.030627 | 0.030949 | 0.049206 | 0.030880 |
+| 7 sessioni | 356 | 0.048800 | 0.049951 | 0.076927 | 0.049351 |
+| 30 sessioni | 333 | 0.130087 | 0.132678 | 0.188130 | 0.133478 |
 
 ## 9. Ledger e rischio
 
-- Stato ledger: VERIFIED_IN_WORKSPACE_PENDING_WORKFLOW_COMMIT; eventi prima/dopo: 154 / 154.
-- Nuove previsioni: 0; duplicate soppresse: 4; score maturati: 0.
+- Stato ledger: VERIFIED_IN_WORKSPACE_PENDING_WORKFLOW_COMMIT; eventi prima/dopo: 154 / 160.
+- Nuove previsioni: 4; duplicate soppresse: 0; score maturati: 2.
 - Campione prospettico: INSUFFICIENT_PROSPECTIVE_EVIDENCE.
 - Rischio: paper_only; live trading: False; esposizione teorica: 0.00%.
 - Champion congelato: zero-return. Ridge è challenger non promosso.
@@ -256,9 +257,9 @@ Le metriche seguenti sono diagnostiche sul periodo storico già ispezionato; non
 ## 10. Revisione critica e conclusione
 
 - Gate pre-report: PASS; cicli completati: 7; fallimenti bloccanti: [].
-- Fattore osservato: Variazione close-to-close = -3.1348 % (Binance spot BTCUSDT, 2026-12-15T00:00:00+00:00).
-- Fattore osservato: Ampiezza intraday high-low/open = 5.4885 % (Binance spot BTCUSDT, 2026-12-15T00:00:00+00:00).
-- Fattore osservato: Volume rispetto alla mediana precedente = 1.7294 multiplo (Binance spot BTCUSDT, 2026-12-15T00:00:00+00:00).
+- Fattore osservato: Variazione close-to-close = -0.6056 % (Binance spot BTCUSDT, 2026-12-16T00:00:00+00:00).
+- Fattore osservato: Ampiezza intraday high-low/open = 6.1684 % (Binance spot BTCUSDT, 2026-12-16T00:00:00+00:00).
+- Fattore osservato: Volume rispetto alla mediana precedente = 1.4015 multiplo (Binance spot BTCUSDT, 2026-12-16T00:00:00+00:00).
 - Limite principale: Assenza di evidenza prospettica maturata e di validazione economica eseguibile; il holdout storico è solo diagnostico.
 - Evidenza che cambierebbe la valutazione: Un campione prospettico indipendente, almeno 200 osservazioni maturate per orizzonte, lift stabile contro zero-return/drift dopo HAC-Holm, calibrazione verificata e valore netto positivo dopo costi documentati e stress 1x/2x/3x.
 - Prossimo esperimento: V5.6-OHLCV-001: challenger volume-surprise/candle-geometry, registrato prima del test e valutato esclusivamente sul ledger prospettico.
